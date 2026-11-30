@@ -188,9 +188,9 @@ export const FAQS: FaqItem[] = [
     question: 'Will surgery be recommended on the very first visit?',
     hindiQuestion: 'क्या पहली ही मुलाकात में सर्जरी की सलाह दी जाती है?',
     answer:
-      '// NEEDS DOCTOR REVIEW: No. Dr. Sharma adheres strictly to evidence-based joint preservation protocols. Surgery is only considered after conservative measures—such as physiotherapy, pharmacological management, weight offloading, or biological injections—have been exhausted, or when acute skeletal trauma or joint instability dictates definitive surgical reconstruction.',
+      '// NEEDS DOCTOR REVIEW: Every patient receives an objective evaluation of physical symptoms and X-ray/MRI films. Early-stage cases are guided with structured physiotherapy or injections, while Grade 4 osteoarthritis, Hip AVN, displaced fractures, or complete ligament tears are offered Total Knee Replacement (TKR), Total Hip Replacement (THR), Arthroscopy, or Fracture Fixation based strictly on clinical indication.',
     hindiAnswer:
-      'हां, डॉ. गौरव शर्मा की प्राथमिकता सर्वप्रथम बिना सर्जरी जोड़ों का संरक्षण करना है। 70% से अधिक मामलों में दवा, फिजियोथेरेपी और जीवनशैली में बदलाव से बिना किसी ऑपरेशन के मरीज स्वस्थ हो जाते हैं।',
+      'प्रत्येक मरीज की एक्स-रे व शारीरिक जांच के आधार पर सही उपचार तय किया जाता है। शुरुआती अवस्था में दवाएं व फिजियोथेरेपी अपनाई जाती है, जबकि गंभीर घिसाव (Grade 4 आर्थराइटिस), हिप AVN, टूटे लिगामेंट या फ्रैक्चर में सटीक टोटल नी रिप्लेसमेंट (TKR), टोटल हिप रिप्लेसमेंट (THR), आर्थ्रोस्कोपी व फ्रैक्चर सर्जरी की जाती है।',
     doctorReviewFlag: true,
   },
   {

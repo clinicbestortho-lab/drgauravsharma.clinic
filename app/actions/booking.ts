@@ -17,6 +17,7 @@ export interface BookingFormData {
 export interface BookingResponse {
   success: boolean;
   message: string;
+  persisted?: boolean;
   errors?: Record<string, string[]>;
   data?: {
     bookingId: string;
@@ -28,12 +29,73 @@ export interface BookingResponse {
   };
 }
 
+async function dispatchBookingNotifications(payload: {
+  bookingId: string;
+  fullName: string;
+  phoneNumber: string;
+  preferredDate: string;
+  preferredSession: string;
+  concern: string;
+  notes?: string;
+  timestamp: string;
+}): Promise<boolean> {
+  const tasks: Promise<Response>[] = [];
+
+  const webhookUrl = process.env.BOOKING_WEBHOOK_URL;
+  if (webhookUrl) {
+    tasks.push(
+      fetch(webhookUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      })
+    );
+  }
+
+  const resendKey = process.env.RESEND_API_KEY;
+  const notifyEmail = process.env.BOOKING_NOTIFY_EMAIL;
+  if (resendKey && notifyEmail) {
+    const fromAddr =
+      process.env.RESEND_FROM_EMAIL || 'appointments@drgauravsharma.clinic';
+    tasks.push(
+      fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${resendKey}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          from: fromAddr,
+          to: [notifyEmail],
+          subject: `[OPD Request ${payload.bookingId}] ${payload.fullName} — ${payload.concern}`,
+          text: [
+            `Booking Reference: ${payload.bookingId}`,
+            `Patient Name: ${payload.fullName}`,
+            `Phone: ${payload.phoneNumber}`,
+            `Preferred Date: ${payload.preferredDate} (${payload.preferredSession})`,
+            `Concern: ${payload.concern}`,
+            payload.notes ? `Clinical Notes: ${payload.notes}` : '',
+            `Submitted At: ${payload.timestamp}`,
+          ]
+            .filter(Boolean)
+            .join('\n'),
+        }),
+      })
+    );
+  }
+
+  if (tasks.length === 0) return false;
+  const results = await Promise.allSettled(tasks);
+  return results.some((r) => r.status === 'fulfilled' && r.value.ok);
+}
+
 export async function submitBookingConsultation(
   prevState: any,
   formData: FormData
 ): Promise<BookingResponse> {
   const fullName = ((formData.get('fullName') as string) || '').trim();
-  const phoneNumber = ((formData.get('phoneNumber') as string) || '').trim();
+  const rawPhone = ((formData.get('phoneNumber') as string) || '').trim();
+  const phoneNumber = rawPhone.replace(/[\s()-]/g, '');
   const preferredDate = ((formData.get('preferredDate') as string) || '').trim();
   const preferredSession = ((formData.get('preferredSession') as string) || '').trim();
   const concern = ((formData.get('concern') as string) || '').trim();
@@ -85,7 +147,7 @@ export async function submitBookingConsultation(
     };
   }
 
-  // 3. Rate limiting check by phone number
+  // 3. Rate limiting check by sanitized phone number
   const now = Date.now();
   const lastSubmission = rateLimitMap.get(phoneNumber);
   if (lastSubmission && now - lastSubmission < 30000) {
@@ -98,8 +160,21 @@ export async function submitBookingConsultation(
 
   // Generate unique booking reference
   const bookingId = `GS-${Math.floor(100000 + Math.random() * 900000)}`;
+  const timestamp = new Date().toISOString();
 
-  // Log clinical booking request for clinic records
+  // Dispatch to configured clinic webhook / email provider (optional env)
+  const persisted = await dispatchBookingNotifications({
+    bookingId,
+    fullName,
+    phoneNumber,
+    preferredDate,
+    preferredSession,
+    concern,
+    notes: notes || undefined,
+    timestamp,
+  });
+
+  // Log clinical booking request for server telemetry
   console.log('[CLINIC BOOKING SUBMISSION]', {
     bookingId,
     fullName,
@@ -107,12 +182,14 @@ export async function submitBookingConsultation(
     preferredDate,
     preferredSession,
     concern,
-    timestamp: new Date().toISOString(),
+    persisted,
+    timestamp,
   });
 
   return {
     success: true,
-    message: 'Your appointment consultation request has been received. Our clinic desk will verify doctor availability and confirm your time slot shortly.',
+    persisted,
+    message: 'Your appointment consultation request has been received. Please confirm your slot via WhatsApp or call +91 97602 30687.',
     data: {
       bookingId,
       fullName,

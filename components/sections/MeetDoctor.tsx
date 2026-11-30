@@ -206,12 +206,12 @@ export function MeetDoctor() {
 
             <Reveal direction="up" distance={20} delay={0.4}>
               <div className="pt-4 flex flex-wrap items-center gap-4">
-                <Button href="/about" variant="primary" size="md">
+                <Button href={`/${locale}/about`} variant="primary" size="md">
                   {t('viewFullProfile')}
                   <ArrowRight className="w-4 h-4 ml-1" />
                 </Button>
 
-                <Button href="/credentials" variant="secondary" size="md">
+                <Button href={`/${locale}/credentials`} variant="secondary" size="md">
                   <ShieldCheck className="w-4 h-4 mr-1 text-[#0D7E8A]" />
                   {isHi ? 'यूपीएमसी पंजीकरण सत्यापन' : 'Verify UPMC Registration'}
                 </Button>

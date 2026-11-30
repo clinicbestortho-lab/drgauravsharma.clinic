@@ -29,11 +29,25 @@ export async function generateMetadata({
   });
 }
 
-export default function PatientStoriesPage() {
+export default async function PatientStoriesPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+
   return (
     <div className="bg-[#FAF8F4] min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
-        <Breadcrumbs items={[{ label: 'Patient Stories', href: '/patient-stories', active: true }]} />
+        <Breadcrumbs
+          items={[
+            {
+              label: locale === 'hi' ? 'मरीजों के अनुभव' : 'Patient Stories',
+              href: `/${locale}/patient-stories`,
+              active: true,
+            },
+          ]}
+        />
       </div>
 
       <header className="py-12 md:py-16 bg-white border-b border-[#EAE4D9]">
@@ -84,8 +98,8 @@ export default function PatientStoriesPage() {
             </div>
 
             <div className="pt-2">
-              <Button href="/contact" variant="primary" size="md">
-                Schedule Personal Clinical Evaluation
+              <Button href={`/${locale}/contact`} variant="primary" size="md">
+                {locale === 'hi' ? 'व्यक्तिगत क्लिनिकल परामर्श समय लें' : 'Schedule Personal Clinical Evaluation'}
               </Button>
             </div>
           </div>

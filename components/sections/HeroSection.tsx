@@ -80,10 +80,10 @@ export function HeroSection() {
             </Reveal>
 
             <Reveal direction="up" distance={20} delay={0.15}>
-              <h1 className="font-serif text-[28px] sm:text-4xl lg:text-[46px] xl:text-[52px] font-bold text-[#0F2744] leading-[1.12] tracking-tight">
+              <h1 className="font-serif text-[28px] sm:text-4xl lg:text-[44px] xl:text-[50px] font-bold text-[#0F2744] leading-[1.12] tracking-tight">
                 {isHi
-                  ? 'आपकी गतिशीलता व रिकवरी को समर्पित ऑर्थोपेडिक देखभाल।'
-                  : 'Orthopaedic Care, Built Around Your Recovery.'}
+                  ? 'जोड़ प्रत्यारोपण (TKR व THR), आर्थ्रोस्कोपी एवं ट्रॉमा सर्जरी।'
+                  : 'Joint Replacement (TKR & THR), Arthroscopy & Trauma Surgery.'}
               </h1>
             </Reveal>
 

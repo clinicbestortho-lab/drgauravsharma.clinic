@@ -111,17 +111,17 @@ export const DOCTOR_PROFILE: DoctorProfile = {
   registrationCouncil: 'U.P. Medical Council (UPMC)',
   hindiRegistrationCouncil: 'उत्तर प्रदेश मेडिकल काउंसिल (UPMC)',
   bioShort:
-    'Consultant orthopaedic and joint replacement surgeon in Sikandra, Agra with over two decades of dedicated bone, joint, and reconstructive surgical practice. Structured around clinical integrity, clear diagnosis, and joint preservation first.',
+    'Senior orthopaedic, joint replacement, arthroscopy, and trauma surgeon in Sikandra, Agra with 20+ years of surgical experience specializing in Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Revision Arthroplasty, and Complex Fracture Surgery.',
   hindiBioShort:
-    'सिकंदरा, आगरा में दो दशकों से अधिक समय से सेवारत वरिष्ठ हड्डी एवं जोड़ प्रत्यारोपण विशेषज्ञ। गहन नैदानिक परीक्षण, स्पष्ट निदान और जोड़ों के प्राकृतिक संरक्षण को प्राथमिकता।',
+    'सिकंदरा, आगरा में 20+ वर्षों के सर्जिकल अनुभव वाले वरिष्ठ हड्डी, जोड़ प्रत्यारोपण (TKR व THR), आर्थ्रोस्कोपी एवं ट्रॉमा सर्जन—टोटल नी रिप्लेसमेंट, टोटल हिप रिप्लेसमेंट, रिवीजन जॉइंट सर्जरी व फ्रैक्चर उपचार में विशेषज्ञ।',
   bioDetailed: [
     'Dr. Gaurav Sharma is an established consultant orthopaedic, trauma, and joint replacement surgeon practising in Sikandra, Agra. With more than 20 years of clinical and surgical experience, he earned his M.B.B.S. from Sarojini Naidu Medical College (SNMC), Agra and completed his M.S. (Orthopaedics) from Maharani Laxmi Bai (MLB) Medical College, Jhansi.',
-    'His clinical practice centres on comprehensive physical examination, transparent clinical reasoning, and conservative joint preservation wherever viable. When surgical intervention becomes necessary—such as in advanced osteoarthritis, acute sports tears, or complex skeletal trauma—he performs tissue-preserving primary and revision joint replacements and arthroscopic procedures aimed at rapid early mobilisation.',
+    'His surgical practice centres on tissue-sparing Total Knee Replacement (TKR), Partial / Unicondylar Knee Replacement (UKA), Total Hip Replacement (THR), Revision Joint Reconstruction, Knee & Shoulder Arthroscopy (ACL/PCL, Meniscus, Rotator Cuff), and Complex Fracture Fixation (ORIF & Interlocking Nailing), paired with direct X-ray/MRI film evaluation and evidence-based non-surgical care.',
     'Practising at Satyam Complex, Sikandra, he serves patients from across Agra, Sikandra, Bodla, Dayalbagh, Runakta, and neighbouring Western Uttar Pradesh districts.',
   ],
   hindiBioDetailed: [
     'डॉ. गौरव शर्मा सिकंदरा, आगरा में एक प्रतिष्ठित कंसल्टेंट ऑर्थोपेडिक, ट्रॉमा व जोड़ प्रत्यारोपण सर्जन हैं। 20 वर्षों से अधिक के सर्जिकल अनुभव के साथ, उन्होंने एम.बी.बी.एस. सरोजिनी नायडू मेडिकल कॉलेज (SNMC), आगरा तथा एम.एस. (हड्डी रोग) की उपाधि महारानी लक्ष्मीबाई (MLB) मेडिकल कॉलेज, झांसी से प्राप्त की।',
-    'उनकी क्लिनिकल पद्धति का मुख्य आधार संपूर्ण शारीरिक जांच, पारदर्शी चिकित्सकीय संवाद तथा जब तक संभव हो बिना सर्जरी जोड़ों का संरक्षण है। जब सर्जरी आवश्यक हो जाती है—जैसे घुटने का गंभीर घिसाव (आर्थराइटिस), लिगामेंट इंजरी या जटिल फ्रैक्चर—वे ऊतकों को सुरक्षित रखने वाली उन्नत तकनीकों से शीघ्र रिकवरी सुनिश्चित करते हैं।',
+    'उनकी शल्य एवं क्लिनिकल विशेषज्ञता में टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), रिवीजन जॉइंट सर्जरी, दूरबीन आर्थ्रोस्कोपी (ACL व कंधा) और जटिल फ्रैक्चर फिक्सेशन (ORIF/नेलिंग) के साथ-साथ प्रत्यक्ष एक्स-रे समीक्षा और गैर-सर्जिकल जोड़ उपचार शामिल हैं।',
     'सत्यम कॉम्प्लेक्स, सिकंदरा में स्थित क्लिनिक के माध्यम से वे आगरा, सिकंदरा, बोदला, दयालबाग, रुनकता तथा आसपास के पश्चिमी उत्तर प्रदेश के मरीजों को विश्वसनीय सेवाएं दे रहे हैं।',
   ],
   focusAreas: [

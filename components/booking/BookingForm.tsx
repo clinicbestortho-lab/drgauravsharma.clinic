@@ -22,6 +22,31 @@ import { Button } from '../ui/Button';
 import { motion } from 'motion/react';
 import { EASE } from '@/lib/animations';
 
+function resolveConcernOption(raw: string, isHi: boolean, options: string[]): string {
+  const defaultOpt = options[0];
+  if (!raw) return defaultOpt;
+  if (options.includes(raw)) return raw;
+
+  const q = raw.toLowerCase();
+  const idxMap: [RegExp, number][] = [
+    [/total-knee|tkr|knee-consultation|knee-pain|knee|complex-knee|complex-revision|joint-replacement/, 1],
+    [/partial-knee|uka/, 2],
+    [/total-hip|thr|bipolar|hip|pelvis|avn/, 3],
+    [/acl|pcl|ligament|arthroscop/, 4],
+    [/meniscus/, 5],
+    [/shoulder|rotator/, 6],
+    [/spine|back|sciatica|disc|neck|cervical/, 7],
+    [/fracture|orif|nailing|trauma|ankle|elbow|wrist|foot/, 8],
+    [/second-opinion/, 9],
+    [/carpal|trigger|daycare|de-quervain|hand/, 10],
+  ];
+
+  for (const [re, idx] of idxMap) {
+    if (re.test(q) && options[idx]) return options[idx];
+  }
+  return defaultOpt;
+}
+
 export function BookingForm({ initialConcern }: { initialConcern?: string }) {
   const locale = useLocale();
   const isHi = locale === 'hi';
@@ -29,37 +54,6 @@ export function BookingForm({ initialConcern }: { initialConcern?: string }) {
 
   const searchParams = useSearchParams();
   const queryConcern = searchParams?.get('concern') || initialConcern || '';
-
-  const [isPending, startTransition] = useTransition();
-  const [response, setResponse] = useState<BookingResponse | null>(null);
-
-  // Form field state
-  const [fullName, setFullName] = useState('');
-  const [phoneNumber, setPhoneNumber] = useState('');
-  const [preferredDate, setPreferredDate] = useState('');
-  const [preferredSession, setPreferredSession] = useState<'morning' | 'evening' | 'sunday'>('morning');
-  const [concern, setConcern] = useState(
-    queryConcern || (isHi ? 'सामान्य ऑर्थोपेडिक परामर्श' : 'General Orthopaedic Consultation')
-  );
-  const [notes, setNotes] = useState('');
-
-  // Calculate tomorrow's date string for input min
-  const tomorrow = new Date();
-  tomorrow.setDate(tomorrow.getDate() + 1);
-  const minDateString = tomorrow.toISOString().split('T')[0];
-
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const formData = new FormData(e.currentTarget);
-
-    startTransition(async () => {
-      const res = await submitBookingConsultation(null, formData);
-      setResponse(res);
-      if (res.success) {
-        window.scrollTo({ top: 120, behavior: 'smooth' });
-      }
-    });
-  };
 
   // Pre-aggregated concern list
   const concernOptions = isHi
@@ -92,12 +86,43 @@ export function BookingForm({ initialConcern }: { initialConcern?: string }) {
         'Other Joint or Bone Condition',
       ];
 
+  const [isPending, startTransition] = useTransition();
+  const [response, setResponse] = useState<BookingResponse | null>(null);
+
+  // Form field state
+  const [fullName, setFullName] = useState('');
+  const [phoneNumber, setPhoneNumber] = useState('');
+  const [preferredDate, setPreferredDate] = useState('');
+  const [preferredSession, setPreferredSession] = useState<'morning' | 'evening' | 'sunday'>('morning');
+  const [concern, setConcern] = useState(() =>
+    resolveConcernOption(queryConcern, isHi, concernOptions)
+  );
+  const [notes, setNotes] = useState('');
+
+  // Allow same-day consultation requests as well as upcoming dates
+  const minDateString = new Date().toLocaleDateString('en-CA');
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const formData = new FormData(e.currentTarget);
+
+    startTransition(async () => {
+      const res = await submitBookingConsultation(null, formData);
+      setResponse(res);
+      if (res.success) {
+        window.scrollTo({ top: 120, behavior: 'smooth' });
+      }
+    });
+  };
+
   if (response?.success && response.data) {
     const booking = response.data;
-    const whatsappDeepLink = `https://wa.me/${CLINIC_CONTACT.whatsappNumber}?text=${encodeURIComponent(
+    const trimmedNotes = notes.trim();
+    const waDigits = CLINIC_CONTACT.whatsappNumber.replace(/\+/g, '');
+    const whatsappDeepLink = `https://wa.me/${waDigits}?text=${encodeURIComponent(
       isHi
-        ? `नमस्ते डॉ. गौरव शर्मा क्लिनिक, मैंने ऑनलाइन अपॉइंटमेंट बुक किया है।\nरेफरेंस: ${booking.bookingId}\nनाम: ${booking.fullName}\nतारीख: ${booking.preferredDate} (${booking.preferredSession})\nसमस्या: ${booking.concern}`
-        : `Hello Dr. Gaurav Sharma Clinic, I have requested an appointment.\nRef: ${booking.bookingId}\nName: ${booking.fullName}\nDate: ${booking.preferredDate} (${booking.preferredSession})\nConcern: ${booking.concern}`
+        ? `नमस्ते डॉ. गौरव शर्मा क्लिनिक, मैंने ऑनलाइन अपॉइंटमेंट अनुरोध दर्ज किया है।\nरेफरेंस: ${booking.bookingId}\nनाम: ${booking.fullName}\nमोबाइल: ${booking.phoneNumber}\nतारीख: ${booking.preferredDate} (${booking.preferredSession})\nसमस्या: ${booking.concern}${trimmedNotes ? `\nविवरण: ${trimmedNotes}` : ''}`
+        : `Hello Dr. Gaurav Sharma Clinic, I have requested an appointment.\nRef: ${booking.bookingId}\nName: ${booking.fullName}\nPhone: ${booking.phoneNumber}\nDate: ${booking.preferredDate} (${booking.preferredSession})\nConcern: ${booking.concern}${trimmedNotes ? `\nNotes: ${trimmedNotes}` : ''}`
     )}`;
 
     return (
@@ -139,9 +164,9 @@ export function BookingForm({ initialConcern }: { initialConcern?: string }) {
                 : t('sundaySession')}
             </span>
           </div>
-          <div className="flex justify-between py-1">
-            <span className="text-[#7C8894]">{t('concernLabel')}:</span>
-            <span className="font-semibold text-[#0F2744] truncate max-w-[200px]">
+          <div className="flex flex-col sm:flex-row sm:justify-between gap-1 py-1">
+            <span className="text-[#7C8894] shrink-0">{t('concernLabel')}:</span>
+            <span className="font-semibold text-[#0F2744] sm:text-right break-words">
               {booking.concern}
             </span>
           </div>
