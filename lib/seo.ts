@@ -80,9 +80,9 @@ export function buildMetadata({
       type: 'website',
       images: [
         {
-          url: `${SITE_URL}/og-default.jpg`,
-          width: 1200,
-          height: 630,
+          url: `${SITE_URL}/images/doctor-portrait.jpg`,
+          width: 2048,
+          height: 2048,
           alt: `Dr. Gaurav Sharma Orthopaedic Clinic, Sikandra, Agra`,
         },
       ],
@@ -91,7 +91,7 @@ export function buildMetadata({
       card: 'summary_large_image',
       title: fullTitle,
       description,
-      images: [`${SITE_URL}/og-default.jpg`],
+      images: [`${SITE_URL}/images/doctor-portrait.jpg`],
     },
     robots: {
       index: true,
@@ -121,16 +121,71 @@ export function getClinicJsonLd() {
     name: CLINIC_LOCATION.name,
     alternateName: "Dr. Gaurav Sharma Orthopaedic & Joint Clinic",
     url: SITE_URL,
-    logo: `${SITE_URL}/logo.png`,
-    image: `${SITE_URL}/clinic-facade.jpg`,
+    logo: `${SITE_URL}/images/logo/logo-icon-square.png`,
+    image: `${SITE_URL}/images/clinic/consultation-chamber.jpg`,
     telephone: CLINIC_CONTACT.primaryPhone,
-    priceRange: '₹₹',
+    priceRange: '₹500 OPD Consultation',
+    description:
+      'Consultant Orthopaedic, Joint Replacement, Arthroscopy & Trauma Clinic in Sikandra, Agra led by Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, UPMC 48757). In-person OPD consultations (₹500) and diagnostic X-ray/MRI film reviews at Satyam Complex, Sikandra, with full surgical care—Total Knee Replacement (TKR), Total Hip Replacement (THR), Arthroscopy, and 24/7 Fracture Fixation—performed at empanelled surgical hospitals in Agra under Ayushman Bharat (PM-JAY) and cashless TPA panels.',
     medicalSpecialty: [
       'Orthopedic',
       'OrthopedicSurgery',
       'SportsMedicine',
       'MusculoskeletalMedicine',
     ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Orthopaedic Consultations & Surgical Procedures',
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          name: 'In-Person Orthopaedic OPD Consultation & X-Ray Film Evaluation',
+          price: '500',
+          priceCurrency: 'INR',
+          availability: 'https://schema.org/InStock',
+          itemOffered: {
+            '@type': 'MedicalProcedure',
+            name: 'Orthopaedic Outpatient Consultation, Joint Examination & Viewbox X-Ray Review',
+          },
+        },
+        {
+          '@type': 'Offer',
+          name: 'Total Knee Replacement (TKR) & Partial Knee Replacement (UKA) Surgery',
+          priceCurrency: 'INR',
+          itemOffered: {
+            '@type': 'SurgicalProcedure',
+            name: 'Total Knee Replacement & Unicondylar Knee Arthroplasty',
+          },
+        },
+        {
+          '@type': 'Offer',
+          name: 'Total Hip Replacement (THR) & Bipolar Hemiarthroplasty Surgery',
+          priceCurrency: 'INR',
+          itemOffered: {
+            '@type': 'SurgicalProcedure',
+            name: 'Total Hip Replacement & Bipolar Hemiarthroplasty',
+          },
+        },
+        {
+          '@type': 'Offer',
+          name: 'Knee & Shoulder Arthroscopy (ACL/PCL, Meniscus & Rotator Cuff Surgery)',
+          priceCurrency: 'INR',
+          itemOffered: {
+            '@type': 'SurgicalProcedure',
+            name: 'Arthroscopic Ligament Reconstruction & Rotator Cuff Repair',
+          },
+        },
+        {
+          '@type': 'Offer',
+          name: 'Complex Fracture Fixation Surgery (ORIF & Closed Interlocking Nailing)',
+          priceCurrency: 'INR',
+          itemOffered: {
+            '@type': 'SurgicalProcedure',
+            name: 'Orthopaedic Trauma & Fracture Fixation Surgery',
+          },
+        },
+      ],
+    },
     knowsAbout: [
       'Total Knee Replacement (TKR)',
       'Partial / Unicondylar Knee Replacement (UKA)',
@@ -236,12 +291,29 @@ export function getPhysicianJsonLd() {
     name: DOCTOR_PROFILE.name,
     honorificPrefix: DOCTOR_PROFILE.honorific,
     jobTitle: DOCTOR_PROFILE.designation,
+    image: `${SITE_URL}/images/doctor-portrait.jpg`,
     description: DOCTOR_PROFILE.bioShort,
     medicalSpecialty: 'OrthopedicSurgery',
-    alumniOf: 'U.P. Medical University',
+    alumniOf: [
+      {
+        '@type': 'CollegeOrUniversity',
+        name: 'Sarojini Naidu Medical College (SNMC), Agra — M.B.B.S. (2004)',
+      },
+      {
+        '@type': 'CollegeOrUniversity',
+        name: 'Maharani Laxmi Bai (MLB) Medical College, Jhansi — M.S. Orthopaedics (2008)',
+      },
+    ],
     worksFor: {
       '@type': 'MedicalClinic',
       name: CLINIC_LOCATION.name,
+    },
+    makesOffer: {
+      '@type': 'Offer',
+      name: 'Orthopaedic Surgeon OPD Consultation (Sikandra, Agra)',
+      price: '500',
+      priceCurrency: 'INR',
+      url: `${SITE_URL}/contact`,
     },
     availableService: [
       ...[

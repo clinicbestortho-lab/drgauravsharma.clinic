@@ -91,6 +91,17 @@ export const FAQS: FaqItem[] = [
 
   // Clinic
   {
+    id: 'faq-opd-consultation-fee',
+    category: 'Clinic',
+    question: 'What is the OPD consultation fee for Dr. Gaurav Sharma in Sikandra, Agra?',
+    hindiQuestion: 'सिकंदरा, आगरा में डॉ. गौरव शर्मा की ओपीडी परामर्श फीस (Consultation Fee) कितनी है?',
+    answer:
+      'The in-person OPD consultation fee at Dr. Gaurav Sharma Orthopaedic Clinic, Sikandra, Agra is ₹500 (payable at the clinic desk). It includes a physical orthopaedic examination and direct review of your X-ray or MRI films on the clinic viewbox. Note that older ₹200 listings on external third-party directories are outdated. Inpatient surgeries also support Ayushman Bharat (PM-JAY) and cashless TPA insurance panels at empanelled partner hospitals.',
+    hindiAnswer:
+      'सिकंदरा, आगरा स्थित डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक में प्रत्यक्ष ओपीडी परामर्श शुल्क ₹500 है। इसमें विस्तृत शारीरिक हड्डी व जोड़ जांच और व्यूबॉक्स पर आपके एक्स-रे/एमआरआई की प्रत्यक्ष समीक्षा शामिल है (कुछ बाहरी वेबसाइटों पर दिखने वाला ₹200 शुल्क पुराना व अमान्य है)। भर्ती व सर्जरी हेतु संबद्ध अस्पतालों में आयुष्मान भारत (PM-JAY) व कैशलेस टीपीए बीमा सुविधा भी उपलब्ध है।',
+    doctorReviewFlag: false,
+  },
+  {
     id: 'faq-clinic-location-landmark',
     category: 'Clinic',
     question: 'Where is the clinic located and what is the landmark in Sikandra?',
@@ -125,6 +136,17 @@ export const FAQS: FaqItem[] = [
   },
 
   // General
+  {
+    id: 'faq-surgical-and-opd-scope',
+    category: 'General',
+    question: 'Does Dr. Gaurav Sharma perform joint replacement and trauma surgeries, or only non-surgical OPD consultations?',
+    hindiQuestion: 'क्या डॉ. गौरव शर्मा केवल बिना सर्जरी वाला ओपीडी परामर्श देते हैं या प्रमुख ऑर्थोपेडिक सर्जरी भी करते हैं?',
+    answer:
+      'Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics) is an active Consultant Orthopaedic, Joint Replacement, Arthroscopy, and Trauma Surgeon—not limited to non-surgical consultations. While outpatient OPD visits, X-ray viewbox evaluations, and plaster procedures take place at his Sikandra clinic, Dr. Sharma personally performs Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Revision Arthroplasty, ACL/PCL & Shoulder Arthroscopy, and Complex Fracture Fixation (ORIF & Interlocking Nailing) at empanelled surgical hospitals in Agra.',
+    hindiAnswer:
+      'डॉ. गौरव शर्मा (M.B.B.S., M.S. Orthopaedics) एक अनुभवी जोड़ प्रत्यारोपण, आर्थ्रोस्कोपी और ट्रॉमा सर्जन हैं—उनकी सेवाएं केवल गैर-सर्जिकल ओपीडी तक सीमित नहीं हैं। सिकंदरा क्लिनिक में ओपीडी जांच, एक्स-रे समीक्षा और प्लास्टर उपचार के साथ-साथ डॉ. शर्मा आगरा के संबद्ध सर्जिकल अस्पतालों में स्वयं टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), रिवीजन सर्जरी, एसीएल/शोल्डर आर्थ्रोस्कोपी और जटिल फ्रैक्चर ऑपरेशन (ORIF व नेलिंग) करते हैं।',
+    doctorReviewFlag: false,
+  },
   {
     id: 'faq-second-opinion',
     category: 'General',
