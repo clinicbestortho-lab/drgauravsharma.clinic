@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { SURGERIES } from '@/content/surgeries';
 import { FAQS } from '@/content/faqs';
-import { buildMetadata, getMedicalProcedureJsonLd } from '@/lib/seo';
+import { buildLocalSnippet, buildMetadata, getMedicalProcedureJsonLd } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -111,7 +111,15 @@ export async function generateMetadata({
 
   const isHi = locale === 'hi';
   const title = isHi && surgery.hindiTitle ? surgery.hindiTitle : surgery.title;
-  const desc = isHi && surgery.hindiSummary ? surgery.hindiSummary : surgery.summary;
+  const rawDesc = isHi && surgery.hindiSummary ? surgery.hindiSummary : surgery.summary;
+  const shortTitle = isHi && surgery.hindiShortTitle ? surgery.hindiShortTitle : surgery.shortTitle;
+  const desc = buildLocalSnippet(
+    rawDesc,
+    isHi
+      ? `आगरा में डॉ. गौरव शर्मा (MS Ortho) द्वारा ${shortTitle}।`
+      : `${shortTitle} in Agra by Dr. Gaurav Sharma (MS Ortho).`,
+    isHi ? 'आयुष्मान PM-JAY व TPA उपलब्ध।' : 'Ayushman PM-JAY & TPA.'
+  );
 
   return buildMetadata({
     title: isHi ? `${title}` : `${title} in Agra`,

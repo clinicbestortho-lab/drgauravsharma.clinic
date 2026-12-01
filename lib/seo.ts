@@ -19,18 +19,41 @@ export const DEFAULT_DESCRIPTION =
 export const SEO_KEYWORDS = [
   'orthopaedic doctor in Agra',
   'knee replacement Agra',
+  'total knee replacement surgeon Agra',
+  'Ayushman knee replacement Agra',
   'Sikandra orthopaedic',
   'ACL surgery Agra',
   'shoulder pain doctor Agra',
   'fracture clinic Sikandra',
+  'fracture surgery Agra',
   'joint pain specialist Agra',
+  'revision knee replacement Agra',
   'Dr Gaurav Sharma orthopaedic surgeon',
   'orthopaedic surgeon near Mathura Firozabad Hathras',
   'knee replacement surgeon Aligarh Bharatpur Dholpur',
   'hip replacement surgeon Agra',
   'sports injury specialist Agra',
   'orthopaedic doctor Bodla Dayalbagh',
+  'हड्डी रोग विशेषज्ञ आगरा',
+  'घुटना प्रत्यारोपण आगरा',
+  'हड्डी डॉक्टर सिकंदरा आगरा',
 ];
+
+/** Builds a concise <=158-char localized meta description with local trust signals. */
+export function buildLocalSnippet(
+  summary: string,
+  prefix: string,
+  suffix: string,
+  maxLen = 158
+): string {
+  const full = `${prefix} ${summary} ${suffix}`.replace(/\s+/g, ' ').trim();
+  if (full.length <= maxLen) return full;
+  const withPrefix = `${prefix} ${summary}`.replace(/\s+/g, ' ').trim();
+  if (withPrefix.length <= maxLen) return withPrefix;
+  const cut = withPrefix.slice(0, maxLen - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${lastSpace > 80 ? cut.slice(0, lastSpace) : cut}…`;
+}
 
 export function buildMetadata({
   title,

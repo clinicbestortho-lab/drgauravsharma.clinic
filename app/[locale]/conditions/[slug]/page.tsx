@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { AREAS_OF_CARE } from '@/content/conditions';
 import { SURGERIES } from '@/content/surgeries';
 import { FAQS } from '@/content/faqs';
-import { buildMetadata } from '@/lib/seo';
+import { buildLocalSnippet, buildMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -43,7 +43,14 @@ export async function generateMetadata({
 
   const isHi = locale === 'hi';
   const title = isHi && area.hindiTitle ? area.hindiTitle : area.title;
-  const desc = isHi && area.hindiShortSummary ? area.hindiShortSummary : area.shortSummary;
+  const rawDesc = isHi && area.hindiShortSummary ? area.hindiShortSummary : area.shortSummary;
+  const desc = buildLocalSnippet(
+    rawDesc,
+    isHi
+      ? `आगरा में ${title} उपचार — डॉ. गौरव शर्मा (MS Ortho)।`
+      : `${title} in Agra by Dr. Gaurav Sharma (MS Ortho).`,
+    isHi ? 'OPD ₹500।' : 'OPD ₹500 • Ayushman & TPA.'
+  );
 
   return buildMetadata({
     title: isHi ? `${title}` : `${title} Treatment in Agra`,
