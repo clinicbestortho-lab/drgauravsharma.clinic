@@ -2,7 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { buildMetadata } from '@/lib/seo';
 import { HeroSection } from '@/components/sections/HeroSection';
-import { SymptomNavigator } from '@/components/sections/SymptomNavigator';
+import { LazySymptomNavigator } from '@/components/sections/LazySymptomNavigator';
 import { MeetDoctor } from '@/components/sections/MeetDoctor';
 import { DoctorPhilosophy } from '@/components/sections/DoctorPhilosophy';
 import { CredentialsStrip } from '@/components/sections/CredentialsStrip';
@@ -24,12 +24,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'वरिष्ठ हड्डी एवं जोड़ प्रत्यारोपण विशेषज्ञ सिकंदरा आगरा'
-        : 'Consultant Orthopaedic & Joint Replacement Care | Sikandra, Agra',
+        ? 'घुटना व कूल्हा प्रत्यारोपण सर्जन आगरा (TKR • THR)'
+        : 'Knee & Hip Replacement Surgeon in Agra (TKR • THR)',
     description:
       locale === 'hi'
-        ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (एम.एस. ऑर्थोपेडिक्स, 20+ वर्ष सर्जिकल अनुभव) द्वारा टोटल नी रिप्लेसमेंट (TKR), हिप रिप्लेसमेंट (THR), आर्थ्रोस्कोपी (ACL/कंधा) व फ्रैक्चर सर्जरी।'
-        : 'Senior Orthopaedic & Joint Replacement Surgeon in Sikandra, Agra — Dr. Gaurav Sharma (MS Orthopaedics, 20+ Yrs Surgical Exp). Specializing in Total Knee Replacement (TKR), Total Hip Replacement (THR), Arthroscopic ACL & Shoulder Surgery, Revision Arthroplasty, and Fracture Trauma Surgery.',
+        ? 'डॉ. गौरव शर्मा (MS ऑर्थो, 20+ वर्ष अनुभव) — सिकंदरा, आगरा में टोटल नी रिप्लेसमेंट (TKR), हिप रिप्लेसमेंट (THR), आर्थ्रोस्कोपी व फ्रैक्चर सर्जरी। ओपीडी ₹500।'
+        : 'Dr. Gaurav Sharma (MS Orthopaedics, 20+ yrs exp) — Total Knee Replacement (TKR), Hip Replacement (THR), Arthroscopy & Trauma Surgery in Agra. OPD ₹500.',
     locale: locale as 'en' | 'hi',
     path: '/',
   });
@@ -42,7 +42,7 @@ export default function HomePage() {
       <HeroSection />
 
       {/* 2. Symptom Navigator ("Where Does It Hurt?") */}
-      <SymptomNavigator />
+      <LazySymptomNavigator />
 
       {/* 3. Meet the Doctor */}
       <MeetDoctor />

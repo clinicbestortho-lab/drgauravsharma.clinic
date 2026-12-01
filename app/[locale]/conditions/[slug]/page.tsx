@@ -10,6 +10,7 @@ import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { BookingCTA } from '@/components/layout/BookingCTA';
+import { QuickCallbackForm } from '@/components/booking/QuickCallbackForm';
 import { CLINIC_CONTACT } from '@/lib/clinic';
 import { routing } from '@/i18n/routing';
 import {
@@ -45,7 +46,7 @@ export async function generateMetadata({
   const desc = isHi && area.hindiShortSummary ? area.hindiShortSummary : area.shortSummary;
 
   return buildMetadata({
-    title: `${title} | डॉ. गौरव शर्मा आगरा`,
+    title: isHi ? `${title}` : `${title} Treatment in Agra`,
     description: desc,
     path: `/conditions/${area.slug}`,
     locale: locale as 'en' | 'hi',
@@ -267,6 +268,13 @@ export default async function ConditionDetailPage({
             ))}
           </div>
         </section>
+
+        {/* Inline Fast Consultation Callback */}
+        <QuickCallbackForm
+          concern={area.title}
+          hindiConcern={area.hindiTitle || area.title}
+          locale={locale as 'en' | 'hi'}
+        />
       </div>
 
       <BookingCTA

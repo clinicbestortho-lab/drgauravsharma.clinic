@@ -11,6 +11,7 @@ import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { ComplianceBanner } from '@/components/ui/ComplianceBanner';
 import { BookingCTA } from '@/components/layout/BookingCTA';
+import { QuickCallbackForm } from '@/components/booking/QuickCallbackForm';
 import { CLINIC_CONTACT } from '@/lib/clinic';
 import { routing } from '@/i18n/routing';
 import {
@@ -113,7 +114,7 @@ export async function generateMetadata({
   const desc = isHi && surgery.hindiSummary ? surgery.hindiSummary : surgery.summary;
 
   return buildMetadata({
-    title: `${title} | डॉ. गौरव शर्मा आगरा`,
+    title: isHi ? `${title}` : `${title} in Agra`,
     description: desc,
     path: `/surgeries/${surgery.slug}`,
     locale: locale as 'en' | 'hi',
@@ -457,6 +458,13 @@ export default async function SurgeryDetailPage({
             </div>
           </section>
         )}
+
+        {/* Inline Fast Surgical Callback */}
+        <QuickCallbackForm
+          concern={surgery.title}
+          hindiConcern={surgery.hindiTitle || surgery.title}
+          locale={locale as 'en' | 'hi'}
+        />
 
         {/* Ethical Compliance Banner */}
         <ComplianceBanner showCta={true} ctaConcern={surgery.slug} />

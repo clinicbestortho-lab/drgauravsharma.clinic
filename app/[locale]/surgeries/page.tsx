@@ -51,6 +51,22 @@ export default async function SurgeriesIndexPage({
         <SurgeriesSection asH1 />
       </div>
 
+      {/* All-Agra & 150km Surgical Catchment AEO Summary */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
+        <div className="rounded-3xl bg-white border border-[#E2DBD0] p-6 sm:p-8 shadow-xs space-y-3">
+          <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#0F2744]">
+            {isHi
+              ? 'संपूर्ण आगरा व आसपास के जिलों हेतु जोड़ प्रत्यारोपण एवं ऑर्थोपेडिक सर्जरी'
+              : 'Orthopaedic & Joint Replacement Surgery Across All of Agra & Nearby Districts'}
+          </h2>
+          <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
+            {isHi
+              ? 'सिकंदरा, दयालबाग, कमला नगर, खंदारी, संजय प्लेस, ताजगंज, फतेहाबाद रोड, शाहगंज व आगरा कैंट के साथ मथुरा, फिरोजाबाद, हाथरस, अलीगढ़, भरतपुर व धौलपुर से आने वाले मरीजों के लिए डॉ. गौरव शर्मा (MS ऑर्थोपेडिक्स) टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), रिवीजन जॉइंट सर्जरी, आर्थ्रोस्कोपी व जटिल फ्रैक्चर सर्जरी (आयुष्मान भारत PM-JAY व कैशलेस TPA सुविधा सहित) करते हैं।'
+              : 'Serving patients from Sikandra, Dayalbagh, Kamla Nagar, Khandari, Sanjay Place, Tajganj, Fatehabad Road, Shahganj, Agra Cantt, and nearby districts (Mathura, Firozabad, Hathras, Aligarh, Bharatpur, Dholpur), Dr. Gaurav Sharma performs Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Revision Arthroplasty, ACL/Shoulder Arthroscopy, and ORIF Trauma Surgery with Day-1 mobilization and Ayushman Bharat (PM-JAY) / cashless TPA support.'}
+          </p>
+        </div>
+      </section>
+
       <BookingCTA
         concern="surgical-evaluation"
         title={

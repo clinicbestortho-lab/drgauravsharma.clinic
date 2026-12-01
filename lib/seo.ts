@@ -14,7 +14,7 @@ export const SITE_URL =
 export const SITE_NAME =
   'Dr. Gaurav Sharma Orthopaedic Clinic | Sikandra, Agra';
 export const DEFAULT_DESCRIPTION =
-  'Senior Orthopaedic & Joint Replacement Surgeon in Sikandra, Agra — Dr. Gaurav Sharma (MBBS SNMC Agra, MS Orthopaedics MLB Jhansi, UPMC Reg. 48757, 20+ Yrs Surgical Exp). Specializing in Total Knee Replacement (TKR), Total Hip Replacement (THR), Arthroscopic ACL & Shoulder Surgery, Revision Arthroplasty, and 24/7 Fracture Trauma Surgery.';
+  'Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, UPMC 48757) — Knee & Hip Replacement (TKR, THR, UKA), Arthroscopy & Trauma Surgeon in Sikandra, Agra. OPD ₹500; Ayushman PM-JAY & TPA.';
 
 export const SEO_KEYWORDS = [
   'orthopaedic doctor in Agra',
@@ -43,9 +43,13 @@ export function buildMetadata({
   path?: string;
   locale?: 'en' | 'hi';
 }): Metadata {
-  const fullTitle = `${title} | Dr. Gaurav Sharma Orthopaedics, Sikandra Agra`;
+  const suffix =
+    locale === 'hi' ? 'डॉ. गौरव शर्मा, आगरा' : 'Dr. Gaurav Sharma, Agra';
+  const hasBrand =
+    title.includes('Dr. Gaurav Sharma') || title.includes('डॉ. गौरव शर्मा');
+  const fullTitle = hasBrand ? title : `${title} | ${suffix}`;
   const cleanPath = path.startsWith('/') ? path : `/${path}`;
-  const enUrl = `${SITE_URL}${cleanPath}`;
+  const enUrl = `${SITE_URL}${cleanPath === '/' ? '' : cleanPath}`;
   const hiUrl = `${SITE_URL}/hi${cleanPath === '/' ? '' : cleanPath}`;
   const canonicalUrl = locale === 'hi' ? hiUrl : enUrl;
 
@@ -60,6 +64,7 @@ export function buildMetadata({
       languages: {
         'en-IN': enUrl,
         'hi-IN': hiUrl,
+        'x-default': enUrl,
       },
       types: {
         'application/rss+xml': `${SITE_URL}/feed.xml`,
