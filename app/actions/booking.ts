@@ -43,11 +43,18 @@ async function dispatchBookingNotifications(payload: {
 
   const webhookUrl = process.env.BOOKING_WEBHOOK_URL;
   if (webhookUrl) {
+    const secret = process.env.BOOKING_WEBHOOK_SECRET;
     tasks.push(
       fetch(webhookUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
+        redirect: 'follow',
+        signal: AbortSignal.timeout(8000),
+        body: JSON.stringify({
+          ...payload,
+          ...(secret ? { secret } : {}),
+          source: 'drgauravsharma.clinic',
+        }),
       })
     );
   }

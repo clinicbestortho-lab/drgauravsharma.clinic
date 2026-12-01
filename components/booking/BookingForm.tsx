@@ -127,62 +127,79 @@ export function BookingForm({ initialConcern }: { initialConcern?: string }) {
 
     return (
       <motion.div
-        initial={{ opacity: 0, scale: 0.95 }}
+        initial={{ opacity: 0, scale: 0.96 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.4, ease: EASE.power3Out }}
-        className="rounded-3xl bg-white border border-[#E2DBD0] p-8 sm:p-12 shadow-md text-center max-w-2xl mx-auto space-y-6"
+        className="rounded-3xl bg-white border border-[#E2DBD0] shadow-md max-w-2xl mx-auto overflow-hidden"
       >
-        <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto shadow-inner">
-          <CheckCircle2 className="w-9 h-9" />
-        </div>
-
-        <div className="space-y-2">
-          <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#0D7E8A]">
+        {/* Clinic Navy Header */}
+        <div className="bg-[#0F2744] px-6 sm:px-10 py-6 text-white text-center space-y-2">
+          <div className="w-12 h-12 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center mx-auto">
+            <CheckCircle2 className="w-7 h-7" />
+          </div>
+          <span className="inline-block text-[11px] font-mono font-bold uppercase tracking-wider text-[#38BDF8] bg-white/10 px-3 py-0.5 rounded-full">
             Reference #{booking.bookingId}
           </span>
-          <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#0F2744]">
+          <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white">
             {t('successTitle')}
           </h3>
-          <p className="text-sm text-[#566474] leading-relaxed max-w-lg mx-auto">
+        </div>
+
+        <div className="p-6 sm:p-10 text-center space-y-6">
+          <p className="text-sm sm:text-base text-[#475569] leading-relaxed max-w-lg mx-auto">
             {t('successMsg', { name: booking.fullName, phone: booking.phoneNumber })}
           </p>
-        </div>
 
-        {/* Booking Summary Box */}
-        <div className="p-4 rounded-2xl bg-[#FAF8F4] border border-[#EAE4D9] text-left text-xs sm:text-sm space-y-2 max-w-md mx-auto">
-          <div className="flex justify-between py-1 border-b border-[#F0EBE1]">
-            <span className="text-[#7C8894]">{t('dateLabel')}:</span>
-            <span className="font-semibold text-[#0F2744]">{booking.preferredDate}</span>
+          {/* Booking Summary Box */}
+          <div className="p-4 sm:p-5 rounded-2xl bg-[#FAF8F4] border border-[#EAE4D9] text-left text-xs sm:text-sm space-y-2.5 max-w-md mx-auto">
+            <div className="flex justify-between py-1 border-b border-[#F0EBE1]">
+              <span className="text-[#7C8894]">{t('dateLabel')}:</span>
+              <span className="font-semibold text-[#0F2744]">{booking.preferredDate}</span>
+            </div>
+            <div className="flex justify-between py-1 border-b border-[#F0EBE1]">
+              <span className="text-[#7C8894]">{t('sessionLabel')}:</span>
+              <span className="font-semibold text-[#0F2744] capitalize">
+                {booking.preferredSession === 'morning'
+                  ? t('morningSession')
+                  : booking.preferredSession === 'evening'
+                  ? t('eveningSession')
+                  : t('sundaySession')}
+              </span>
+            </div>
+            <div className="flex flex-col sm:flex-row sm:justify-between gap-1 py-1 border-b border-[#F0EBE1]">
+              <span className="text-[#7C8894] shrink-0">{t('concernLabel')}:</span>
+              <span className="font-semibold text-[#0F2744] sm:text-right break-words">
+                {booking.concern}
+              </span>
+            </div>
+            <div className="flex justify-between py-1">
+              <span className="text-[#7C8894]">{isHi ? 'ओपीडी शुल्क:' : 'OPD Consultation:'}</span>
+              <span className="font-semibold text-[#0D7E8A]">
+                {isHi ? '₹500 (सिकंदरा क्लिनिक)' : '₹500 (Sikandra Clinic)'}
+              </span>
+            </div>
           </div>
-          <div className="flex justify-between py-1 border-b border-[#F0EBE1]">
-            <span className="text-[#7C8894]">{t('sessionLabel')}:</span>
-            <span className="font-semibold text-[#0F2744] capitalize">
-              {booking.preferredSession === 'morning'
-                ? t('morningSession')
-                : booking.preferredSession === 'evening'
-                ? t('eveningSession')
-                : t('sundaySession')}
-            </span>
-          </div>
-          <div className="flex flex-col sm:flex-row sm:justify-between gap-1 py-1">
-            <span className="text-[#7C8894] shrink-0">{t('concernLabel')}:</span>
-            <span className="font-semibold text-[#0F2744] sm:text-right break-words">
-              {booking.concern}
-            </span>
-          </div>
-        </div>
 
-        {/* WhatsApp Deep Link CTA */}
-        <div className="pt-2 space-y-3">
-          <a
-            href={whatsappDeepLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#25D366] text-white font-bold hover:bg-[#20bd5a] transition-colors shadow-md text-sm cursor-pointer"
-          >
-            <MessageSquare className="w-4 h-4 fill-white" />
-            <span>{t('sendWhatsapp')}</span>
-          </a>
+          {/* WhatsApp & Direct Call CTAs */}
+          <div className="pt-1 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a
+              href={whatsappDeepLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#25D366] text-white font-bold hover:bg-[#20bd5a] transition-colors shadow-md text-sm cursor-pointer"
+            >
+              <MessageSquare className="w-4 h-4 fill-white" />
+              <span>{t('sendWhatsapp')}</span>
+            </a>
+
+            <a
+              href={`tel:${CLINIC_CONTACT.primaryPhone}`}
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#0F2744]/8 text-[#0F2744] border border-[#0F2744]/15 font-semibold hover:bg-[#0F2744]/15 transition-colors text-sm"
+            >
+              <Phone className="w-4 h-4 text-[#0D7E8A]" />
+              <span>{CLINIC_CONTACT.displayPhone}</span>
+            </a>
+          </div>
 
           <p className="text-xs text-[#7C8894]">
             {t('bringReports')}
