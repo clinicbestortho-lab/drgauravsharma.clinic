@@ -28,8 +28,8 @@ export async function generateMetadata({
         : 'About Dr. Gaurav Sharma | Consultant Orthopaedic Surgeon Agra',
     description:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा का परिचय: एम.बी.बी.एस. (SNMC आगरा), एम.एस. ऑर्थोपेडिक्स (MLB झांसी), 20+ वर्ष सर्जिकल अनुभव, सत्यम कॉम्प्लेक्स, सिकंदरा, आगरा।'
-        : 'Profile of Dr. Gaurav Sharma: MBBS (SNMC Agra), MS Orthopaedics (MLB Medical College Jhansi), 20+ years surgical experience, practising at Satyam Complex, Sikandra, Agra.',
+        ? 'डॉ. गौरव शर्मा का परिचय: एम.बी.बी.एस. (2003, डॉ. बी.आर. अंबेडकर वि.वि./SNMC आगरा), एम.एस. ऑर्थोपेडिक्स (2008, बुंदेलखंड वि.वि./MLB झांसी), पूर्व असिस्टेंट प्रोफेसर (एफ.एच. मेडिकल कॉलेज टूंडला), 20+ वर्ष सर्जिकल अनुभव, सिकंदरा, आगरा।'
+        : 'Profile of Dr. Gaurav Sharma: MBBS (2003, Dr. B.R. Ambedkar Univ. / SNMC Agra), MS Orthopaedics (2008, Bundelkhand Univ. / MLB Jhansi), Ex-Assistant Professor (F.H. Medical College, Tundla), 20+ years surgical experience at Satyam Complex, Sikandra, Agra.',
     path: '/about',
     locale: locale as 'en' | 'hi',
   });
@@ -155,12 +155,12 @@ export default async function AboutPage({
               <GraduationCap className="w-6 h-6" />
             </div>
             <h3 className="font-serif text-lg font-bold text-[#0F2744]">
-              {isHi ? 'SNMC आगरा व MLB झांसी' : 'SNMC Agra & MLB Jhansi'}
+              {isHi ? 'SNMC आगरा (2003) व MLB झांसी (2008)' : 'SNMC Agra (2003) & MLB Jhansi (2008)'}
             </h3>
             <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
               {isHi
-                ? 'सरोजिनी नायडू मेडिकल कॉलेज (SNMC), आगरा से एम.बी.बी.एस. तथा महारानी लक्ष्मीबाई (MLB) मेडिकल कॉलेज, झांसी से एम.एस. (ऑर्थोपेडिक्स) की शिक्षा।'
-                : 'Completed M.B.B.S. from Sarojini Naidu Medical College (SNMC), Agra and M.S. (Orthopaedics) from Maharani Laxmi Bai (MLB) Medical College, Jhansi.'}
+                ? 'डॉ. बी.आर. अंबेडकर वि.वि. (SNMC आगरा) से 2003 में एम.बी.बी.एस., बुंदेलखंड वि.वि. (MLB झांसी) से 2008 में एम.एस., व एफ.एच. मेडिकल कॉलेज टूंडला में असिस्टेंट प्रोफेसर का अनुभव।'
+                : 'M.B.B.S. from Dr. B.R. Ambedkar Univ. / SNMC Agra (2003), M.S. (Orthopaedics) from Bundelkhand Univ. / MLB Jhansi (2008), and former Assistant Professor at F.H. Medical College, Tundla.'}
             </p>
           </div>
 

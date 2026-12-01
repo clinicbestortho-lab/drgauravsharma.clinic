@@ -78,6 +78,7 @@ export interface ClinicContact {
   emergencyPhone: string;
   displayEmergencyPhone: string;
   whatsappNumber: string;
+  email: string;
   whatsappPrefill: string;
   emergencyWhatsappPrefill: string;
   hindiEmergencyWhatsappPrefill: string;
@@ -105,23 +106,23 @@ export const DOCTOR_PROFILE: DoctorProfile = {
   hindiExperienceDisplay: '20+ वर्षों का समर्पित चिकित्सकीय व सर्जिकल अनुभव',
   designation: 'Consultant Orthopaedic & Joint Replacement Surgeon',
   hindiDesignation: 'कंसल्टेंट ऑर्थोपेडिक एवं जॉइंट रिप्लेसमेंट सर्जन',
-  formerDesignation: 'M.S. (Orthopaedics) — Joint Replacement, Arthroscopy & Spine',
-  hindiFormerDesignation: 'एम.एस. (ऑर्थोपेडिक्स) — जोड़ प्रत्यारोपण, आर्थ्रोस्कोपी व स्पाइन',
+  formerDesignation: 'Former Assistant Professor (Orthopaedics), F.H. Medical College, Tundla',
+  hindiFormerDesignation: 'पूर्व असिस्टेंट प्रोफेसर (ऑर्थोपेडिक्स), एफ.एच. मेडिकल कॉलेज, टूंडला',
   registrationNumber: '48757',
-  registrationCouncil: 'U.P. Medical Council (UPMC)',
-  hindiRegistrationCouncil: 'उत्तर प्रदेश मेडिकल काउंसिल (UPMC)',
+  registrationCouncil: 'U.P. Medical Council (UPMC) & MCI Reg. 48757/05/04/2004',
+  hindiRegistrationCouncil: 'उत्तर प्रदेश मेडिकल काउंसिल (UPMC) व MCI पंजी. 48757/05/04/2004',
   bioShort:
     'Senior orthopaedic, joint replacement, arthroscopy, and trauma surgeon in Sikandra, Agra with 20+ years of surgical experience specializing in Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Revision Arthroplasty, and Complex Fracture Surgery.',
   hindiBioShort:
     'सिकंदरा, आगरा में 20+ वर्षों के सर्जिकल अनुभव वाले वरिष्ठ हड्डी, जोड़ प्रत्यारोपण (TKR व THR), आर्थ्रोस्कोपी एवं ट्रॉमा सर्जन—टोटल नी रिप्लेसमेंट, टोटल हिप रिप्लेसमेंट, रिवीजन जॉइंट सर्जरी व फ्रैक्चर उपचार में विशेषज्ञ।',
   bioDetailed: [
-    'Dr. Gaurav Sharma is an established consultant orthopaedic, trauma, and joint replacement surgeon practising in Sikandra, Agra. With more than 20 years of clinical and surgical experience, he earned his M.B.B.S. from Sarojini Naidu Medical College (SNMC), Agra and completed his M.S. (Orthopaedics) from Maharani Laxmi Bai (MLB) Medical College, Jhansi.',
-    'His surgical practice centres on tissue-sparing Total Knee Replacement (TKR), Partial / Unicondylar Knee Replacement (UKA), Total Hip Replacement (THR), Revision Joint Reconstruction, Knee & Shoulder Arthroscopy (ACL/PCL, Meniscus, Rotator Cuff), and Complex Fracture Fixation (ORIF & Interlocking Nailing), paired with direct X-ray/MRI film evaluation and evidence-based non-surgical care.',
+    'Dr. Gaurav Sharma is an established consultant orthopaedic, trauma, and joint replacement surgeon practising in Sikandra, Agra. With more than 20 years of clinical and surgical experience, he earned his M.B.B.S. from Dr. B.R. Ambedkar University / Sarojini Naidu Medical College (SNMC), Agra (2003) and completed his M.S. (Orthopaedics) from Bundelkhand University / Maharani Laxmi Bai (MLB) Medical College, Jhansi (2008).',
+    'He previously served as Assistant Professor (Orthopaedics) at F.H. Medical College, Tundla and as Orthopaedic Consultant at Shanti Manglic Hospital (2009–2010), Heritage Hospital, and Moolchand Hospital (2016–2019) in Agra. His surgical practice centres on tissue-sparing Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Revision Joint Reconstruction, Knee & Shoulder Arthroscopy (ACL/PCL, Meniscus, Rotator Cuff), and Complex Fracture Fixation (ORIF & Interlocking Nailing).',
     'Practising at Satyam Complex, Sikandra, he serves patients from across Agra, Sikandra, Bodla, Dayalbagh, Runakta, and neighbouring Western Uttar Pradesh districts.',
   ],
   hindiBioDetailed: [
-    'डॉ. गौरव शर्मा सिकंदरा, आगरा में एक प्रतिष्ठित कंसल्टेंट ऑर्थोपेडिक, ट्रॉमा व जोड़ प्रत्यारोपण सर्जन हैं। 20 वर्षों से अधिक के सर्जिकल अनुभव के साथ, उन्होंने एम.बी.बी.एस. सरोजिनी नायडू मेडिकल कॉलेज (SNMC), आगरा तथा एम.एस. (हड्डी रोग) की उपाधि महारानी लक्ष्मीबाई (MLB) मेडिकल कॉलेज, झांसी से प्राप्त की।',
-    'उनकी शल्य एवं क्लिनिकल विशेषज्ञता में टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), रिवीजन जॉइंट सर्जरी, दूरबीन आर्थ्रोस्कोपी (ACL व कंधा) और जटिल फ्रैक्चर फिक्सेशन (ORIF/नेलिंग) के साथ-साथ प्रत्यक्ष एक्स-रे समीक्षा और गैर-सर्जिकल जोड़ उपचार शामिल हैं।',
+    'डॉ. गौरव शर्मा सिकंदरा, आगरा में एक प्रतिष्ठित कंसल्टेंट ऑर्थोपेडिक, ट्रॉमा व जोड़ प्रत्यारोपण सर्जन हैं। 20 वर्षों से अधिक के सर्जिकल अनुभव के साथ, उन्होंने एम.बी.बी.एस. डॉ. बी.आर. अंबेडकर विश्वविद्यालय / सरोजिनी नायडू मेडिकल कॉलेज (SNMC), आगरा (2003) तथा एम.एस. (हड्डी रोग) की उपाधि बुंदेलखंड विश्वविद्यालय / महारानी लक्ष्मीबाई (MLB) मेडिकल कॉलेज, झांसी (2008) से प्राप्त की।',
+    'वे पूर्व में एफ.एच. मेडिकल कॉलेज, टूंडला में असिस्टेंट प्रोफेसर (ऑर्थोपेडिक्स) तथा आगरा के शांति मांगलिक अस्पताल (2009–2010), हेरिटेज अस्पताल एवं मूलचंद अस्पताल (2016–2019) में ऑर्थोपेडिक कंसल्टेंट के रूप में सेवाएं दे चुके हैं। उनकी विशेषज्ञता में टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), रिवीजन जॉइंट सर्जरी, दूरबीन आर्थ्रोस्कोपी (ACL व कंधा) और जटिल फ्रैक्चर फिक्सेशन (ORIF/नेलिंग) शामिल हैं।',
     'सत्यम कॉम्प्लेक्स, सिकंदरा में स्थित क्लिनिक के माध्यम से वे आगरा, सिकंदरा, बोदला, दयालबाग, रुनकता तथा आसपास के पश्चिमी उत्तर प्रदेश के मरीजों को विश्वसनीय सेवाएं दे रहे हैं।',
   ],
   focusAreas: [
@@ -269,6 +270,7 @@ export const CLINIC_CONTACT: ClinicContact = {
   emergencyPhone: '+919760230687',
   displayEmergencyPhone: '+91 97602 30687',
   whatsappNumber: '+919760230687',
+  email: 'drgauravsharmaortho@gmail.com',
   whatsappPrefill:
     'Hello Dr. Gaurav Sharma Clinic, I would like to enquire about an orthopaedic consultation.',
   emergencyWhatsappPrefill:

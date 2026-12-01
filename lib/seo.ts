@@ -124,6 +124,7 @@ export function getClinicJsonLd() {
     logo: `${SITE_URL}/images/logo/logo-icon-square.png`,
     image: `${SITE_URL}/images/clinic/consultation-chamber.jpg`,
     telephone: CLINIC_CONTACT.primaryPhone,
+    email: CLINIC_CONTACT.email,
     priceRange: '₹500 OPD Consultation',
     description:
       'Consultant Orthopaedic, Joint Replacement, Arthroscopy & Trauma Clinic in Sikandra, Agra led by Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, UPMC 48757). In-person OPD consultations (₹500) and diagnostic X-ray/MRI film reviews at Satyam Complex, Sikandra, with full surgical care—Total Knee Replacement (TKR), Total Hip Replacement (THR), Arthroscopy, and 24/7 Fracture Fixation—performed at empanelled surgical hospitals in Agra under Ayushman Bharat (PM-JAY) and cashless TPA panels.',
@@ -292,17 +293,24 @@ export function getPhysicianJsonLd() {
     honorificPrefix: DOCTOR_PROFILE.honorific,
     jobTitle: DOCTOR_PROFILE.designation,
     image: `${SITE_URL}/images/doctor-portrait.jpg`,
+    email: CLINIC_CONTACT.email,
     description: DOCTOR_PROFILE.bioShort,
     medicalSpecialty: 'OrthopedicSurgery',
     alumniOf: [
       {
         '@type': 'CollegeOrUniversity',
-        name: 'Sarojini Naidu Medical College (SNMC), Agra — M.B.B.S. (2004)',
+        name: 'Dr. B.R. Ambedkar University / Sarojini Naidu Medical College (SNMC), Agra — M.B.B.S. (2003)',
       },
       {
         '@type': 'CollegeOrUniversity',
-        name: 'Maharani Laxmi Bai (MLB) Medical College, Jhansi — M.S. Orthopaedics (2008)',
+        name: 'Bundelkhand University / Maharani Laxmi Bai (MLB) Medical College, Jhansi — M.S. Orthopaedics (2008)',
       },
+    ],
+    memberOf: [
+      { '@type': 'Organization', name: 'Indian Orthopaedic Association (IOA) — Life Member LM9633' },
+      { '@type': 'Organization', name: 'U.P. Orthopaedic Association (UPOA) — Member No. 12818' },
+      { '@type': 'Organization', name: 'Indian Medical Association (IMA) — No. UP/8737/3/596/146544/2009-10/L' },
+      { '@type': 'Organization', name: 'Agra Orthopaedic Society' },
     ],
     worksFor: {
       '@type': 'MedicalClinic',
@@ -335,8 +343,18 @@ export function getPhysicianJsonLd() {
     identifier: [
       {
         '@type': 'PropertyValue',
-        name: 'UPMC Registration Number',
-        value: DOCTOR_PROFILE.registrationNumber,
+        name: 'UPMC & MCI Registration Number',
+        value: '48757/05/04/2004',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'MCI IMR Registration Number',
+        value: 'MCI-201(34)/2004-IMR/12783',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Indian Orthopaedic Association (IOA)',
+        value: 'LM9633',
       },
     ],
     knowsAbout: DOCTOR_PROFILE.focusAreas,

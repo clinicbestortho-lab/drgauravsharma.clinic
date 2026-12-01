@@ -30,10 +30,10 @@ export async function GET() {
       pubDate: lastBuildDate,
     },
     {
-      title: 'Verified Medical Credentials — UPMC Reg. 48757',
+      title: 'Verified Medical Credentials — UPMC Reg. 48757 & IOA LM9633',
       link: `${SITE_URL}/en/credentials`,
       description:
-        'M.B.B.S. (SNMC Agra), M.S. (Orthopaedics, MLB Jhansi), UPMC Reg. 48757, with 20+ years of clinical and surgical experience.',
+        'M.B.B.S. (2003, Dr. B.R. Ambedkar Univ. / SNMC Agra), M.S. Orthopaedics (2008, Bundelkhand Univ. / MLB Jhansi), UPMC/MCI Reg. 48757/05/04/2004 & MCI-201(34)/2004-IMR/12783, Ex-Assistant Professor at F.H. Medical College Tundla.',
       pubDate: lastBuildDate,
     },
   ];
