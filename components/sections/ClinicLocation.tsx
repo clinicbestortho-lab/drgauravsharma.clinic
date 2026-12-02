@@ -189,9 +189,7 @@ export function ClinicLocation() {
               <div className="relative z-0 aspect-[16/10] bg-[#E2E8F0] w-full flex items-center justify-center overflow-hidden">
                 <iframe
                   title="Dr Gaurav Sharma Clinic Location Map"
-                  src={`https://maps.google.com/maps?q=${encodeURIComponent(
-                    'Satyam Complex Sector 12A Sikandra Agra'
-                  )}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
+                  src={`https://maps.google.com/maps?q=${CLINIC_LOCATION.geo.latitude},${CLINIC_LOCATION.geo.longitude}&z=16&ie=UTF8&iwloc=&output=embed`}
                   width="100%"
                   height="100%"
                   className="border-0 w-full h-full"

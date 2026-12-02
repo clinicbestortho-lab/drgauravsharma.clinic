@@ -169,11 +169,11 @@ export const CLINIC_LOCATION: ClinicLocation = {
   landmark: 'Opposite Hotel Bhawna Clarks Inn, adjacent to Paras Pearls Mall',
   hindiLandmark: 'होटल भावना क्लार्क्स इन के सामने, पारस पर्ल्स मॉल के पास',
   geo: {
-    latitude: 27.2045, // Sikandra, Agra coordinates
-    longitude: 77.9547,
+    latitude: 27.205801278106684,
+    longitude: 77.97192222746713,
   },
   mapsUrl:
-    'https://maps.google.com/?q=Satyam+Complex+Sector+12A+Avas+Vikas+Colony+Sikandra+Agra',
+    'https://www.google.com/maps/search/?api=1&query=27.205801278106684,77.97192222746713',
   googleBusinessProfileUrl: 'https://share.google/ggZ6xfMlJq1ZPwulT',
   localitiesServed: [
     'Sikandra',
