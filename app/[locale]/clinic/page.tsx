@@ -58,8 +58,8 @@ export default async function ClinicPage({
           </h1>
           <p className="mt-3 text-base sm:text-lg text-[#475569] leading-relaxed max-w-3xl">
             {isHi
-              ? 'सत्यम कॉम्प्लेक्स, सेक्टर-12A, सिकंदरा, आगरा में डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक में परामर्श हेतु आवश्यक सभी दिशा-निर्देश।'
-              : 'Everything you need to plan your visit to Dr. Gaurav Sharma Orthopaedic Clinic at Satyam Complex, Sector-12A, Sikandra, Agra.'}
+              ? 'सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, सिकंदरा, आगरा में डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक में परामर्श हेतु आवश्यक सभी दिशा-निर्देश।'
+              : 'Everything you need to plan your visit to Dr. Gaurav Sharma Orthopaedic Clinic at Satyam Complex, Sector 12, 100 Feet Road, Sikandra, Agra.'}
           </p>
         </div>
       </header>

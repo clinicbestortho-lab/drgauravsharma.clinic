@@ -73,6 +73,9 @@ export function ClinicLocation() {
                     <p>
                       {isHi ? 'सिकंदरा, आगरा' : CLINIC_LOCATION.locality + ', ' + CLINIC_LOCATION.city} – {CLINIC_LOCATION.postalCode}, {isHi ? 'उत्तर प्रदेश' : CLINIC_LOCATION.state}
                     </p>
+                    <p className="text-xs font-medium text-[#0D7E8A] mt-1">
+                      Google Maps Plus Code: {CLINIC_LOCATION.plusCode}
+                    </p>
                   </address>
                 </div>
               </div>
@@ -172,7 +175,7 @@ export function ClinicLocation() {
                     {t('interactiveMap')}
                   </h4>
                   <p className="text-xs text-[#7C8894]">
-                    {isHi ? 'सत्यम कॉम्प्लेक्स, सेक्टर-12A, सिकंदरा, आगरा' : 'Satyam Complex, Sector-12A, Sikandra'}
+                    {isHi ? 'सत्यम कॉम्प्लेक्स, सेक्टर 12, सिकंदरा, आगरा' : 'Satyam Complex, Sector 12, 100 Feet Rd, Sikandra'}
                   </p>
                 </div>
                 <a

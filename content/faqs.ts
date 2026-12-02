@@ -107,9 +107,9 @@ export const FAQS: FaqItem[] = [
     question: 'Where is the clinic located and what is the landmark in Sikandra?',
     hindiQuestion: 'क्लिनिक कहाँ स्थित है और सिकंदरा में लैंडमार्क क्या है?',
     answer:
-      'The clinic is situated at Satyam Complex, Sector-12A, Avas Vikas Colony, on the Sikandra-Bodla Road, Agra (PIN 282007). Key landmarks include Hotel Bhawna Clarks Inn (directly opposite) and Paras Pearls Mall (adjacent).',
+      'The clinic is situated at Satyam Complex, Sector 12, 100 Feet Road, Avas Vikas Colony, Sikandra, Agra (PIN 282007, just south of Guru Ka Taal Flyover / NH-19; Plus Code: 6X4C+7P Agra). Key landmarks include Hotel Bhawna Clarks Inn (directly opposite) and Paras Pearls Mall (adjacent).',
     hindiAnswer:
-      'क्लिनिक सत्यम कॉम्प्लेक्स, सेक्टर-12A, आवास विकास कॉलोनी, सिकंदरा-बोदला रोड, आगरा में स्थित है। यह होटल भावना क्लार्क्स इन के ठीक सामने और पारस पर्ल्स मॉल के निकट स्थित है।',
+      'क्लिनिक सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, आवास विकास कॉलोनी, सिकंदरा, आगरा (पिन 282007, गुरु का ताल फ्लाईओवर / NH-19 के पास; Plus Code: 6X4C+7P Agra) में स्थित है। यह होटल भावना क्लार्क्स इन के ठीक सामने और पारस पर्ल्स मॉल के ठीक बगल में स्थित है।',
     doctorReviewFlag: false,
   },
   {

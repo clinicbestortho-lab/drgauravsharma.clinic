@@ -158,7 +158,7 @@ export function HeroSection() {
                     <span>{isHi ? 'सिकंदरा' : 'Sikandra'}</span>
                   </div>
                   <div className="text-xs font-medium text-[#475569] mt-0.5">
-                    {isHi ? 'सत्यम कॉम्प्लेक्स, आगरा' : 'Satyam Complex, Sector-12A'}
+                    {isHi ? 'सत्यम कॉम्प्लेक्स, सेक्टर 12, आगरा' : 'Satyam Complex, Sector 12'}
                   </div>
                 </div>
 

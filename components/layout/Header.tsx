@@ -198,7 +198,7 @@ export function Header() {
             </div>
 
             <div className="mt-8 pt-6 border-t border-[#E5DFD5] text-center text-xs text-[#7C8894]">
-              <p>{isHi ? 'सत्यम कॉम्प्लेक्स, सेक्टर-12A, सिकंदरा, आगरा' : 'Satyam Complex, Sector-12A, Sikandra, Agra'}</p>
+              <p>{isHi ? 'सत्यम कॉम्प्लेक्स, सेक्टर 12, सिकंदरा, आगरा' : 'Satyam Complex, Sector 12, 100 Feet Rd, Sikandra, Agra'}</p>
               <p className="mt-1">
                 {isHi && DOCTOR_PROFILE.hindiName ? DOCTOR_PROFILE.hindiName : DOCTOR_PROFILE.name} • {DOCTOR_PROFILE.degrees.join(', ')}
               </p>

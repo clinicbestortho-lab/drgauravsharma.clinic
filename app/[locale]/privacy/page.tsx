@@ -86,7 +86,7 @@ export default function PrivacyPage() {
             </h2>
             <p>
               For questions concerning health data privacy or record verification, please contact our clinic
-              desk at Satyam Complex, Sector-12A, Sikandra, Agra, or call +91 97602 30687.
+              desk at Satyam Complex, Sector 12, 100 Feet Road, Sikandra, Agra, or call +91 97602 30687.
             </p>
           </section>
         </div>

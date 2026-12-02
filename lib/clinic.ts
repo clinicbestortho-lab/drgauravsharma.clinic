@@ -60,6 +60,7 @@ export interface ClinicLocation {
   hindiCountry?: string;
   landmark: string;
   hindiLandmark?: string;
+  plusCode: string;
   geo: {
     latitude: number;
     longitude: number;
@@ -153,10 +154,10 @@ export const CLINIC_LOCATION: ClinicLocation = {
   parentFacilityNote:
     'Dr. Sharma Orthopaedic Clinic (co-located within Dr. Sharma Speciality Clinic premises)',
   hindiParentFacilityNote: 'डॉ. शर्मा ऑर्थोपेडिक क्लिनिक (डॉ. शर्मा स्पेशलिटी क्लिनिक परिसर)',
-  addressLine1: 'Satyam Complex, Sector-12A',
-  hindiAddressLine1: 'सत्यम कॉम्प्लेक्स, सेक्टर-12A',
-  addressLine2: 'Avas Vikas Colony, Sikandra-Bodla Road',
-  hindiAddressLine2: 'आवास विकास कॉलोनी, सिकंदरा-बोदला रोड',
+  addressLine1: 'Satyam Complex, Sector 12',
+  hindiAddressLine1: 'सत्यम कॉम्प्लेक्स, सेक्टर 12',
+  addressLine2: '100 Feet Road, Avas Vikas Colony (near Guru Ka Taal Flyover)',
+  hindiAddressLine2: '100 फीट रोड, आवास विकास कॉलोनी (गुरु का ताल फ्लाईओवर के पास)',
   locality: 'Sikandra',
   hindiLocality: 'सिकंदरा',
   city: 'Agra',
@@ -168,6 +169,7 @@ export const CLINIC_LOCATION: ClinicLocation = {
   hindiCountry: 'भारत',
   landmark: 'Opposite Hotel Bhawna Clarks Inn, adjacent to Paras Pearls Mall',
   hindiLandmark: 'होटल भावना क्लार्क्स इन के सामने, पारस पर्ल्स मॉल के पास',
+  plusCode: '6X4C+7P Agra',
   geo: {
     latitude: 27.205801278106684,
     longitude: 77.97192222746713,
