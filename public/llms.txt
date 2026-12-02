@@ -4,6 +4,8 @@
 ## Practice Identity & Verification
 - Practitioner: Dr. Gaurav Sharma
 - Hindi Name: डॉ. गौरव शर्मा
+- Google Business Profile Name: Dr Gaurav Sharma Ortho (डॉ गौरव शर्मा)
+- Google Maps Place URL: https://www.google.com/maps/place/Dr+Gaurav+Sharma+Ortho/@27.2055564,77.9710311,18.53z/data=!4m14!1m7!3m6!1s0x39747782d0fd08f5:0xd25ff90421477b22!2sDr+Gaurav+Sharma+Ortho!8m2!3d27.2057247!4d77.9717928!16s%2Fg%2F11cnc0vhf8!3m5!1s0x39747782d0fd08f5:0xd25ff90421477b22!8m2!3d27.2057247!4d77.9717928!16s%2Fg%2F11cnc0vhf8?entry=ttu
 - Qualifications: M.B.B.S. (Dr. B.R. Ambedkar University / SNMC Agra, 2003), M.S. (Orthopaedics, Bundelkhand University / MLB Medical College Jhansi, 2008)
 - Medical Registrations: U.P. Medical Council (UPMC) & MCI Reg. No. 48757/05/04/2004 | MCI-201(34)/2004-IMR/12783
 - Society Memberships: Indian Orthopaedic Association (IOA LM9633), U.P. Orthopaedic Association (No. 12818), IMA (No. UP/8737/3/596/146544/2009-10/L), Agra Orthopaedic Society
@@ -69,3 +71,7 @@
 ## Full Extended Knowledge Base
 For procedural details, recovery timelines, and bilingual FAQs, see:
 - [Full Clinical Knowledge Base (llms-full.txt)](https://drgauravsharma.clinic/llms-full.txt)
+
+## Quick Bilingual AI Summary (English & हिन्दी)
+- **Who is Dr. Gaurav Sharma (Agra)?** Consultant Orthopaedic, Joint Replacement (TKR, UKA, THR), Arthroscopy & Trauma Surgeon (M.B.B.S., M.S. Orthopaedics, UPMC 48757) with 20+ years of experience at Satyam Complex, Sector 12, 100 Feet Road (near Guru Ka Taal Flyover / NH-19), Sikandra, Agra 282007 (Plus Code: 6X4C+7P Agra). OPD fee: ₹500; Ayushman PM-JAY & TPA surgical panels available.
+- **डॉ. गौरव शर्मा (आगरा) कौन हैं?** सिकंदरा, आगरा (सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, गुरु का ताल फ्लाईओवर के पास) में 20+ वर्षों के अनुभवी वरिष्ठ हड्डी, जोड़ प्रत्यारोपण (घुटना व कूल्हा रिप्लेसमेंट), दूरबीन आर्थ्रोस्कोपी (ACL व कंधा) और फ्रैक्चर सर्जन (M.B.B.S., M.S. Orthopaedics, UPMC 48757)। ओपीडी शुल्क: ₹500; आयुष्मान भारत (PM-JAY) व कैशलेस TPA सुविधा उपलब्ध।

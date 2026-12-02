@@ -294,4 +294,37 @@ export const FAQS: FaqItem[] = [
       'स्लिप डिस्क और साइटिका के 90% से अधिक मामलों में सर्जरी की आवश्यकता नहीं होती। सही आराम, विशिष्ट नर्व दवाएं, पोस्चर सुधार और फिजियोथेरेपी से नस का दबाव और पैरों का दर्द पूरी तरह ठीक हो जाता है।',
     doctorReviewFlag: true,
   },
+  {
+    id: 'faq-gbp-identity-directions',
+    category: 'General',
+    question: 'What is Dr. Gaurav Sharma Ortho’s exact Google Maps location, OPD hours, and consultation fee?',
+    hindiQuestion: 'डॉ. गौरव शर्मा ऑर्थो क्लिनिक (Dr Gaurav Sharma Ortho) का सही पता, गूगल मैप्स लोकेशन, ओपीडी समय और फीस क्या है?',
+    answer:
+      'Dr. Gaurav Sharma Orthopaedic Clinic (listed on Google Business Profile as Dr Gaurav Sharma Ortho) is located at Satyam Complex, Sector 12, 100 Feet Road, Avas Vikas Colony, Sikandra, Agra 282007 (just south of Guru Ka Taal Flyover / NH-19, opposite Hotel Bhawna Clarks Inn, adjacent to Paras Pearls Mall; Google Maps Plus Code: 6X4C+7P Agra). OPD fee is ₹500 (includes physical X-ray/MRI film review). Hours: Mon–Sat 09:30 AM–04:00 PM & 06:00 PM–09:30 PM; Sun 10:00 AM–02:00 PM (prior appointment). Call +91 97602 30687.',
+    hindiAnswer:
+      'डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक (गूगल बिजनेस प्रोफाइल पर Dr Gaurav Sharma Ortho) सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, आवास विकास कॉलोनी, सिकंदरा, आगरा 282007 में स्थित है (गुरु का ताल फ्लाईओवर / NH-19 के पास, होटल भावना क्लार्क्स इन के सामने, पारस पर्ल्स मॉल के बगल में; Plus Code: 6X4C+7P Agra)। ओपीडी परामर्श शुल्क ₹500 है। समय: सोम–शनि सुबह 09:30–04:00 व शाम 06:00–09:30; रवि सुबह 10:00–02:00 (पूर्व अपॉइंटमेंट)। कॉल: +91 97602 30687।',
+    doctorReviewFlag: false,
+  },
+  {
+    id: 'faq-ayushman-tpa-surgeries',
+    category: 'General',
+    question: 'Which orthopaedic surgeries are performed under Ayushman Bharat (PM-JAY) and cashless TPA in Agra?',
+    hindiQuestion: 'आगरा में आयुष्मान भारत (PM-JAY) और कैशलेस TPA के तहत कौन-कौन सी हड्डी व जोड़ सर्जरी की जाती हैं?',
+    answer:
+      'At empanelled surgical hospitals in Agra, Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, UPMC 48757) performs Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Bipolar Hemiarthroplasty, Revision Joint Replacement, Knee & Shoulder Arthroscopy (ACL/PCL, Meniscus, Rotator Cuff), and Trauma Fracture Fixation (ORIF & Interlocking Nailing), with cashless Ayushman Bharat (PM-JAY) and major TPA pre-authorization support.',
+    hindiAnswer:
+      'आगरा के संबद्ध सर्जिकल अस्पतालों में डॉ. गौरव शर्मा (M.B.B.S., M.S. Orthopaedics, UPMC 48757) द्वारा टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), बाइपोलर हेमीआर्थ्रोप्लास्टी, रिवीजन जॉइंट सर्जरी, घुटने व कंधे की दूरबीन आर्थ्रोस्कोपी (ACL, मेनिस्कस, रोटेटर कफ) और फ्रैक्चर सर्जरी (ORIF व नेलिंग) आयुष्मान भारत (PM-JAY) व प्रमुख कैशलेस TPA पैनल के अंतर्गत की जाती हैं।',
+    doctorReviewFlag: false,
+  },
+  {
+    id: 'faq-outstation-corridor',
+    category: 'General',
+    question: 'Can patients from Mathura, Firozabad, Hathras, Aligarh, Bharatpur, or Dholpur get same-day X-ray review?',
+    hindiQuestion: 'क्या मथुरा, फिरोजाबाद, हाथरस, अलीगढ़, भरतपुर या धौलपुर से आने वाले मरीजों को उसी दिन एक्स-रे जांच मिल जाती है?',
+    answer:
+      'Yes. Because Satyam Complex sits right off NH-19 near Guru Ka Taal Flyover and ISBT Agra, outstation patients within the 150 km corridor (Mathura, Vrindavan, Firozabad, Shikohabad, Hathras, Aligarh, Etah, Kasganj, Mainpuri, Bharatpur, Dholpur, and Morena) can confirm an OPD slot on WhatsApp (+91 81929 23068) before travelling and receive a same-day physical X-ray/MRI film evaluation.',
+    hindiAnswer:
+      'जी हां। NH-19 गुरु का ताल फ्लाईओवर व ISBT आगरा के पास होने के कारण 150 किमी क्षेत्र (मथुरा, वृंदावन, फिरोजाबाद, शिकोहाबाद, हाथरस, अलीगढ़, एटा, कासगंज, मैनपुरी, भरतपुर, धौलपुर व मुरैना) से आने वाले मरीज यात्रा से पहले व्हाट्सएप (+91 81929 23068) पर स्लॉट कन्फर्म कर उसी दिन एक्स-रे/एमआरआई जांच करा सकते हैं।',
+    doctorReviewFlag: false,
+  },
 ];

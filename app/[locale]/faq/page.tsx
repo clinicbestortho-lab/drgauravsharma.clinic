@@ -40,7 +40,7 @@ export default async function FaqPage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getFaqPageJsonLd(FAQS)),
+          __html: JSON.stringify(getFaqPageJsonLd(FAQS, locale as 'en' | 'hi')),
         }}
       />
 

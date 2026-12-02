@@ -34,9 +34,19 @@ export const SEO_KEYWORDS = [
   'hip replacement surgeon Agra',
   'sports injury specialist Agra',
   'orthopaedic doctor Bodla Dayalbagh',
+  'orthopaedic clinic Guru Ka Taal Sikandra',
+  '100 Feet Road Sikandra orthopaedic doctor',
+  'orthopaedic second opinion Agra',
+  'cashless TPA joint replacement Agra',
+  'Dr Gaurav Sharma Ortho Agra',
   'हड्डी रोग विशेषज्ञ आगरा',
   'घुटना प्रत्यारोपण आगरा',
+  'कूल्हा प्रत्यारोपण आगरा',
+  'एसीएल लिगामेंट सर्जरी आगरा',
+  'आयुष्मान भारत घुटना ऑपरेशन आगरा',
   'हड्डी डॉक्टर सिकंदरा आगरा',
+  'जोड़ों के दर्द का इलाज आगरा',
+  'फ्रैक्चर व हड्डी टूटने के डॉक्टर आगरा',
 ];
 
 /** Builds a concise <=158-char localized meta description with local trust signals. */
@@ -147,7 +157,12 @@ export function getClinicJsonLd() {
     '@type': ['MedicalClinic', 'LocalBusiness', 'MedicalBusiness'],
     '@id': `${SITE_URL}/#clinic`,
     name: CLINIC_LOCATION.name,
-    alternateName: "Dr. Gaurav Sharma Orthopaedic & Joint Clinic",
+    alternateName: [
+      'Dr Gaurav Sharma Ortho',
+      'डॉ गौरव शर्मा',
+      'Dr. Gaurav Sharma Orthopaedic & Joint Clinic',
+      'Dr. Sharma Speciality Clinic',
+    ],
     url: SITE_URL,
     logo: `${SITE_URL}/images/logo/logo-icon-square.png`,
     image: `${SITE_URL}/images/clinic/consultation-chamber.jpg`,
@@ -252,6 +267,7 @@ export function getClinicJsonLd() {
     hasMap: CLINIC_LOCATION.mapsUrl,
     sameAs: [
       CLINIC_LOCATION.googleBusinessProfileUrl,
+      CLINIC_LOCATION.mapsUrl,
       CLINIC_SOCIALS.youtubeChannel,
       CLINIC_SOCIALS.instagramReel,
       CLINIC_SOCIALS.facebookPost,
@@ -320,9 +336,17 @@ export function getPhysicianJsonLd() {
     name: DOCTOR_PROFILE.name,
     honorificPrefix: DOCTOR_PROFILE.honorific,
     jobTitle: DOCTOR_PROFILE.designation,
+    url: `${SITE_URL}/en/about`,
     image: `${SITE_URL}/images/doctor-portrait.jpg`,
     email: CLINIC_CONTACT.email,
     description: DOCTOR_PROFILE.bioShort,
+    sameAs: [
+      CLINIC_LOCATION.googleBusinessProfileUrl,
+      CLINIC_LOCATION.mapsUrl,
+      CLINIC_SOCIALS.youtubeChannel,
+      CLINIC_SOCIALS.instagramReel,
+      CLINIC_SOCIALS.facebookPost,
+    ],
     medicalSpecialty: 'OrthopedicSurgery',
     alumniOf: [
       {
@@ -415,29 +439,39 @@ export function getMedicalProcedureJsonLd(surgery: SurgeryItem) {
   };
 }
 
-export function getFaqPageJsonLd(faqs: FaqItem[]) {
+export function getFaqPageJsonLd(
+  faqs: FaqItem[],
+  locale: 'en' | 'hi' = 'en'
+) {
+  const isHi = locale === 'hi';
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: faqs.map((faq) => ({
       '@type': 'Question',
-      name: faq.question,
+      name: isHi && faq.hindiQuestion ? faq.hindiQuestion : faq.question,
       acceptedAnswer: {
         '@type': 'Answer',
-        text: faq.answer.replace('// NEEDS DOCTOR REVIEW: ', ''),
+        text: (isHi && faq.hindiAnswer ? faq.hindiAnswer : faq.answer).replace(
+          '// NEEDS DOCTOR REVIEW: ',
+          ''
+        ),
       },
     })),
   };
 }
 
 export function getVideoObjectJsonLd(video: VideoGuidanceItem) {
+  const thumb = video.thumbnailUrl.startsWith('http')
+    ? video.thumbnailUrl
+    : `${SITE_URL}${video.thumbnailUrl}`;
   return {
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
     name: video.titleHindi,
     alternateName: video.titleEnglish,
     description: video.descriptionHindi,
-    thumbnailUrl: [video.thumbnailUrl],
+    thumbnailUrl: [thumb],
     uploadDate: video.uploadDate,
     contentUrl: `https://www.youtube.com/watch?v=${video.youtubeId}`,
     embedUrl: `https://www.youtube.com/embed/${video.youtubeId}`,
