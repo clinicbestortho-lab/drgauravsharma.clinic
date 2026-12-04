@@ -18,8 +18,8 @@ export function Reveal({
   className = '',
   delay = 0,
   direction = 'up',
-  distance = 24,
-  duration = 0.6,
+  distance = 12,
+  duration = 0.35,
 }: RevealProps) {
   const getInitialPosition = () => {
     switch (direction) {
@@ -37,7 +37,7 @@ export function Reveal({
   };
 
   const initial = {
-    opacity: 0,
+    opacity: 1,
     ...getInitialPosition(),
   };
 

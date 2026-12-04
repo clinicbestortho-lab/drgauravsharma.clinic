@@ -25,7 +25,6 @@ import {
 import { Button } from '../ui/Button';
 import { Badge } from '../ui/Badge';
 import { CountUp } from '../motion/CountUp';
-import { Reveal } from '../motion/Reveal';
 
 export function HeroSection() {
   const locale = useLocale();
@@ -68,7 +67,6 @@ export function HeroSection() {
               </span>
             </div>
 
-            <Reveal direction="down" distance={16} delay={0.05}>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0F2744]/8 border border-[#0F2744]/15 text-[#0F2744] text-[11px] sm:text-xs font-semibold tracking-wide">
                 <Award className="w-3.5 h-3.5 text-[#C28E38] shrink-0" />
                 <span>
@@ -77,17 +75,13 @@ export function HeroSection() {
                     : 'Senior Orthopaedic & Joint Replacement Care • Sikandra, Agra'}
                 </span>
               </div>
-            </Reveal>
 
-            <Reveal direction="up" distance={20} delay={0.15}>
               <h1 className="font-serif text-[28px] sm:text-4xl lg:text-[44px] xl:text-[50px] font-bold text-[#0F2744] leading-[1.12] tracking-tight">
                 {isHi
                   ? 'जोड़ प्रत्यारोपण (TKR व THR), आर्थ्रोस्कोपी एवं ट्रॉमा सर्जरी।'
                   : 'Joint Replacement (TKR & THR), Arthroscopy & Trauma Surgery.'}
               </h1>
-            </Reveal>
 
-            <Reveal direction="up" distance={20} delay={0.25}>
               <p className="text-sm sm:text-base lg:text-[17px] text-[#4B5868] leading-relaxed max-w-2xl font-normal">
                 {isHi ? (
                   <>
@@ -104,10 +98,8 @@ export function HeroSection() {
                   </>
                 )}
               </p>
-            </Reveal>
 
             {/* CTAs */}
-            <Reveal direction="up" distance={20} delay={0.35}>
               <div className="pt-2 flex flex-wrap items-center gap-3.5">
                 <Button
                   href={`/${locale}/contact`}
@@ -130,10 +122,8 @@ export function HeroSection() {
                   <ArrowRight className="w-4 h-4 ml-1" />
                 </Button>
               </div>
-            </Reveal>
 
             {/* Instant Decision & Surgical Entry-Point Strip */}
-            <Reveal direction="up" distance={20} delay={0.4}>
               <div className="space-y-2.5">
                 <p className="text-xs font-medium text-[#0F2744] flex flex-wrap items-center gap-x-2 gap-y-1">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#0D7E8A] shrink-0" />
@@ -177,10 +167,8 @@ export function HeroSection() {
                   ))}
                 </div>
               </div>
-            </Reveal>
 
             {/* Trust Stats Bar with CountUp */}
-            <Reveal direction="up" distance={24} delay={0.45}>
               <div className="pt-5 border-t border-[#E5DFD5] grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
                 <div>
                   <div className="text-2xl sm:text-3xl font-serif font-bold text-[#0F2744]">
@@ -218,12 +206,10 @@ export function HeroSection() {
                   </div>
                 </div>
               </div>
-            </Reveal>
           </div>
 
           {/* Right Column: Doctor Portrait Card (5 cols) */}
           <div className="lg:col-span-5">
-            <Reveal direction="left" distance={28} delay={0.2}>
               <div className="relative rounded-3xl bg-white border border-[#E2DBD0] p-6 sm:p-7 shadow-xl">
                 {/* Header within card */}
                 <div className="flex items-start justify-between gap-4 pb-4 border-b border-[#F0EBE1]">
@@ -258,9 +244,10 @@ export function HeroSection() {
                     }
                     fill
                     priority
-                    quality={95}
+                    fetchPriority="high"
+                    quality={75}
                     className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-500"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1280px) 60vw, 900px"
+                    sizes="(max-width: 768px) 92vw, (max-width: 1280px) 42vw, 520px"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />
 
@@ -348,7 +335,6 @@ export function HeroSection() {
                   </div>
                 </div>
               </div>
-            </Reveal>
           </div>
         </div>
       </div>
