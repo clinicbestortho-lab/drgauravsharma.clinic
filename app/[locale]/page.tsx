@@ -24,12 +24,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'घुटना व कूल्हा प्रत्यारोपण सर्जन आगरा (TKR • THR)'
-        : 'Knee & Hip Replacement Surgeon in Agra (TKR • THR)',
+        ? 'हड्डी, घुटना व कूल्हा प्रत्यारोपण सर्जन आगरा (20+ वर्ष अनुभव) | डॉ. गौरव शर्मा'
+        : 'Orthopaedic, Knee & Hip Replacement Surgeon in Agra (20+ Yrs) | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा (MS ऑर्थो, 20+ वर्ष अनुभव) — सिकंदरा, आगरा में टोटल नी रिप्लेसमेंट (TKR), हिप रिप्लेसमेंट (THR), आर्थ्रोस्कोपी व फ्रैक्चर सर्जरी। ओपीडी ₹500।'
-        : 'Dr. Gaurav Sharma (MS Orthopaedics, 20+ yrs exp) — Total Knee Replacement (TKR), Hip Replacement (THR), Arthroscopy & Trauma Surgery in Agra. OPD ₹500.',
+        ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (MS ऑर्थो, UPMC 48757) से परामर्श। घुटना (TKR), कूल्हा (THR), ACL व फ्रैक्चर सर्जरी। OPD ₹500 • उसी दिन एक्स-रे जांच • आयुष्मान व TPA।'
+        : 'Consult Dr. Gaurav Sharma (MS Orthopaedics, UPMC 48757) in Sikandra, Agra. TKR, THR, ACL & Fracture Surgery. OPD ₹500 • Same-Day X-Ray Review • Ayushman PM-JAY & TPA.',
     locale: locale as 'en' | 'hi',
     path: '/',
   });

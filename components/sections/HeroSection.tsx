@@ -132,6 +132,53 @@ export function HeroSection() {
               </div>
             </Reveal>
 
+            {/* Instant Decision & Surgical Entry-Point Strip */}
+            <Reveal direction="up" distance={20} delay={0.4}>
+              <div className="space-y-2.5">
+                <p className="text-xs font-medium text-[#0F2744] flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#0D7E8A] shrink-0" />
+                  <span>
+                    {isHi
+                      ? 'ओपीडी ₹500 · उसी दिन एक्स-रे/MRI जांच · आयुष्मान भारत (PM-JAY) व कैशलेस TPA सुविधा'
+                      : 'OPD ₹500 · Same-Day X-Ray/MRI Review · Ayushman PM-JAY & Cashless TPA'}
+                  </span>
+                </p>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  {[
+                    {
+                      slug: 'total-knee-replacement',
+                      en: 'Total Knee Replacement',
+                      hi: 'घुटना प्रत्यारोपण (TKR)',
+                    },
+                    {
+                      slug: 'total-hip-replacement',
+                      en: 'Total Hip Replacement',
+                      hi: 'कूल्हा प्रत्यारोपण (THR)',
+                    },
+                    {
+                      slug: 'acl-pcl-reconstruction',
+                      en: 'ACL / Ligament Surgery',
+                      hi: 'ACL लिगामेंट सर्जरी',
+                    },
+                    {
+                      slug: 'orif-locking-plates',
+                      en: 'Fracture Surgery (ORIF)',
+                      hi: 'फ्रैक्चर सर्जरी',
+                    },
+                  ].map((item) => (
+                    <Link
+                      key={item.slug}
+                      href={`/${locale}/surgeries/${item.slug}`}
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/90 hover:bg-[#0D7E8A]/10 border border-[#E2DBD0] hover:border-[#0D7E8A]/40 text-[11px] font-semibold text-[#0F2744] hover:text-[#0D7E8A] transition-colors shadow-2xs"
+                    >
+                      <span>{isHi ? item.hi : item.en}</span>
+                      <ArrowRight className="w-3 h-3 opacity-70" />
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </Reveal>
+
             {/* Trust Stats Bar with CountUp */}
             <Reveal direction="up" distance={24} delay={0.45}>
               <div className="pt-5 border-t border-[#E5DFD5] grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
