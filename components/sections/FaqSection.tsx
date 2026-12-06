@@ -51,7 +51,7 @@ export function FaqSection({ limit }: { limit?: number }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getFaqPageJsonLd(filteredFaqs)),
+          __html: JSON.stringify(getFaqPageJsonLd(filteredFaqs, locale as 'en' | 'hi')),
         }}
       />
 
@@ -179,7 +179,7 @@ export function FaqSection({ limit }: { limit?: number }) {
         {/* View All FAQs Link if limit is applied */}
         {limit && (
           <div className="mt-10 text-center">
-            <Button href={`/${locale}/faq`} variant="outline" size="md">
+            <Button href={`\/faq`} variant="outline" size="md">
               {t('viewAll', { count: FAQS.length })}
               <ArrowRight className="w-4 h-4 ml-1" />
             </Button>

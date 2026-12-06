@@ -81,10 +81,10 @@ export default async function AboutPage({
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
-            <Button href={`/${locale}/contact`} variant="accent" size="lg" className="font-semibold shadow-xs">
+            <Button href={`\/contact`} variant="accent" size="lg" className="font-semibold shadow-xs">
               {isHi ? 'परामर्श बुक करें' : 'Book Consultation'}
             </Button>
-            <Button href={`/${locale}/credentials`} variant="secondary" size="lg">
+            <Button href={`\/credentials`} variant="secondary" size="lg">
               <ShieldCheck className="w-4 h-4 mr-1 text-[#0D7E8A]" />
               {isHi ? 'प्रमाणित योग्यता देखें' : 'View Verified Credentials'}
             </Button>

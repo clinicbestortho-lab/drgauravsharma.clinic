@@ -257,7 +257,7 @@ export function SurgeriesSection({ asH1 = false, limit }: { asH1?: boolean; limi
                         <div className="pt-4 flex flex-wrap items-center justify-between gap-4 border-t border-[#F0EBE1]">
                           <div className="flex flex-wrap items-center gap-3">
                             <Button
-                              href={`/${locale}/contact?concern=${encodeURIComponent(surgery.slug)}`}
+                              href={`\/contact?concern=${encodeURIComponent(surgery.slug)}`}
                               variant="accent"
                               size="md"
                               className="font-semibold"
@@ -282,7 +282,7 @@ export function SurgeriesSection({ asH1 = false, limit }: { asH1?: boolean; limi
                           </div>
 
                           <Link
-                            href={`/${locale}/surgeries/${surgery.slug}`}
+                            href={`\/surgeries/${surgery.slug}`}
                             className="text-xs font-bold text-[#0F2744] hover:text-[#0D7E8A] hover:underline inline-flex items-center gap-1"
                           >
                             <span>{t('readGuide')}</span>
@@ -309,7 +309,7 @@ export function SurgeriesSection({ asH1 = false, limit }: { asH1?: boolean; limi
                     </button>
 
                     <Link
-                      href={`/${locale}/surgeries/${surgery.slug}`}
+                      href={`\/surgeries/${surgery.slug}`}
                       className="text-xs font-semibold text-[#0D7E8A] hover:underline inline-flex items-center gap-1"
                     >
                       <span>{t('fullPage')}</span>
@@ -324,7 +324,7 @@ export function SurgeriesSection({ asH1 = false, limit }: { asH1?: boolean; limi
 
         {limit && activeCategory === 'All' && SURGERIES.length > limit && (
           <div className="mt-10 text-center">
-            <Button href={`/${locale}/surgeries`} variant="primary" size="lg" className="shadow-sm">
+            <Button href={`\/surgeries`} variant="primary" size="lg" className="shadow-sm">
               <span>
                 {isHi
                   ? `सभी ${SURGERIES.length} सर्जिकल प्रक्रियाएं देखें`

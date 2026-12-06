@@ -43,7 +43,7 @@ export function MobileStickyBar() {
         </a>
 
         <Link
-          href={`/${locale}/contact`}
+          href={`\/contact`}
           className="flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-[#0F2744] text-white hover:bg-[#16365D] active:scale-[0.98] transition-all text-center min-h-[48px] shadow-sm"
         >
           <Calendar className="w-5 h-5 text-[#C28E38] mb-0.5" />

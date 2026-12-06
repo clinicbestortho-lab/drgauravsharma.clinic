@@ -161,7 +161,7 @@ export function PatientJourney() {
             </div>
 
             <div className="lg:col-span-4 flex justify-start lg:justify-end">
-              <Button href={`/${locale}/contact`} variant="accent" size="lg" className="w-full sm:w-auto font-semibold">
+              <Button href={`\/contact`} variant="accent" size="lg" className="w-full sm:w-auto font-semibold">
                 {t('requestEval')}
                 <ArrowRight className="w-4 h-4 ml-1" />
               </Button>

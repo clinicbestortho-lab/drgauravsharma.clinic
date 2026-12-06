@@ -1,8 +1,11 @@
 'use client';
 
 import React from 'react';
+import Link from 'next/link';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
+import { REGIONAL_CORRIDORS } from '@/content/regional';
+import { localePath } from '@/lib/seo';
 import {
   CLINIC_LOCATION,
   CLINIC_TIMINGS,
@@ -238,16 +241,14 @@ export function ClinicLocation() {
                   {t('outstationDesc')}
                 </p>
                 <div className="flex flex-wrap gap-1.5">
-                  {(isHi && CLINIC_LOCATION.hindiRegionalDistrictsServed
-                    ? CLINIC_LOCATION.hindiRegionalDistrictsServed
-                    : CLINIC_LOCATION.regionalDistrictsServed
-                  ).map((city, idx) => (
-                    <span
-                      key={idx}
-                      className="px-2.5 py-1 rounded-full bg-[#0F2744]/5 border border-[#0F2744]/10 text-[11px] font-medium text-[#0F2744]"
+                  {REGIONAL_CORRIDORS.map((corridor) => (
+                    <Link
+                      key={corridor.slug}
+                      href={localePath(locale, `/areas-served/${corridor.slug}`)}
+                      className="px-2.5 py-1 rounded-full bg-[#0F2744]/5 hover:bg-[#0D7E8A]/10 border border-[#0F2744]/10 hover:border-[#0D7E8A]/40 text-[11px] font-medium text-[#0F2744] hover:text-[#0D7E8A] transition-colors"
                     >
-                      {city}
-                    </span>
+                      {isHi ? corridor.hindiName : corridor.name}
+                    </Link>
                   ))}
                 </div>
                 <a

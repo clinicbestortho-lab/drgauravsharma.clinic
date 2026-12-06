@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { AREAS_OF_CARE } from '@/content/conditions';
 import { SURGERIES } from '@/content/surgeries';
 import { FAQS } from '@/content/faqs';
-import { buildLocalSnippet, buildMetadata } from '@/lib/seo';
+import { buildLocalSnippet, buildMetadata, getFaqPageJsonLd, localePath } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -93,16 +93,24 @@ export default async function ConditionDetailPage({
 
   return (
     <div className="bg-[#FAF8F4] min-h-screen">
+      {relatedFaqs.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(getFaqPageJsonLd(relatedFaqs, locale as 'en' | 'hi')),
+          }}
+        />
+      )}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
         <Breadcrumbs
           items={[
             {
               label: isHi ? 'उपचार क्षेत्र' : 'Areas of Care',
-              href: `/${locale}/conditions`,
+              href: localePath(locale, '/conditions'),
             },
             {
               label: displayTitle,
-              href: `/${locale}/conditions/${area.slug}`,
+              href: localePath(locale, `/conditions/${area.slug}`),
               active: true,
             },
           ]}
@@ -128,7 +136,7 @@ export default async function ConditionDetailPage({
 
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
             <Button
-              href={`/${locale}/contact?concern=${encodeURIComponent(area.slug)}`}
+              href={`\/contact?concern=${encodeURIComponent(area.slug)}`}
               variant="accent"
               size="lg"
               className="font-semibold shadow-xs"
@@ -243,7 +251,7 @@ export default async function ConditionDetailPage({
               {relatedSurgeries.map((surg) => (
                 <Link
                   key={surg.slug}
-                  href={`/${locale}/surgeries/${surg.slug}`}
+                  href={`\/surgeries/${surg.slug}`}
                   className="p-5 rounded-2xl bg-white border border-[#E2DBD0] hover:border-[#0D7E8A] transition-all shadow-xs flex items-center justify-between group"
                 >
                   <div>

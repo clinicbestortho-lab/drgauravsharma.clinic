@@ -984,7 +984,7 @@ export function SymptomNavigator() {
                       </span>
                       {currentRegion.surgicalProcedures[0]?.slug && (
                         <Link
-                          href={`/${locale}/surgeries/${currentRegion.surgicalProcedures[0].slug}`}
+                          href={`\/surgeries/${currentRegion.surgicalProcedures[0].slug}`}
                           className="text-[11px] font-bold text-[#0D7E8A] hover:underline"
                         >
                           {isHi ? 'प्रक्रिया विवरण देखें' : 'View Procedure'}
@@ -1072,7 +1072,7 @@ export function SymptomNavigator() {
               {/* Consultation Booking Actions */}
               <div className="pt-3 border-t border-[#E2DBD0] space-y-2">
                 <Button
-                  href={`/${locale}/contact?concern=${encodeURIComponent(currentRegion.id)}`}
+                  href={`\/contact?concern=${encodeURIComponent(currentRegion.id)}`}
                   variant="accent"
                   size="md"
                   className="w-full font-bold shadow-xs text-xs justify-center"

@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { SURGERIES } from '@/content/surgeries';
 import { FAQS } from '@/content/faqs';
-import { buildLocalSnippet, buildMetadata, getMedicalProcedureJsonLd } from '@/lib/seo';
+import { buildLocalSnippet, buildMetadata, getFaqPageJsonLd, getMedicalProcedureJsonLd, localePath } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -167,6 +167,14 @@ export default async function SurgeryDetailPage({
           __html: JSON.stringify(getMedicalProcedureJsonLd(surgery)),
         }}
       />
+      {relatedFaqs.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(getFaqPageJsonLd(relatedFaqs, locale as 'en' | 'hi')),
+          }}
+        />
+      )}
 
       {/* Breadcrumb strip */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
@@ -174,11 +182,11 @@ export default async function SurgeryDetailPage({
           items={[
             {
               label: isHi ? 'सर्जिकल प्रक्रियाएं' : 'Surgical Procedures',
-              href: `/${locale}/surgeries`,
+              href: localePath(locale, '/surgeries'),
             },
             {
               label: displayShortTitle,
-              href: `/${locale}/surgeries/${surgery.slug}`,
+              href: localePath(locale, `/surgeries/${surgery.slug}`),
               active: true,
             },
           ]}
@@ -208,7 +216,7 @@ export default async function SurgeryDetailPage({
 
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
             <Button
-              href={`/${locale}/contact?concern=${encodeURIComponent(surgery.slug)}`}
+              href={`\/contact?concern=${encodeURIComponent(surgery.slug)}`}
               variant="accent"
               size="lg"
               className="font-semibold shadow-xs"
@@ -429,7 +437,7 @@ export default async function SurgeryDetailPage({
               {relatedList.map((rel) => (
                 <Link
                   key={rel.slug}
-                  href={`/${locale}/surgeries/${rel.slug}`}
+                  href={`\/surgeries/${rel.slug}`}
                   className="p-5 rounded-2xl bg-white border border-[#E2DBD0] hover:border-[#0D7E8A] transition-all shadow-xs flex items-center justify-between group"
                 >
                   <div>

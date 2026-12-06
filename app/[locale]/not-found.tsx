@@ -23,12 +23,12 @@ export default function NotFound() {
         </p>
 
         <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
-          <Button href={`/${locale}`} variant="primary" size="md">
+          <Button href={locale === 'en' ? '/' : `/$locale`} variant="primary" size="md">
             <Home className="w-4 h-4 mr-1.5" />
             {isHi ? 'मुख्य पृष्ठ पर जाएं' : 'Back to Home'}
           </Button>
 
-          <Button href={`/${locale}/surgeries`} variant="secondary" size="md">
+          <Button href={`\/surgeries`} variant="secondary" size="md">
             {isHi ? 'सर्जरी प्रक्रियाएं देखें' : 'Browse Surgeries'}
           </Button>
         </div>

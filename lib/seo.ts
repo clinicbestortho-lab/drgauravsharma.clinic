@@ -9,6 +9,12 @@ import { SurgeryItem } from '@/content/surgeries';
 import { FaqItem } from '@/content/faqs';
 import { VideoGuidanceItem } from '@/content/videos';
 
+export function localePath(locale: string, path = '/'): string {
+  const clean = path === '/' ? '' : path.startsWith('/') ? path : `/${path}`;
+  if (locale === 'en') return clean || '/';
+  return `/${locale}${clean}`;
+}
+
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || 'https://drgauravsharma.clinic';
 export const SITE_NAME =
@@ -39,6 +45,12 @@ export const SEO_KEYWORDS = [
   'orthopaedic second opinion Agra',
   'cashless TPA joint replacement Agra',
   'Dr Gaurav Sharma Ortho Agra',
+  'haddi ka doctor Agra',
+  'best haddi ka doctor in Agra',
+  'ghutne ka operation Agra',
+  'kulhe ka operation Agra',
+  'knee replacement surgeon near Mathura Firozabad Hathras',
+  'orthopaedic doctor near Aligarh Bharatpur Dholpur',
   'हड्डी रोग विशेषज्ञ आगरा',
   'घुटना प्रत्यारोपण आगरा',
   'कूल्हा प्रत्यारोपण आगरा',
@@ -47,6 +59,7 @@ export const SEO_KEYWORDS = [
   'हड्डी डॉक्टर सिकंदरा आगरा',
   'जोड़ों के दर्द का इलाज आगरा',
   'फ्रैक्चर व हड्डी टूटने के डॉक्टर आगरा',
+  'मथुरा फिरोजाबाद हाथरस हड्डी के डॉक्टर',
 ];
 
 /** Builds a concise <=158-char localized meta description with local trust signals. */

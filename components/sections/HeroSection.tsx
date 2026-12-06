@@ -102,7 +102,7 @@ export function HeroSection() {
             {/* CTAs */}
               <div className="pt-2 flex flex-wrap items-center gap-3.5">
                 <Button
-                  href={`/${locale}/contact`}
+                  href={`\/contact`}
                   variant="accent"
                   size="lg"
                   className="shadow-md hover:shadow-lg font-semibold"
@@ -112,7 +112,7 @@ export function HeroSection() {
                 </Button>
 
                 <Button
-                  href={`/${locale}/credentials`}
+                  href={`\/credentials`}
                   variant="secondary"
                   size="lg"
                   className="font-medium"
@@ -158,7 +158,7 @@ export function HeroSection() {
                   ].map((item) => (
                     <Link
                       key={item.slug}
-                      href={`/${locale}/surgeries/${item.slug}`}
+                      href={`\/surgeries/${item.slug}`}
                       className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/90 hover:bg-[#0D7E8A]/10 border border-[#E2DBD0] hover:border-[#0D7E8A]/40 text-[11px] font-semibold text-[#0F2744] hover:text-[#0D7E8A] transition-colors shadow-2xs"
                     >
                       <span>{isHi ? item.hi : item.en}</span>

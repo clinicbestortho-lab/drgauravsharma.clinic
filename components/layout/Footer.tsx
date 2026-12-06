@@ -60,7 +60,7 @@ export function Footer() {
               <span>{CLINIC_CONTACT.displayPhone}</span>
             </a>
             <Link
-              href={`/${locale}/contact#emergency`}
+              href={`\/contact#emergency`}
               className="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-red-300 hover:text-white underline underline-offset-4"
             >
               <span>{t('emergencyLink')}</span>
@@ -187,42 +187,42 @@ export function Footer() {
             </h4>
             <ul className="space-y-2 text-sm text-[#94A3B8]">
               <li>
-                <Link href={`/${locale}/about`} className="hover:text-white transition-colors">
+                <Link href={`\/about`} className="hover:text-white transition-colors">
                   {t('profileLink')}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/credentials`} className="hover:text-white transition-colors">
+                <Link href={`\/credentials`} className="hover:text-white transition-colors">
                   {t('credentialsLink')}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/conditions`} className="hover:text-white transition-colors">
+                <Link href={`\/conditions`} className="hover:text-white transition-colors">
                   {t('careLink')}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/surgeries`} className="hover:text-white transition-colors">
+                <Link href={`\/surgeries`} className="hover:text-white transition-colors">
                   {t('surgeriesLink')}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/videos`} className="hover:text-white transition-colors">
+                <Link href={`\/videos`} className="hover:text-white transition-colors">
                   {t('videosLink')}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/clinic`} className="hover:text-white transition-colors">
+                <Link href={`\/clinic`} className="hover:text-white transition-colors">
                   {t('clinicLink')}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/faq`} className="hover:text-white transition-colors">
+                <Link href={`\/faq`} className="hover:text-white transition-colors">
                   {t('faqsLink')}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/contact`} className="hover:text-white transition-colors">
+                <Link href={`\/contact`} className="hover:text-white transition-colors">
                   {t('consultLink')}
                 </Link>
               </li>
@@ -296,19 +296,19 @@ export function Footer() {
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 text-[#94A3B8]">
-            <Link href={`/${locale}/privacy`} className="hover:text-white transition-colors">
+            <Link href={`\/privacy`} className="hover:text-white transition-colors">
               {t('privacy')}
             </Link>
             <span>•</span>
-            <Link href={`/${locale}/terms`} className="hover:text-white transition-colors">
+            <Link href={`\/terms`} className="hover:text-white transition-colors">
               {t('terms')}
             </Link>
             <span>•</span>
-            <Link href={`/${locale}/consent`} className="hover:text-white transition-colors">
+            <Link href={`\/consent`} className="hover:text-white transition-colors">
               {t('consent')}
             </Link>
             <span>•</span>
-            <Link href={`/${locale}/contact#emergency`} className="hover:text-red-400 transition-colors">
+            <Link href={`\/contact#emergency`} className="hover:text-red-400 transition-colors">
               {t('emergency')}
             </Link>
           </div>

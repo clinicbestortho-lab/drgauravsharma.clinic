@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 import { SITE_URL } from '@/lib/seo';
 import { SURGERIES } from '@/content/surgeries';
 import { AREAS_OF_CARE } from '@/content/conditions';
+import { REGIONAL_CORRIDORS } from '@/content/regional';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
@@ -28,6 +29,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Condition pages
   AREAS_OF_CARE.forEach((c) => {
     routes.push(`/conditions/${c.slug}`);
+  });
+
+  // Regional 150km corridor pages
+  REGIONAL_CORRIDORS.forEach((r) => {
+    routes.push(`/areas-served/${r.slug}`);
   });
 
   const currentDate = new Date().toISOString();
