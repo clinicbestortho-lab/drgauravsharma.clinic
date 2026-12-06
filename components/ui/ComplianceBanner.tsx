@@ -21,8 +21,8 @@ export function ComplianceBanner({
   const isHi = locale === 'hi';
 
   const href = ctaConcern
-    ? `/${locale}/contact?concern=${encodeURIComponent(ctaConcern)}`
-    : `/${locale}/contact`;
+    ? `\/contact?concern=${encodeURIComponent(ctaConcern)}`
+    : `\/contact`;
 
   return (
     <div

@@ -41,7 +41,7 @@ export default async function ClinicPage({
           items={[
             {
               label: isHi ? 'क्लिनिक स्थान एवं ओपीडी समय' : 'Clinic & OPD Timings',
-              href: `/${locale}/clinic`,
+              href: `\/clinic`,
               active: true,
             },
           ]}

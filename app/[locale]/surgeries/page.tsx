@@ -40,7 +40,7 @@ export default async function SurgeriesIndexPage({
           items={[
             {
               label: isHi ? 'सर्जिकल प्रक्रियाएं' : 'Surgical Procedures',
-              href: `/${locale}/surgeries`,
+              href: `\/surgeries`,
               active: true,
             },
           ]}

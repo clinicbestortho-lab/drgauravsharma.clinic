@@ -53,7 +53,7 @@ export default async function AboutPage({
           items={[
             {
               label: isHi ? 'डॉक्टर परिचय एवं क्लिनिक' : 'About Doctor & Practice',
-              href: `/${locale}/about`,
+              href: `\/about`,
               active: true,
             },
           ]}

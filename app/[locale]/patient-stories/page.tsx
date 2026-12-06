@@ -43,7 +43,7 @@ export default async function PatientStoriesPage({
           items={[
             {
               label: locale === 'hi' ? 'मरीजों के अनुभव' : 'Patient Stories',
-              href: `/${locale}/patient-stories`,
+              href: `\/patient-stories`,
               active: true,
             },
           ]}

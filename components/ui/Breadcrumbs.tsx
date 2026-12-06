@@ -17,7 +17,7 @@ export function Breadcrumbs({ items }: { items: BreadcrumbItem[] }) {
   const isHi = locale === 'hi';
 
   const homeLabel = isHi ? 'होम' : 'Home';
-  const homeHref = `/${locale}`;
+  const homeHref = locale === 'en' ? '/' : `/$locale`;
 
   const jsonLdItems = [
     { name: homeLabel, url: homeHref },

@@ -49,7 +49,7 @@ export default async function FaqPage({
           items={[
             {
               label: isHi ? 'अक्सर पूछे जाने वाले सवाल' : 'Frequently Asked Questions',
-              href: `/${locale}/faq`,
+              href: `\/faq`,
               active: true,
             },
           ]}

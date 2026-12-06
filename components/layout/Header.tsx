@@ -35,14 +35,14 @@ export function Header() {
   }, [pathname]);
 
   const navLinks = [
-    { label: t('about'), href: `/${locale}/about` },
-    { label: t('doctor'), href: `/${locale}/about#doctor` },
-    { label: t('specialities'), href: `/${locale}/conditions` },
-    { label: t('surgeries'), href: `/${locale}/surgeries` },
-    ...(FEATURE_FLAG_PATIENT_STORIES ? [{ label: t('patientStories'), href: `/${locale}/patient-stories` }] : []),
-    { label: t('clinic'), href: `/${locale}/clinic` },
-    { label: t('faqs'), href: `/${locale}/faq` },
-    { label: t('contact'), href: `/${locale}/contact` },
+    { label: t('about'), href: `\/about` },
+    { label: t('doctor'), href: `\/about#doctor` },
+    { label: t('specialities'), href: `\/conditions` },
+    { label: t('surgeries'), href: `\/surgeries` },
+    ...(FEATURE_FLAG_PATIENT_STORIES ? [{ label: t('patientStories'), href: `\/patient-stories` }] : []),
+    { label: t('clinic'), href: `\/clinic` },
+    { label: t('faqs'), href: `\/faq` },
+    { label: t('contact'), href: `\/contact` },
   ];
 
   return (
