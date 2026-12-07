@@ -1,22 +1,22 @@
-import { Playfair_Display, Plus_Jakarta_Sans, Noto_Sans_Devanagari } from 'next/font/google';
+import localFont from 'next/font/local';
 
-export const fontPlayfair = Playfair_Display({
-  subsets: ['latin'],
+export const fontPlayfair = localFont({
+  src: '../node_modules/@fontsource-variable/playfair-display/files/playfair-display-latin-wght-normal.woff2',
   variable: '--font-playfair',
   display: 'swap',
-  weight: ['500', '600', '700'],
+  weight: '500 700',
 });
 
-export const fontJakarta = Plus_Jakarta_Sans({
-  subsets: ['latin'],
+export const fontJakarta = localFont({
+  src: '../node_modules/@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2',
   variable: '--font-jakarta',
   display: 'swap',
-  weight: ['400', '500', '600', '700'],
+  weight: '400 700',
 });
 
-export const fontDevanagari = Noto_Sans_Devanagari({
-  subsets: ['devanagari'],
+export const fontDevanagari = localFont({
+  src: '../node_modules/@fontsource-variable/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-wght-normal.woff2',
   variable: '--font-devanagari',
   display: 'swap',
-  weight: ['400', '500', '600', '700'],
+  weight: '400 700',
 });
