@@ -59,8 +59,8 @@ export async function generateMetadata({
 
   const meta = buildMetadata({
     title: isHi
-      ? `${cityName} के पास हड्डी व घुटना प्रत्यारोपण सर्जन | डॉ. गौरव शर्मा, आगरा`
-      : `Orthopaedic & Knee Replacement Surgeon Near ${cityName} | Dr. Gaurav Sharma`,
+      ? `${cityName} के पास हड्डी व घुटना सर्जन | डॉ. गौरव शर्मा`
+      : `Knee & Bone Surgeon Near ${cityName} | Dr. Gaurav Sharma`,
     description: desc,
     path: `/areas-served/${corridor.slug}`,
     locale: locale as 'en' | 'hi',

@@ -24,7 +24,10 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env*.local
+.env*
+
+# Cloned external OpenSEO skill repository
+.agents/skills/open-seo/.local
 .env
 
 # turborepo
@@ -37,3 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .env*
+
+# Cloned external OpenSEO skill repository
+.agents/skills/open-seo/

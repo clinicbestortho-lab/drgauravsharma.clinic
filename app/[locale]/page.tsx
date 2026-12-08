@@ -24,8 +24,8 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'हड्डी, घुटना व कूल्हा प्रत्यारोपण सर्जन आगरा (20+ वर्ष अनुभव) | डॉ. गौरव शर्मा'
-        : 'Orthopaedic, Knee & Hip Replacement Surgeon in Agra (20+ Yrs) | Dr. Gaurav Sharma',
+        ? 'हड्डी व जोड़ प्रत्यारोपण सर्जन आगरा | डॉ. गौरव शर्मा'
+        : 'Orthopaedic & Joint Replacement Surgeon Agra | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
         ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (MS ऑर्थो, UPMC 48757) से परामर्श। घुटना (TKR), कूल्हा (THR), ACL व फ्रैक्चर सर्जरी। OPD ₹500 • उसी दिन एक्स-रे जांच • आयुष्मान व TPA।'

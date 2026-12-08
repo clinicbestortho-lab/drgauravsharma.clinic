@@ -14,8 +14,8 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'सर्जिकल प्रक्रियाएं एवं जोड़ प्रत्यारोपण | डॉ. गौरव शर्मा'
-        : 'Surgical Procedures & Reconstructive Joint Surgery Catalog',
+        ? 'जोड़ प्रत्यारोपण व ऑर्थोपेडिक सर्जरी आगरा | डॉ. गौरव शर्मा'
+        : 'Knee, Hip & Arthroscopy Surgeries in Agra | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
         ? 'डॉ. गौरव शर्मा द्वारा ऑर्थोपेडिक सर्जरी: टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट, टोटल हिप रिप्लेसमेंट (THR), एसीएल पुनर्निर्माण एवं फ्रैक्चर फिक्सेशन।'

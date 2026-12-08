@@ -54,8 +54,8 @@ export async function generateMetadata({
 
   return buildMetadata({
     title: isHi
-      ? `आगरा में ${title} उपचार व परामर्श | डॉ. गौरव शर्मा`
-      : `${title} Treatment & Second Opinion in Agra | Dr. Gaurav Sharma`,
+      ? `आगरा में ${title} उपचार | डॉ. गौरव शर्मा`
+      : `${title} in Agra | Dr. Gaurav Sharma`,
     description: desc,
     path: `/conditions/${area.slug}`,
     locale: locale as 'en' | 'hi',
