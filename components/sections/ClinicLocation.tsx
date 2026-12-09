@@ -103,10 +103,20 @@ export function ClinicLocation() {
                 </Button>
 
                 <a
+                  href={CLINIC_LOCATION.appleMapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#0F2744]/5 text-[#0F2744] border border-[#0F2744]/20 text-xs font-semibold hover:bg-[#0F2744]/10 transition-colors min-h-[44px]"
+                >
+                  <MapPin className="w-4 h-4 text-[#0D7E8A]" />
+                  <span>{isHi ? 'Apple मैप्स (iPhone)' : 'Apple Maps (iPhone)'}</span>
+                </a>
+
+                <a
                   href={`https://wa.me/${CLINIC_CONTACT.whatsappNumber}?text=${encodeURIComponent(
                     isHi
-                      ? 'नमस्ते डॉ. गौरव शर्मा क्लिनिक, कृपया क्लिनिक की लोकेशन और परामर्श समय साझा करें।'
-                      : CLINIC_CONTACT.whatsappPrefill
+                      ? `नमस्ते डॉ. गौरव शर्मा क्लिनिक (सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, सिकंदरा, आगरा · Plus Code: ${CLINIC_LOCATION.plusCode} · Pin: https://maps.google.com/?q=${CLINIC_LOCATION.geo.latitude},${CLINIC_LOCATION.geo.longitude})। कृपया मेरा परामर्श समय कन्फर्म करें।`
+                      : `Hello Dr. Gaurav Sharma Clinic (Satyam Complex, Sector 12, 100 Feet Road, Sikandra, Agra · Plus Code: ${CLINIC_LOCATION.plusCode} · Pin: https://maps.google.com/?q=${CLINIC_LOCATION.geo.latitude},${CLINIC_LOCATION.geo.longitude}). Please confirm my OPD slot.`
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"

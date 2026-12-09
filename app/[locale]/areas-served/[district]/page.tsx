@@ -211,19 +211,30 @@ export default async function RegionalCorridorPage({
               </strong>{' '}
               {isHi ? corridor.hindiLandmarksCovered : corridor.landmarksCovered}
             </p>
-            <a
-              href={CLINIC_LOCATION.mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0D7E8A] hover:underline pt-1"
-            >
-              <MapPin className="w-3.5 h-3.5" />
-              <span>
-                {isHi
-                  ? `गूगल मैप्स (Plus Code: ${CLINIC_LOCATION.plusCode})`
-                  : `Open Dr Gaurav Sharma Ortho on Google Maps (${CLINIC_LOCATION.plusCode})`}
-              </span>
-            </a>
+            <div className="flex flex-wrap gap-3 pt-1">
+              <a
+                href={CLINIC_LOCATION.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0D7E8A] hover:underline"
+              >
+                <MapPin className="w-3.5 h-3.5" />
+                <span>
+                  {isHi
+                    ? `गूगल मैप्स (Plus Code: ${CLINIC_LOCATION.plusCode})`
+                    : `Open Dr Gaurav Sharma Ortho on Google Maps (${CLINIC_LOCATION.plusCode})`}
+                </span>
+              </a>
+              <a
+                href={CLINIC_LOCATION.appleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F2744] hover:text-[#0D7E8A] hover:underline"
+              >
+                <MapPin className="w-3.5 h-3.5" />
+                <span>{isHi ? 'Apple मैप्स (iPhone)' : 'Apple Maps (iPhone)'}</span>
+              </a>
+            </div>
           </div>
 
           <div className="bg-white rounded-3xl border border-[#E2DBD0] p-6 shadow-xs space-y-3">

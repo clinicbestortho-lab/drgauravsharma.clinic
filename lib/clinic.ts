@@ -66,6 +66,7 @@ export interface ClinicLocation {
     longitude: number;
   };
   mapsUrl: string;
+  appleMapsUrl: string;
   googleBusinessProfileUrl: string;
   localitiesServed: string[];
   hindiLocalitiesServed?: string[];
@@ -176,6 +177,8 @@ export const CLINIC_LOCATION: ClinicLocation = {
   },
   mapsUrl:
     'https://www.google.com/maps/place/Dr+Gaurav+Sharma+Ortho/@27.2055564,77.9710311,18.53z/data=!4m14!1m7!3m6!1s0x39747782d0fd08f5:0xd25ff90421477b22!2sDr+Gaurav+Sharma+Ortho!8m2!3d27.2057247!4d77.9717928!16s%2Fg%2F11cnc0vhf8!3m5!1s0x39747782d0fd08f5:0xd25ff90421477b22!8m2!3d27.2057247!4d77.9717928!16s%2Fg%2F11cnc0vhf8?entry=ttu',
+  appleMapsUrl:
+    'https://maps.apple.com/?q=Dr.+Gaurav+Sharma+Orthopaedic+Clinic&ll=27.205801278106684,77.97192222746713',
   googleBusinessProfileUrl: 'https://share.google/ggZ6xfMlJq1ZPwulT',
   localitiesServed: [
     'Sikandra',

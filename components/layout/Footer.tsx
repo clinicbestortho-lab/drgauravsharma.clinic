@@ -255,7 +255,7 @@ export function Footer() {
               </p>
             </address>
 
-            <div className="pt-2">
+            <div className="pt-2 flex flex-wrap gap-2">
               <a
                 href={CLINIC_LOCATION.mapsUrl}
                 target="_blank"
@@ -263,6 +263,15 @@ export function Footer() {
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-white bg-white/10 hover:bg-white/20 px-3.5 py-2 rounded-lg border border-white/20 transition-colors"
               >
                 <span>{t('openMaps')}</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href={CLINIC_LOCATION.appleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#CBD5E1] bg-white/5 hover:bg-white/15 px-3 py-2 rounded-lg border border-white/15 transition-colors"
+              >
+                <span>{isHi ? 'Apple मैप्स' : 'Apple Maps'}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
             </div>
