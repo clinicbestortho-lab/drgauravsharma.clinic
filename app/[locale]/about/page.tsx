@@ -8,6 +8,7 @@ import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { BookingCTA } from '@/components/layout/BookingCTA';
+import { QuickCallbackForm } from '@/components/booking/QuickCallbackForm';
 import {
   Award,
   GraduationCap,
@@ -53,7 +54,7 @@ export default async function AboutPage({
           items={[
             {
               label: isHi ? 'डॉक्टर परिचय एवं क्लिनिक' : 'About Doctor & Practice',
-              href: `\/about`,
+              href: `${locale === 'en' ? '' : `/${locale}`}/about`,
               active: true,
             },
           ]}
@@ -81,10 +82,10 @@ export default async function AboutPage({
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
-            <Button href={`\/contact`} variant="accent" size="lg" className="font-semibold shadow-xs">
+            <Button href={`${locale === 'en' ? '' : `/${locale}`}/contact`} variant="accent" size="lg" className="font-semibold shadow-xs">
               {isHi ? 'परामर्श बुक करें' : 'Book Consultation'}
             </Button>
-            <Button href={`\/credentials`} variant="secondary" size="lg">
+            <Button href={`${locale === 'en' ? '' : `/${locale}`}/credentials`} variant="secondary" size="lg">
               <ShieldCheck className="w-4 h-4 mr-1 text-[#0D7E8A]" />
               {isHi ? 'प्रमाणित योग्यता देखें' : 'View Verified Credentials'}
             </Button>
@@ -196,6 +197,12 @@ export default async function AboutPage({
             ))}
           </div>
         </section>
+        {/* Inline Callback Form */}
+        <QuickCallbackForm
+          concern="Orthopaedic & Surgical Consultation"
+          hindiConcern="हड्डी एवं सर्जरी परामर्श"
+          locale={locale as 'en' | 'hi'}
+        />
       </div>
 
       <BookingCTA />

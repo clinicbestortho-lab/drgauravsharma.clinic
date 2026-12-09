@@ -192,7 +192,7 @@ export function VideoGuidance() {
                     </a>
 
                     <Button
-                      href={`\/contact?concern=knee-consultation`}
+                      href={`${locale === 'en' ? '' : `/${locale}`}/contact?concern=knee-consultation`}
                       variant="ghost"
                       size="sm"
                       className="text-xs"

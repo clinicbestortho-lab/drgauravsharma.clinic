@@ -216,7 +216,7 @@ export default async function SurgeryDetailPage({
 
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
             <Button
-              href={`\/contact?concern=${encodeURIComponent(surgery.slug)}`}
+              href={`${locale === 'en' ? '' : `/${locale}`}/contact?concern=${encodeURIComponent(surgery.slug)}`}
               variant="accent"
               size="lg"
               className="font-semibold shadow-xs"
@@ -437,7 +437,7 @@ export default async function SurgeryDetailPage({
               {relatedList.map((rel) => (
                 <Link
                   key={rel.slug}
-                  href={`\/surgeries/${rel.slug}`}
+                  href={`${locale === 'en' ? '' : `/${locale}`}/surgeries/${rel.slug}`}
                   className="p-5 rounded-2xl bg-white border border-[#E2DBD0] hover:border-[#0D7E8A] transition-all shadow-xs flex items-center justify-between group"
                 >
                   <div>

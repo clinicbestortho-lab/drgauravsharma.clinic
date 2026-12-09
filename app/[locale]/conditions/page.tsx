@@ -41,7 +41,7 @@ export default async function ConditionsIndexPage({
           items={[
             {
               label: isHi ? 'उपचार एवं देखभाल क्षेत्र' : 'Areas of Care',
-              href: `\/conditions`,
+              href: `${locale === 'en' ? '' : `/${locale}`}/conditions`,
               active: true,
             },
           ]}

@@ -77,7 +77,7 @@ export function AreasOfCare({ asH1 = false }: { asH1?: boolean } = {}) {
           </div>
 
           <div className="shrink-0">
-            <Button href={`\/conditions`} variant="outline" size="md">
+            <Button href={`${locale === 'en' ? '' : `/${locale}`}/conditions`} variant="outline" size="md">
               {t('viewAll')}
               <ArrowRight className="w-4 h-4 ml-1" />
             </Button>
@@ -127,7 +127,7 @@ export function AreasOfCare({ asH1 = false }: { asH1?: boolean } = {}) {
 
               <div className="mt-6 pt-4 border-t border-[#F0EBE1] flex items-center justify-between">
                 <Link
-                  href={`\/conditions/${area.slug}`}
+                  href={`${locale === 'en' ? '' : `/${locale}`}/conditions/${area.slug}`}
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F2744] group-hover:text-[#0D7E8A] transition-colors"
                 >
                   <span>{t('exploreGuide')}</span>
@@ -207,7 +207,7 @@ export function AreasOfCare({ asH1 = false }: { asH1?: boolean } = {}) {
 
                 <div className="pt-4 border-t border-[#F0EBE1] flex flex-wrap items-center justify-between gap-4">
                   <Button
-                    href={`\/conditions/${selectedCare.slug}`}
+                    href={`${locale === 'en' ? '' : `/${locale}`}/conditions/${selectedCare.slug}`}
                     variant="primary"
                     size="md"
                     className="w-full sm:w-auto"
@@ -216,7 +216,7 @@ export function AreasOfCare({ asH1 = false }: { asH1?: boolean } = {}) {
                     <ArrowRight className="w-4 h-4 ml-1" />
                   </Button>
                   <Button
-                    href={`\/contact?concern=${encodeURIComponent(selectedCare.slug)}`}
+                    href={`${locale === 'en' ? '' : `/${locale}`}/contact?concern=${encodeURIComponent(selectedCare.slug)}`}
                     variant="accent"
                     size="md"
                     className="w-full sm:w-auto"

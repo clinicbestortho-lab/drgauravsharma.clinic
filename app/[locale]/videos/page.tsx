@@ -41,7 +41,7 @@ export default async function VideosPage({
           items={[
             {
               label: isHi ? 'वीडियो मार्गदर्शन (हिन्दी)' : 'Video Guidance',
-              href: `\/videos`,
+              href: `${locale === 'en' ? '' : `/${locale}`}/videos`,
               active: true,
             },
           ]}

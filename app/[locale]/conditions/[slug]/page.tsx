@@ -136,7 +136,7 @@ export default async function ConditionDetailPage({
 
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
             <Button
-              href={`\/contact?concern=${encodeURIComponent(area.slug)}`}
+              href={`${locale === 'en' ? '' : `/${locale}`}/contact?concern=${encodeURIComponent(area.slug)}`}
               variant="accent"
               size="lg"
               className="font-semibold shadow-xs"
@@ -251,7 +251,7 @@ export default async function ConditionDetailPage({
               {relatedSurgeries.map((surg) => (
                 <Link
                   key={surg.slug}
-                  href={`\/surgeries/${surg.slug}`}
+                  href={`${locale === 'en' ? '' : `/${locale}`}/surgeries/${surg.slug}`}
                   className="p-5 rounded-2xl bg-white border border-[#E2DBD0] hover:border-[#0D7E8A] transition-all shadow-xs flex items-center justify-between group"
                 >
                   <div>

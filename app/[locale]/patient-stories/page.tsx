@@ -43,7 +43,7 @@ export default async function PatientStoriesPage({
           items={[
             {
               label: locale === 'hi' ? 'मरीजों के अनुभव' : 'Patient Stories',
-              href: `\/patient-stories`,
+              href: `${locale === 'en' ? '' : `/${locale}`}/patient-stories`,
               active: true,
             },
           ]}
@@ -98,7 +98,7 @@ export default async function PatientStoriesPage({
             </div>
 
             <div className="pt-2">
-              <Button href={`\/contact`} variant="primary" size="md">
+              <Button href={`${locale === 'en' ? '' : `/${locale}`}/contact`} variant="primary" size="md">
                 {locale === 'hi' ? 'व्यक्तिगत क्लिनिकल परामर्श समय लें' : 'Schedule Personal Clinical Evaluation'}
               </Button>
             </div>

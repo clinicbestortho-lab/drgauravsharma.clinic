@@ -144,7 +144,7 @@ export default async function CredentialsPage({
           items={[
             {
               label: isHi ? 'प्रमाणित चिकित्सा योग्यता' : 'Doctor Credentials',
-              href: `\/credentials`,
+              href: `${locale === 'en' ? '' : `/${locale}`}/credentials`,
               active: true,
             },
           ]}

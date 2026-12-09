@@ -43,7 +43,7 @@ export default async function ContactPage({
           items={[
             {
               label: isHi ? 'संपर्क एवं बुकिंग' : 'Contact & Booking',
-              href: `\/contact`,
+              href: `${locale === 'en' ? '' : `/${locale}`}/contact`,
               active: true,
             },
           ]}

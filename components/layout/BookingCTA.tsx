@@ -27,8 +27,8 @@ export function BookingCTA({
   const displaySubtitle = subtitle || t('subtitle');
 
   const bookingUrl = concern
-    ? `\/contact?concern=${encodeURIComponent(concern)}`
-    : `\/contact`;
+    ? `${locale === 'en' ? '' : `/${locale}`}/contact?concern=${encodeURIComponent(concern)}`
+    : `${locale === 'en' ? '' : `/${locale}`}/contact`;
 
   const whatsappUrl = `https://wa.me/${CLINIC_CONTACT.whatsappNumber}?text=${encodeURIComponent(
     concern

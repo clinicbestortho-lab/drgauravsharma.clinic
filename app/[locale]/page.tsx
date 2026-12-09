@@ -14,6 +14,7 @@ import { PatientStories } from '@/components/sections/PatientStories';
 import { ClinicLocation } from '@/components/sections/ClinicLocation';
 import { FaqSection } from '@/components/sections/FaqSection';
 import { BookingCTA } from '@/components/layout/BookingCTA';
+import { QuickCallbackForm } from '@/components/booking/QuickCallbackForm';
 
 export async function generateMetadata({
   params,
@@ -35,7 +36,12 @@ export async function generateMetadata({
   });
 }
 
-export default function HomePage() {
+export default async function HomePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
   return (
     <>
       {/* 1. Hero */}
@@ -58,6 +64,17 @@ export default function HomePage() {
 
       {/* 7. Surgical Procedures (Featured Preview on Home) */}
       <SurgeriesSection limit={6} />
+
+      {/* 7b. Instant Surgical Callback Capture */}
+      <section className="py-10 bg-[#FAF8F4] border-b border-[#EAE4D9]">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <QuickCallbackForm
+            concern="Joint Replacement / Orthopaedic Surgery"
+            hindiConcern="जोड़ प्रत्यारोपण / ऑर्थोपेडिक सर्जरी"
+            locale={locale as 'en' | 'hi'}
+          />
+        </div>
+      </section>
 
       {/* 8. Video Guidance (Hindi Lite-Embed) */}
       <VideoGuidance />

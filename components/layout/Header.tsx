@@ -35,14 +35,14 @@ export function Header() {
   }, [pathname]);
 
   const navLinks = [
-    { label: t('about'), href: `\/about` },
-    { label: t('doctor'), href: `\/about#doctor` },
-    { label: t('specialities'), href: `\/conditions` },
-    { label: t('surgeries'), href: `\/surgeries` },
-    ...(FEATURE_FLAG_PATIENT_STORIES ? [{ label: t('patientStories'), href: `\/patient-stories` }] : []),
-    { label: t('clinic'), href: `\/clinic` },
-    { label: t('faqs'), href: `\/faq` },
-    { label: t('contact'), href: `\/contact` },
+    { label: t('about'), href: `${locale === 'en' ? '' : `/${locale}`}/about` },
+    { label: t('doctor'), href: `${locale === 'en' ? '' : `/${locale}`}/about#doctor` },
+    { label: t('specialities'), href: `${locale === 'en' ? '' : `/${locale}`}/conditions` },
+    { label: t('surgeries'), href: `${locale === 'en' ? '' : `/${locale}`}/surgeries` },
+    ...(FEATURE_FLAG_PATIENT_STORIES ? [{ label: t('patientStories'), href: `${locale === 'en' ? '' : `/${locale}`}/patient-stories` }] : []),
+    { label: t('clinic'), href: `${locale === 'en' ? '' : `/${locale}`}/clinic` },
+    { label: t('faqs'), href: `${locale === 'en' ? '' : `/${locale}`}/faq` },
+    { label: t('contact'), href: `${locale === 'en' ? '' : `/${locale}`}/contact` },
   ];
 
   return (
@@ -56,7 +56,7 @@ export function Header() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
           {/* Logo & Doctor Title */}
-          <Link href={locale === 'en' ? '/' : `/$locale`} className="flex items-center gap-2.5 group shrink-0">
+          <Link href={locale === 'en' ? '/' : `/${locale}`} className="flex items-center gap-2.5 group shrink-0">
             <div className="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-white border border-[#E2DBD0] overflow-hidden flex items-center justify-center p-0.5 shadow-xs group-hover:border-[#0D7E8A] transition-colors shrink-0">
               <Image
                 src="/images/logo/logo-icon-square.png"
@@ -118,7 +118,7 @@ export function Header() {
               <span>{CLINIC_CONTACT.displayPhone}</span>
             </a>
 
-            <Button href={`\/contact`} variant="primary" size="sm" className="shadow-xs whitespace-nowrap">
+            <Button href={`${locale === 'en' ? '' : `/${locale}`}/contact`} variant="primary" size="sm" className="shadow-xs whitespace-nowrap">
               <Calendar className="w-3.5 h-3.5 mr-1 shrink-0" />
               {t('bookConsultation')}
             </Button>
