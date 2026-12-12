@@ -57,15 +57,16 @@
 - De Quervain's Tenosynovitis Release: First dorsal extensor compartment decompression protecting the superficial radial nerve.
 
 ## Key Pages & Navigation
-- [Home (English)](https://drgauravsharma.clinic/en) — Clinic overview, symptom explorer, and consultation booking
+- [Home (English)](https://drgauravsharma.clinic/) — Clinic overview, symptom explorer, and consultation booking
 - [Home (Hindi / हिन्दी)](https://drgauravsharma.clinic/hi) — Complete bilingual orthopaedic care in Hindi
-- [About Dr. Gaurav Sharma](https://drgauravsharma.clinic/en/about) — Clinical background and joint preservation philosophy
-- [Verified Credentials (UPMC 48757)](https://drgauravsharma.clinic/en/credentials) — Medical registration, M.B.B.S. (SNMC Agra), and M.S. (Orthopaedics, MLB Jhansi)
-- [Areas of Care & Conditions](https://drgauravsharma.clinic/en/conditions) — Knee, hip, spine, shoulder, sports injuries, and fracture care
-- [Surgical Procedures Catalog](https://drgauravsharma.clinic/en/surgeries) — TKR, UKA, THR, ACL/PCL, arthroscopy, and trauma fixation
-- [Clinic Location & OPD Timings](https://drgauravsharma.clinic/en/clinic) — Satyam Complex, Sector 12, 100 Feet Road, Sikandra, Agra
-- [Patient FAQs](https://drgauravsharma.clinic/en/faq) — Direct clinical answers on consultations, X-rays, insurance, and recovery
-- [Book Consultation & Emergency Care](https://drgauravsharma.clinic/en/contact) — Outpatient booking and 24/7 acute trauma helpline
+- [About Dr. Gaurav Sharma](https://drgauravsharma.clinic/about) — Clinical background and joint preservation philosophy
+- [Verified Credentials (UPMC 48757)](https://drgauravsharma.clinic/credentials) — Medical registration, M.B.B.S. (SNMC Agra), and M.S. (Orthopaedics, MLB Jhansi)
+- [Areas of Care & Conditions](https://drgauravsharma.clinic/conditions) — Knee, hip, spine, shoulder, sports injuries, and fracture care
+- [Surgical Procedures Catalog](https://drgauravsharma.clinic/surgeries) — TKR, UKA, THR, ACL/PCL, arthroscopy, and trauma fixation
+- [150 km Regional Corridors](https://drgauravsharma.clinic/areas-served/mathura-vrindavan) — Dedicated outstation guides for Mathura, Firozabad, Hathras, Aligarh, Bharatpur, Dholpur, Etah/Kasganj & Mainpuri/Morena
+- [Clinic Location & OPD Timings](https://drgauravsharma.clinic/clinic) — Satyam Complex, Sector 12, 100 Feet Road, Sikandra, Agra (Google Maps + Apple Maps supported)
+- [Patient FAQs](https://drgauravsharma.clinic/faq) — Direct clinical answers on consultations, X-rays, insurance, and recovery
+- [Book Consultation & Emergency Care](https://drgauravsharma.clinic/contact) — Outpatient booking and 24/7 acute trauma helpline
 - [RSS Clinical Feed](https://drgauravsharma.clinic/feed.xml) — Machine-readable updates for patient guides and procedures
 
 ## Full Extended Knowledge Base

@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
-import { buildMetadata } from '@/lib/seo';
+import Link from 'next/link';
+import { buildMetadata, localePath } from '@/lib/seo';
 import { HeroSection } from '@/components/sections/HeroSection';
 import { LazySymptomNavigator } from '@/components/sections/LazySymptomNavigator';
 import { MeetDoctor } from '@/components/sections/MeetDoctor';
@@ -87,6 +88,81 @@ export default async function HomePage({
 
       {/* 11. Clinic Location & Hours (Click-to-Load Map & Agra Travel Guide) */}
       <ClinicLocation />
+
+      {/* 11b. AEO/GEO Direct Clinical Answers (Agra & 150 km Corridor) */}
+      <section className="py-12 bg-white border-b border-[#EAE4D9]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mb-8">
+            <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#0D7E8A] mb-2">
+              {locale === 'hi' ? 'त्वरित क्लिनिकल मार्गदर्शन • आगरा एवं 150 किमी क्षेत्र' : 'Clinical Quick Reference • Agra & 150 km Corridor'}
+            </span>
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0F2744]">
+              {locale === 'hi'
+                ? 'सर्जरी, आयुष्मान व एक ही दिन जांच के प्रमुख उत्तर'
+                : 'Direct Answers on Joint Surgery, Ayushman & Same-Day Review'}
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {[
+              {
+                qEn: 'How soon can patients walk after Total Knee Replacement (TKR) in Agra?',
+                qHi: 'आगरा में टोटल नी रिप्लेसमेंट (TKR) के बाद मरीज कितने समय में चलना शुरू करता है?',
+                aEn: 'With tissue-sparing subvastus exposure and nerve-block pain protocols, most TKR patients stand and take assisted steps with a walker within 24 hours of surgery, climb stairs by week 3–4, and walk unassisted by week 6–8.',
+                aHi: 'टिशू-स्पेयरिंग सबवास्टस तकनीक व आधुनिक दर्द नियंत्रण के साथ अधिकांश TKR मरीज सर्जरी के 24 घंटे के भीतर वॉकर से खड़े होकर चलते हैं, 3–4 सप्ताह में सीढ़ियां चढ़ते हैं और 6–8 सप्ताह में बिना सहारे चलते हैं।',
+                href: '/surgeries/total-knee-replacement',
+                ctaEn: 'Read TKR Timeline',
+                ctaHi: 'TKR रिकवरी समय देखें',
+              },
+              {
+                qEn: 'Total vs Partial Knee Replacement (UKA): Which do you need?',
+                qHi: 'पूर्ण (TKR) और आंशिक (पार्शियल UKA) घुटना प्रत्यारोपण में क्या चुनें?',
+                aEn: 'When osteoarthritis damages only the inner medial compartment and ligaments (ACL/PCL) remain healthy, Partial Knee Replacement (UKA) preserves native cartilage with a shorter 2–3 day stay. Tricompartmental Grade 4 wear requires TKR.',
+                aHi: 'जब घिसाव केवल घुटने के एक हिस्से तक सीमित हो और ACL/PCL लिगामेंट स्वस्थ हों, तब पार्शियल नी रिप्लेसमेंट (UKA) में कम चीरा और 2–3 दिन में छुट्टी होती है। पूरे जोड़ के घिसाव में TKR किया जाता है।',
+                href: '/surgeries/partial-knee-replacement',
+                ctaEn: 'Compare TKR & UKA',
+                ctaHi: 'UKA विवरण पढ़ें',
+              },
+              {
+                qEn: 'Does Dr. Gaurav Sharma accept Ayushman Bharat (PM-JAY) & cashless TPA?',
+                qHi: 'क्या सर्जरी हेतु आयुष्मान भारत (PM-JAY) और कैशलेस TPA सुविधा उपलब्ध है?',
+                aEn: 'Yes. In-person OPD consultations (₹500) and X-ray/MRI film reviews take place at Satyam Complex, Sector 12, Sikandra. Inpatient surgeries (TKR, THR, ACL, Fracture ORIF) are performed at empanelled Agra hospitals under Ayushman PM-JAY and major TPA panels.',
+                aHi: 'जी हां। OPD परामर्श (₹500) व एक्स-रे/MRI जांच सत्यम कॉम्प्लेक्स, सेक्टर 12, सिकंदरा में होती है, जबकि भर्ती होने वाली सर्जरी (TKR, THR, ACL, फ्रैक्चर) आगरा के संबद्ध अस्पतालों में आयुष्मान PM-JAY व TPA पैनल के अंतर्गत की जाती है।',
+                href: '/surgeries',
+                ctaEn: 'Explore Surgeries & Panels',
+                ctaHi: 'सर्जरी सूची देखें',
+              },
+              {
+                qEn: 'Can outstation families (Mathura, Firozabad, Hathras, Aligarh, Bharatpur) finish X-ray review in one day?',
+                qHi: 'मथुरा, फिरोजाबाद, हाथरस, अलीगढ़ या भरतपुर के मरीज क्या एक ही दिन में जांच करा सकते हैं?',
+                aEn: 'Yes. Located on 100 Feet Road near Guru Ka Taal Flyover (NH-19), outstation patients confirm an OPD slot on WhatsApp (+91 81929 23068) before travelling and complete same-day physical X-ray/MRI film evaluation at our Sikandra clinic.',
+                aHi: 'जी हां। NH-19 गुरु का ताल फ्लाईओवर के पास 100 फीट रोड पर स्थित होने के कारण बाहरी मरीज यात्रा से पहले WhatsApp (+91 81929 23068) पर स्लॉट कन्फर्म कर एक ही दिन एक्स-रे/MRI जांच करा सकते हैं।',
+                href: '/areas-served/mathura-vrindavan',
+                ctaEn: 'View 150 km Travel Guides',
+                ctaHi: '150 किमी यात्रा गाइड देखें',
+              },
+            ].map((item, idx) => (
+              <div
+                key={idx}
+                className="rounded-2xl bg-[#FAF8F4] border border-[#E2DBD0] p-6 space-y-2.5"
+              >
+                <h3 className="font-serif text-lg font-bold text-[#0F2744] leading-snug">
+                  {locale === 'hi' ? item.qHi : item.qEn}
+                </h3>
+                <p className="text-xs sm:text-sm text-[#334155] leading-relaxed">
+                  {locale === 'hi' ? item.aHi : item.aEn}
+                </p>
+                <Link
+                  href={localePath(locale, item.href)}
+                  className="inline-block text-xs font-semibold text-[#0D7E8A] hover:underline pt-1"
+                >
+                  {locale === 'hi' ? `${item.ctaHi} →` : `${item.ctaEn} →`}
+                </Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* 12. FAQ Preview */}
       <FaqSection limit={6} />
