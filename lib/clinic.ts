@@ -267,10 +267,10 @@ export const CLINIC_CONTACT: ClinicContact = {
 };
 
 export const CLINIC_SOCIALS: ClinicSocials = {
-  youtubeChannel: 'https://youtu.be/LXH2a25uaQg',
+  youtubeChannel: 'https://www.youtube.com/@drgauravsharmaclinic',
   featuredYoutubeVideo: 'https://youtu.be/LXH2a25uaQg',
   instagramReel: 'https://www.instagram.com/reel/DemOt09vxGa/',
-  facebookPost: 'https://www.facebook.com/share/v/1GigbxkjAP/',
+  facebookPost: 'https://www.facebook.com/profile.php?id=61597713501967',
 };
 
 export const CLINIC_INSURANCE_NOTE =
