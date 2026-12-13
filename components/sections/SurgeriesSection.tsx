@@ -27,6 +27,7 @@ export function SurgeriesSection({ asH1 = false, limit }: { asH1?: boolean; limi
   const locale = useLocale();
   const isHi = locale === 'hi';
   const t = useTranslations('surgeries');
+  const SubHeading = asH1 ? 'h3' : 'h4';
 
   const [activeCategory, setActiveCategory] = useState<FilterType>('All');
   const [expandedSlug, setExpandedSlug] = useState<string | null>(null);
@@ -200,9 +201,9 @@ export function SurgeriesSection({ asH1 = false, limit }: { asH1?: boolean; limi
                           <div className="flex items-start gap-2.5">
                             <AlertCircle className="w-5 h-5 text-[#0D7E8A] shrink-0 mt-0.5" />
                             <div>
-                              <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F2744]">
+                              <SubHeading className="text-xs font-bold uppercase tracking-wider text-[#0F2744]">
                                 {t('indicationHeader')}
-                              </h4>
+                              </SubHeading>
                               <p className="text-xs sm:text-sm text-[#334155] mt-1 leading-relaxed">
                                 {isHi && surgery.hindiIndication ? surgery.hindiIndication : surgery.indication}
                               </p>
@@ -212,9 +213,9 @@ export function SurgeriesSection({ asH1 = false, limit }: { asH1?: boolean; limi
 
                         {/* Operative Highlights */}
                         <div>
-                          <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F2744] mb-3">
+                          <SubHeading className="text-xs font-bold uppercase tracking-wider text-[#0F2744] mb-3">
                             {t('highlightsHeader')}
-                          </h4>
+                          </SubHeading>
                           <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
                             {(isHi && surgery.hindiHighlights ? surgery.hindiHighlights : surgery.highlights).map((highlight, idx) => (
                               <div
@@ -230,9 +231,9 @@ export function SurgeriesSection({ asH1 = false, limit }: { asH1?: boolean; limi
 
                         {/* Recovery & Mobilization Timeline */}
                         <div>
-                          <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F2744] mb-4">
+                          <SubHeading className="text-xs font-bold uppercase tracking-wider text-[#0F2744] mb-4">
                             {t('recoveryHeader')}
-                          </h4>
+                          </SubHeading>
                           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 relative">
                             {surgery.recoveryTimeline.map((milestone, idx) => (
                               <div

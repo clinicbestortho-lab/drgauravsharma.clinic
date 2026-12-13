@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
 import { buildMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 
@@ -10,14 +11,20 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   return buildMetadata({
-    title: 'Terms of Use | Dr. Gaurav Sharma Orthopaedic Clinic',
+    title: 'Terms of Use | Dr. Gaurav Sharma, Agra',
     description: 'Terms of use, clinical disclaimer, and website terms of service.',
     path: '/terms',
     locale: locale as 'en' | 'hi',
   });
 }
 
-export default function TermsPage() {
+export default async function TermsPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   return (
     <div className="bg-[#FAF8F4] min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">

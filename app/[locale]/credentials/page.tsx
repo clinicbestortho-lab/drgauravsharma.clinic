@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
 import { DOCTOR_PROFILE } from '@/lib/clinic';
 import { buildMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -22,12 +23,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'प्रमाणित डिग्रियाँ एवं चिकित्सा पंजीकरण | डॉ. गौरव शर्मा'
-        : 'Doctor Credentials & Medical Registration Verification | Dr. Gaurav Sharma',
+        ? 'प्रमाणित योग्यता व पंजीकरण | डॉ. गौरव शर्मा'
+        : 'Credentials & UPMC Reg. 48757 | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा के आधिकारिक चिकित्सा प्रमाण पत्र एवं डिग्रियां: यूपी मेडिकल काउंसिल पंजीकरण 48757/05/04/2004, MCI-201(34)/2004-IMR/12783, एम.बी.बी.एस. (2003, डॉ. बी.आर. अंबेडकर वि.वि., आगरा), एम.एस. हड्डी रोग (2008, बुंदेलखंड वि.वि., झांसी), पूर्व असिस्टेंट प्रोफेसर (एफ.एच. मेडिकल कॉलेज, टूंडला)।'
-        : 'Official credentials, medical registrations, and qualifications of Dr. Gaurav Sharma: UPMC/MCI Reg. 48757/05/04/2004, MBBS (2003, Dr. B.R. Ambedkar Univ., Agra), MS Orthopaedics (2008, Bundelkhand Univ., Jhansi), Ex-Assistant Professor (F.H. Medical College, Tundla).',
+        ? 'डॉ. गौरव शर्मा की प्रमाणित योग्यता: UPMC/MCI पंजी. 48757/05/04/2004, MBBS (2003, आगरा), MS ऑर्थोपेडिक्स (2008, झांसी), IOA LM9633।'
+        : 'Verified credentials of Dr. Gaurav Sharma: MCI/UPMC Reg. 48757/05/04/2004, MBBS (2003, Agra), MS Orthopaedics (2008, Jhansi), IOA LM9633.',
     path: '/credentials',
     locale: locale as 'en' | 'hi',
   });
@@ -39,6 +40,7 @@ export default async function CredentialsPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
 
   const credentials = isHi

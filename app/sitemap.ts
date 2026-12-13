@@ -36,26 +36,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
     routes.push(`/areas-served/${r.slug}`);
   });
 
-  const currentDate = new Date().toISOString();
+  const lastUpdated = new Date('2026-12-14T00:00:00.000Z');
 
   const entries: MetadataRoute.Sitemap = [];
 
-  // Generate both English (canonical) and Hindi entries
+  // Generate bilingual entries with explicit xhtml:link hreflang alternates
   routes.forEach((route) => {
-    // English default
+    const enUrl = `${SITE_URL}${route}`;
+    const hiUrl = `${SITE_URL}/hi${route === '' ? '' : route}`;
+    const alternates = {
+      languages: {
+        'en-IN': enUrl,
+        'hi-IN': hiUrl,
+        'x-default': enUrl,
+      },
+    };
+
     entries.push({
-      url: `${SITE_URL}${route}`,
-      lastModified: currentDate,
+      url: enUrl,
+      lastModified: lastUpdated,
       changeFrequency: route === '' ? 'daily' : 'weekly',
       priority: route === '' ? 1.0 : route.startsWith('/surgeries/') ? 0.9 : 0.8,
+      alternates,
     });
 
-    // Hindi mirror
     entries.push({
-      url: `${SITE_URL}/hi${route === '' ? '' : route}`,
-      lastModified: currentDate,
+      url: hiUrl,
+      lastModified: lastUpdated,
       changeFrequency: route === '' ? 'daily' : 'weekly',
       priority: route === '' ? 0.9 : route.startsWith('/surgeries/') ? 0.85 : 0.75,
+      alternates,
     });
   });
 

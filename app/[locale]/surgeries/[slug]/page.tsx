@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
+import { setRequestLocale } from 'next-intl/server';
 import { SURGERIES } from '@/content/surgeries';
 import { FAQS } from '@/content/faqs';
 import { buildLocalSnippet, buildMetadata, getFaqPageJsonLd, getMedicalProcedureJsonLd, localePath } from '@/lib/seo';
@@ -122,8 +123,8 @@ export async function generateMetadata({
 
   return buildMetadata({
     title: isHi
-      ? `आगरा में ${shortTitle} परामर्श | डॉ. गौरव शर्मा`
-      : `${shortTitle} Consultation in Agra | Dr. Gaurav Sharma`,
+      ? `${shortTitle} सर्जरी आगरा | डॉ. गौरव शर्मा`
+      : `${shortTitle}, Agra | Dr. Gaurav Sharma`,
     description: desc,
     path: `/surgeries/${surgery.slug}`,
     locale: locale as 'en' | 'hi',
@@ -136,6 +137,7 @@ export default async function SurgeryDetailPage({
   params: Promise<{ locale: string; slug: string }>;
 }) {
   const { slug, locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
   const surgery = SURGERIES.find((s) => s.slug === slug);
 

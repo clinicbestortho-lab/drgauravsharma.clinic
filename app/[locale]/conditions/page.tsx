@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
 import { buildMetadata } from '@/lib/seo';
 import { AreasOfCare } from '@/components/sections/AreasOfCare';
 import { SymptomNavigator } from '@/components/sections/SymptomNavigator';
@@ -15,12 +16,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'उपचार क्षेत्र एवं जोड़ संरक्षण | डॉ. गौरव शर्मा'
-        : 'Areas of Care & Orthopaedic Specialities Directory',
+        ? 'हड्डी व जोड़ रोग उपचार | डॉ. गौरव शर्मा, आगरा'
+        : 'Orthopaedic Conditions Treated | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा द्वारा ऑर्थोपेडिक उपचार क्षेत्र: घुटना दर्द, हिप आर्थराइटिस, रीढ़ व कमर दर्द, आर्थ्रोस्कोपी एवं खेल चोटें।'
-        : 'Explore clinical areas of care by Dr. Gaurav Sharma in Agra: Knee pain, hip arthroplasty, complex knee revision, spine & back pain, arthroscopy, sports injuries, and trauma management.',
+        ? 'डॉ. गौरव शर्मा द्वारा आगरा में घुटना दर्द, हिप AVN, कमर व रीढ़ दर्द, ACL खेल चोट व फ्रैक्चर का परामर्श एवं उपचार।'
+        : 'Orthopaedic conditions treated by Dr. Gaurav Sharma in Agra: knee & hip pain, AVN, spine sciatica, sports ACL injuries & bone fractures.',
     path: '/conditions',
     locale: locale as 'en' | 'hi',
   });
@@ -32,6 +33,7 @@ export default async function ConditionsIndexPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
 
   return (

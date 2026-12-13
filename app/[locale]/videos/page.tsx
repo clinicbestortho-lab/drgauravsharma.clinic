@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
 import { buildMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { VideoGuidance } from '@/components/sections/VideoGuidance';
@@ -15,12 +16,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'वीडियो मार्गदर्शन (हिन्दी) | डॉ. गौरव शर्मा क्लिनिक'
-        : 'Patient Educational Videos in Hindi | Dr. Gaurav Sharma Orthopaedics',
+        ? 'रोगी शिक्षा वीडियो (हिन्दी) | डॉ. गौरव शर्मा'
+        : 'Patient Education Videos (Hindi) | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा द्वारा हिन्दी में वीडियो गाइड: घुटना प्रत्यारोपण सावधानियां, सर्दियों में जोड़ों की देखभाल और आम गलतियों से बचाव।'
-        : 'Video guides by Dr. Gaurav Sharma in Hindi covering knee replacement recovery precautions, managing joint pain in winter, and avoiding common patient errors.',
+        ? 'डॉ. गौरव शर्मा द्वारा हिन्दी में वीडियो गाइड: घुटना प्रत्यारोपण सावधानियां, रिकवरी समय और जोड़ों की देखभाल।'
+        : 'Video guidance by Dr. Gaurav Sharma in Hindi covering total knee replacement recovery precautions and joint care.',
     path: '/videos',
     locale: locale as 'en' | 'hi',
   });
@@ -32,6 +33,7 @@ export default async function VideosPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
 
   return (

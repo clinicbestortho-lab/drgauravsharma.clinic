@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
+import { setRequestLocale } from 'next-intl/server';
 import { DOCTOR_PROFILE } from '@/lib/clinic';
 import { buildMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -25,12 +26,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा - वरिष्ठ हड्डी एवं जोड़ प्रत्यारोपण विशेषज्ञ'
-        : 'About Dr. Gaurav Sharma | Consultant Orthopaedic Surgeon Agra',
+        ? 'डॉ. गौरव शर्मा परिचय | हड्डी व जोड़ सर्जन आगरा'
+        : 'About Dr. Gaurav Sharma | Orthopaedic Surgeon Agra',
     description:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा का परिचय: एम.बी.बी.एस. (2003, डॉ. बी.आर. अंबेडकर वि.वि., आगरा), एम.एस. ऑर्थोपेडिक्स (2008, बुंदेलखंड वि.वि., झांसी), पूर्व असिस्टेंट प्रोफेसर (एफ.एच. मेडिकल कॉलेज, टूंडला), सिकंदरा, आगरा।'
-        : 'Profile of Dr. Gaurav Sharma: MBBS (2003, Dr. B.R. Ambedkar Univ., Agra), MS Orthopaedics (2008, Bundelkhand Univ., Jhansi), Ex-Assistant Professor (F.H. Medical College, Tundla), Sikandra, Agra.',
+        ? 'डॉ. गौरव शर्मा: MBBS (2003, आगरा), MS ऑर्थोपेडिक्स (2008, झांसी), पूर्व असिस्टेंट प्रोफेसर F.H. मेडिकल कॉलेज, सिकंदरा, आगरा क्लिनिक।'
+        : 'Dr. Gaurav Sharma: MBBS (2003, Agra), MS Orthopaedics (2008, Jhansi), Ex-Asst. Prof. F.H. Medical College. Agra clinic Mon–Sun 9:30 AM–9:30 PM.',
     path: '/about',
     locale: locale as 'en' | 'hi',
   });
@@ -42,6 +43,7 @@ export default async function AboutPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
 
   const bioParas = isHi && DOCTOR_PROFILE.hindiBioDetailed ? DOCTOR_PROFILE.hindiBioDetailed : DOCTOR_PROFILE.bioDetailed;

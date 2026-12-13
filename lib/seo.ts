@@ -23,39 +23,37 @@ export const DEFAULT_DESCRIPTION =
   'Dr. Gaurav Sharma (M.B.B.S. 2003, M.S. Orthopaedics 2008; MCI/UPMC Reg. 48757/05/04/2004) — Consultant Orthopaedic Surgeon at Satyam Complex, Sikandra, Agra. Open Mon–Sun, 9:30 AM – 9:30 PM.';
 
 export const SEO_KEYWORDS = [
-  'orthopaedic doctor in Agra',
-  'knee replacement Agra',
-  'total knee replacement surgeon Agra',
-  'Sikandra orthopaedic',
-  'ACL surgery Agra',
-  'shoulder pain doctor Agra',
-  'fracture clinic Sikandra',
-  'fracture surgery Agra',
+  'orthopaedic surgeon Agra',
+  'orthopaedic doctor Agra',
+  'orthopaedic surgeon Uttar Pradesh',
+  'orthopaedic surgeon North India',
+  'bone and joint surgeon North India',
+  'knee replacement surgeon Agra',
+  'total knee replacement Agra',
+  'hip replacement surgeon Agra',
+  'orthopaedic surgery Agra',
+  'fracture trauma surgeon Agra',
+  'bone injury specialist Agra',
+  'ACL ligament surgery Agra',
+  'shoulder arthroscopy surgeon Agra',
   'joint pain specialist Agra',
   'revision knee replacement Agra',
   'Dr Gaurav Sharma orthopaedic surgeon',
+  'Dr Gaurav Sharma Ortho Agra',
   'orthopaedic surgeon near Mathura Firozabad Hathras',
   'knee replacement surgeon Aligarh Bharatpur Dholpur',
-  'hip replacement surgeon Agra',
-  'sports injury specialist Agra',
-  'orthopaedic doctor Bodla Dayalbagh',
-  'orthopaedic clinic Guru Ka Taal Sikandra',
-  '100 Feet Road Sikandra orthopaedic doctor',
-  'orthopaedic second opinion Agra',
-  'Dr Gaurav Sharma Ortho Agra',
+  'bone fracture treatment near Yamuna Expressway NH-19',
+  'orthopaedic doctor Sikandra Bodla Dayalbagh Agra',
+  'orthopaedic second opinion Agra North India',
   'haddi ka doctor Agra',
   'ghutne ka operation Agra',
   'kulhe ka operation Agra',
-  'knee replacement surgeon near Mathura Firozabad Hathras',
-  'orthopaedic doctor near Aligarh Bharatpur Dholpur',
-  'हड्डी रोग विशेषज्ञ आगरा',
-  'घुटना प्रत्यारोपण आगरा',
+  'हड्डी रोग विशेषज्ञ आगरा उत्तर प्रदेश',
+  'घुटना प्रत्यारोपण सर्जन आगरा',
   'कूल्हा प्रत्यारोपण आगरा',
   'एसीएल लिगामेंट सर्जरी आगरा',
-  'हड्डी डॉक्टर सिकंदरा आगरा',
-  'जोड़ों के दर्द का इलाज आगरा',
   'फ्रैक्चर व हड्डी टूटने के डॉक्टर आगरा',
-  'मथुरा फिरोजाबाद हाथरस हड्डी के डॉक्टर',
+  'हड्डी डॉक्टर सिकंदरा आगरा',
 ];
 
 /** Builds a concise <=158-char localized meta description with local trust signals. */
@@ -113,10 +111,8 @@ export function buildMetadata({
       },
     },
     other: {
-      'article:published_time': '2025-01-15T00:00:00+05:30',
-      'article:modified_time': '2026-11-25T00:00:00+05:30',
-      'last-modified': '2026-11-25',
-      'dc.date': '2026-11-25',
+      'last-modified': '2026-12-14',
+      'dc.date': '2026-12-14',
     },
     openGraph: {
       title: fullTitle,
@@ -154,6 +150,19 @@ export function buildMetadata({
   };
 }
 
+export function getWebSiteJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    name: SITE_NAME,
+    url: SITE_URL,
+    inLanguage: ['en-IN', 'hi-IN'],
+    publisher: { '@id': `${SITE_URL}/#clinic` },
+    about: { '@id': `${SITE_URL}/about#doctor` },
+  };
+}
+
 /**
  * Continuous daily outpatient hours aligned with Google Business Profile:
  * Monday to Sunday: 09:30-21:30
@@ -175,8 +184,9 @@ export function getClinicJsonLd() {
     image: `${SITE_URL}/images/clinic/consultation-chamber.jpg`,
     telephone: CLINIC_CONTACT.primaryPhone,
     email: CLINIC_CONTACT.email,
+    medicalDirector: { '@id': `${SITE_URL}/about#doctor` },
     description:
-      'Orthopaedic clinic in Sikandra, Agra led by Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, MCI/UPMC Reg. 48757/05/04/2004). Outpatient joint, bone, spine, sports injury, and fracture evaluations at Satyam Complex, Sector 12, 100 Feet Road, Sikandra, Agra (Mon–Sun, 09:30 AM – 09:30 PM).',
+      'Orthopaedic clinic in Sikandra, Agra, Uttar Pradesh led by Dr. Gaurav Sharma (M.B.B.S. 2003, M.S. Orthopaedics 2008; MCI/UPMC Reg. 48757/05/04/2004). Outpatient evaluation and surgical care for knee & hip replacement, arthroscopy, spine disorders, and bone fracture trauma serving Agra and surrounding North India districts (Mon–Sun, 09:30 AM – 09:30 PM).',
     medicalSpecialty: [
       'Orthopedic',
       'OrthopedicSurgery',
@@ -302,6 +312,10 @@ export function getClinicJsonLd() {
         },
         geoRadius: '150000',
       },
+      ...['Agra Division', 'Western Uttar Pradesh', 'Braj Region', 'Uttar Pradesh', 'Rajasthan', 'Madhya Pradesh', 'North India'].map((region) => ({
+        '@type': 'AdministrativeArea',
+        name: region,
+      })),
       ...CLINIC_LOCATION.localitiesServed.map((loc) => ({
         '@type': 'AdministrativeArea',
         name: `${loc}, Agra`,
@@ -337,12 +351,43 @@ export function getPhysicianJsonLd() {
     alumniOf: [
       {
         '@type': 'CollegeOrUniversity',
-        name: 'Dr. B.R. Ambedkar University, Agra — M.B.B.S. (2003)',
+        name: 'Dr. B.R. Ambedkar University, Agra',
       },
       {
         '@type': 'CollegeOrUniversity',
-        name: 'Bundelkhand University, Jhansi — M.S. Orthopaedics (2008)',
+        name: 'Bundelkhand University, Jhansi',
       },
+    ],
+    hasCredential: [
+      {
+        '@type': 'EducationalOccupationalCredential',
+        credentialCategory: 'degree',
+        name: 'M.B.B.S. (2003)',
+        recognizedBy: {
+          '@type': 'CollegeOrUniversity',
+          name: 'Dr. B.R. Ambedkar University, Agra',
+        },
+      },
+      {
+        '@type': 'EducationalOccupationalCredential',
+        credentialCategory: 'degree',
+        name: 'M.S. (Orthopaedics) (2008) — Thesis: Diagnostic Arthroscopy of Knee Joint and Arthroscopic Lavage',
+        recognizedBy: {
+          '@type': 'CollegeOrUniversity',
+          name: 'Bundelkhand University, Jhansi',
+        },
+      },
+      {
+        '@type': 'EducationalOccupationalCredential',
+        credentialCategory: 'license',
+        name: 'Medical Council of India / U.P. State Medical Council Registration No. 48757/05/04/2004 (MCI-201(34)/2004-IMR/12783)',
+      },
+    ],
+    affiliation: [
+      { '@type': 'EducationalOrganization', name: 'F.H. Medical College, Tundla — Former Assistant Professor (Orthopaedics)' },
+      { '@type': 'Hospital', name: 'Shanti Manglic Hospital, Agra (Orthopaedic Consultant, 2009–2010)' },
+      { '@type': 'Hospital', name: 'Heritage Hospital, Agra (Orthopaedic Consultant)' },
+      { '@type': 'Hospital', name: 'Moolchand Hospital, Agra (Orthopaedic Consultant, 2016–2019)' },
     ],
     memberOf: [
       { '@type': 'Organization', name: 'Indian Orthopaedic Association (IOA) — Life Member LM9633' },
@@ -351,14 +396,11 @@ export function getPhysicianJsonLd() {
       { '@type': 'Organization', name: 'Agra Orthopaedic Society' },
     ],
     worksFor: {
-      '@type': 'MedicalClinic',
-      name: CLINIC_LOCATION.name,
+      '@id': `${SITE_URL}/#clinic`,
     },
     makesOffer: {
       '@type': 'Offer',
-      name: 'Orthopaedic Surgeon OPD Consultation (Sikandra, Agra)',
-      price: '500',
-      priceCurrency: 'INR',
+      name: 'Orthopaedic Outpatient Consultation, Joint Replacement, Arthroscopy & Fracture Care (Sikandra, Agra)',
       url: `${SITE_URL}/contact`,
     },
     availableService: [
@@ -407,6 +449,7 @@ export function getMedicalProcedureJsonLd(surgery: SurgeryItem) {
     procedureType: 'SurgicalProcedure',
     bodyLocation: surgery.category,
     description: surgery.summary,
+    performer: { '@id': `${SITE_URL}/about#doctor` },
     indication: {
       '@type': 'MedicalIndication',
       name: surgery.indication,
@@ -421,6 +464,31 @@ export function getMedicalProcedureJsonLd(surgery: SurgeryItem) {
       '@type': 'MedicalCode',
       code: surgery.slug,
       codingSystem: 'Internal-Procedure-Catalog',
+    },
+  };
+}
+
+export function getMedicalConditionJsonLd(
+  area: { slug: string; title: string; hindiTitle?: string; shortSummary: string; hindiShortSummary?: string },
+  locale: 'en' | 'hi' = 'en'
+) {
+  const isHi = locale === 'hi';
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'MedicalWebPage',
+    '@id': `${SITE_URL}${localePath(locale, `/conditions/${area.slug}`)}#webpage`,
+    url: `${SITE_URL}${localePath(locale, `/conditions/${area.slug}`)}`,
+    name: isHi && area.hindiTitle ? area.hindiTitle : area.title,
+    description: isHi && area.hindiShortSummary ? area.hindiShortSummary : area.shortSummary,
+    inLanguage: isHi ? 'hi-IN' : 'en-IN',
+    lastReviewed: '2026-12-14',
+    author: { '@id': `${SITE_URL}/about#doctor` },
+    publisher: { '@id': `${SITE_URL}/#clinic` },
+    about: {
+      '@type': 'MedicalCondition',
+      name: area.title,
+      alternateName: area.hindiTitle,
+      relevantSpecialty: 'OrthopedicSurgery',
     },
   };
 }

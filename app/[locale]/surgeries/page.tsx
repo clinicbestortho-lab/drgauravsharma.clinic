@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
 import { buildMetadata } from '@/lib/seo';
 import { SurgeriesSection } from '@/components/sections/SurgeriesSection';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -14,12 +15,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'जोड़ प्रत्यारोपण व ऑर्थोपेडिक सर्जरी आगरा | डॉ. गौरव शर्मा'
-        : 'Knee, Hip & Arthroscopy Surgeries in Agra | Dr. Gaurav Sharma',
+        ? 'घुटना, कूल्हा व फ्रैक्चर सर्जरी | डॉ. गौरव शर्मा'
+        : 'Knee, Hip & Fracture Surgeries | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा द्वारा ऑर्थोपेडिक सर्जरी: टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट, टोटल हिप रिप्लेसमेंट (THR), एसीएल पुनर्निर्माण एवं फ्रैक्चर फिक्सेशन।'
-        : 'Detailed catalogue of orthopaedic surgeries by Dr. Gaurav Sharma in Agra: Total Knee Replacement (TKR), Partial UKA, Total Hip Replacement (THR), ACL reconstruction, arthroscopy, and trauma fracture fixation.',
+        ? 'डॉ. गौरव शर्मा द्वारा आगरा में TKR, UKA, THR, एसीएल आर्थ्रोस्कोपी व फ्रैक्चर सर्जरी परामर्श — उ.प्र. व आसपास के राज्यों के लिए।'
+        : 'Total Knee (TKR), Partial Knee (UKA), Total Hip (THR), ACL arthroscopy & fracture surgeries by Dr. Gaurav Sharma in Agra, Uttar Pradesh.',
     path: '/surgeries',
     locale: locale as 'en' | 'hi',
   });
@@ -31,6 +32,7 @@ export default async function SurgeriesIndexPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
 
   return (
@@ -56,13 +58,13 @@ export default async function SurgeriesIndexPage({
         <div className="rounded-3xl bg-white border border-[#E2DBD0] p-6 sm:p-8 shadow-xs space-y-3">
           <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#0F2744]">
             {isHi
-              ? 'संपूर्ण आगरा व आसपास के जिलों हेतु जोड़ प्रत्यारोपण एवं ऑर्थोपेडिक सर्जरी'
-              : 'Orthopaedic & Joint Replacement Surgery Across All of Agra & Nearby Districts'}
+              ? 'आगरा, उत्तर प्रदेश व आसपास के क्षेत्रों में कौन-सी ऑर्थोपेडिक सर्जरी की जाती हैं?'
+              : 'Which Orthopaedic & Joint Surgeries Are Offered in Agra, North India?'}
           </h2>
           <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
             {isHi
-              ? 'सिकंदरा, दयालबाग, कमला नगर, खंदारी, संजय प्लेस, ताजगंज, फतेहाबाद रोड, शाहगंज व आगरा कैंट के साथ मथुरा, फिरोजाबाद, हाथरस, अलीगढ़, भरतपुर व धौलपुर से आने वाले मरीजों के लिए डॉ. गौरव शर्मा (एम.एस. ऑर्थोपेडिक्स) टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), रिवीजन जॉइंट सर्जरी, आर्थ्रोस्कोपी व फ्रैक्चर उपचार हेतु परामर्श प्रदान करते हैं।'
-              : 'Serving patients from Sikandra, Dayalbagh, Kamla Nagar, Khandari, Sanjay Place, Tajganj, Fatehabad Road, Shahganj, Agra Cantt, and nearby districts (Mathura, Firozabad, Hathras, Aligarh, Bharatpur, Dholpur), Dr. Gaurav Sharma (M.S. Orthopaedics) provides clinical evaluations and guidance for Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Revision Arthroplasty, ACL/Shoulder Arthroscopy, and Fracture Care.'}
+              ? 'आगरा (सिकंदरा, दयालबाग, कमला नगर, खंदारी, ताजगंज, शाहगंज, कैंट) तथा मथुरा, फिरोजाबाद, हाथरस, अलीगढ़, भरतपुर, धौलपुर व मुरैना से आने वाले मरीजों के लिए डॉ. गौरव शर्मा (एम.एस. ऑर्थोपेडिक्स) टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), रिवीजन जॉइंट सर्जरी, आर्थ्रोस्कोपी व फ्रैक्चर उपचार हेतु परामर्श प्रदान करते हैं।'
+              : 'Serving patients from Agra (Sikandra, Dayalbagh, Kamla Nagar, Khandari, Tajganj, Shahganj, Agra Cantt) and across Western Uttar Pradesh, Rajasthan, and Madhya Pradesh (Mathura, Firozabad, Hathras, Aligarh, Bharatpur, Dholpur, Morena), Dr. Gaurav Sharma (M.S. Orthopaedics) provides clinical evaluations and surgery guidance for TKR, UKA, THR, Revision Arthroplasty, ACL/Shoulder Arthroscopy, and Fracture Fixation.'}
           </p>
 
           {/* AI-Extractable Surgical Procedures Comparison Table */}

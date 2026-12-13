@@ -2,10 +2,10 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages } from 'next-intl/server';
+import { getMessages, setRequestLocale } from 'next-intl/server';
 import { routing, Locale } from '@/i18n/routing';
 import { fontPlayfair, fontJakarta, fontDevanagari } from '@/lib/fonts';
-import { buildMetadata, getClinicJsonLd, getPhysicianJsonLd } from '@/lib/seo';
+import { buildMetadata, getClinicJsonLd, getPhysicianJsonLd, getWebSiteJsonLd } from '@/lib/seo';
 import { TopUtilityStrip } from '@/components/layout/TopUtilityStrip';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
@@ -29,10 +29,10 @@ export async function generateMetadata({
   return buildMetadata({
     title: isHi
       ? 'डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक | सिकंदरा, आगरा'
-      : 'Dr. Gaurav Sharma Orthopaedic Clinic | Sikandra, Agra',
+      : 'Orthopaedic Clinic Sikandra, Agra | Dr. Gaurav Sharma',
     description: isHi
-      ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (एम.बी.बी.एस. 2003, एम.एस. ऑर्थोपेडिक्स 2008; पंजी. 48757) द्वारा हड्डी, जोड़, घुटना, कूल्हा, कंधा आर्थ्रोस्कोपी व फ्रैक्चर परामर्श। सोमवार–रविवार: सुबह 09:30 – रात 09:30।'
-      : 'Consultant Orthopaedic Surgeon in Sikandra, Agra — Dr. Gaurav Sharma (M.B.B.S. 2003, M.S. Orthopaedics 2008; MCI/UPMC Reg. 48757/05/04/2004). Outpatient evaluation for knee, hip, arthroscopy, spine & fracture care.',
+      ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (MBBS 2003, MS ऑर्थोपेडिक्स 2008; पंजी. 48757) द्वारा हड्डी, घुटना, कूल्हा, आर्थ्रोस्कोपी व फ्रैक्चर परामर्श।'
+      : 'Dr. Gaurav Sharma (MBBS 2003, MS Orthopaedics 2008; Reg. 48757) in Sikandra, Agra. Knee, hip, arthroscopy, spine & fracture consultation Mon–Sun.',
     locale: locale as 'en' | 'hi',
   });
 }
@@ -50,6 +50,7 @@ export default async function LocaleLayout({
     notFound();
   }
 
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
   const messages = await getMessages();
 
@@ -60,7 +61,13 @@ export default async function LocaleLayout({
     >
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
-        {/* Global Clinic & Physician Structured Data (JSON-LD) */}
+        {/* Global WebSite, Clinic & Physician Structured Data (JSON-LD @id linked) */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(getWebSiteJsonLd()),
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

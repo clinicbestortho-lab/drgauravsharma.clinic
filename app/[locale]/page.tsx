@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { setRequestLocale } from 'next-intl/server';
 import { buildMetadata, localePath } from '@/lib/seo';
 import { HeroSection } from '@/components/sections/HeroSection';
 import { LazySymptomNavigator } from '@/components/sections/LazySymptomNavigator';
@@ -27,11 +28,11 @@ export async function generateMetadata({
     title:
       locale === 'hi'
         ? 'हड्डी व जोड़ प्रत्यारोपण सर्जन आगरा | डॉ. गौरव शर्मा'
-        : 'Orthopaedic & Joint Replacement Surgeon Agra | Dr. Gaurav Sharma',
+        : 'Orthopaedic Surgeon Agra | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (M.B.B.S. 2003, M.S. ऑर्थोपेडिक्स 2008, पंजी. 48757) से हड्डी व जोड़ परामर्श। सोमवार–रविवार, सुबह 09:30 – रात 09:30। कॉल: +91 97602 30687।'
-        : 'Consult Dr. Gaurav Sharma (M.B.B.S. 2003, M.S. Orthopaedics 2008; Reg. 48757) at Satyam Complex, Sikandra, Agra. Open Mon–Sun, 9:30 AM–9:30 PM. Call +91 97602 30687.',
+        ? 'डॉ. गौरव शर्मा (MBBS 2003, MS ऑर्थोपेडिक्स 2008; पंजी. 48757), आगरा। घुटना, कूल्हा, आर्थ्रोस्कोपी व फ्रैक्चर परामर्श। सोम–रवि 9:30 AM–9:30 PM।'
+        : 'Dr. Gaurav Sharma (MBBS 2003, MS Orthopaedics 2008; Reg. 48757), Agra. Knee & hip replacement, ACL arthroscopy & fracture care. Mon–Sun 9:30 AM–9:30 PM.',
     locale: locale as 'en' | 'hi',
     path: '/',
   });
@@ -43,6 +44,7 @@ export default async function HomePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   return (
     <>
       {/* 1. Hero */}
@@ -89,17 +91,17 @@ export default async function HomePage({
       {/* 11. Clinic Location & Hours (Click-to-Load Map & Agra Travel Guide) */}
       <ClinicLocation />
 
-      {/* 11b. AEO/GEO Direct Clinical Answers (Agra & Surrounding Districts) */}
+      {/* 11b. AEO/GEO Direct Clinical Answers (Agra, UP & North India Referral) */}
       <section className="py-12 bg-white border-b border-[#EAE4D9]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-8">
             <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#0D7E8A] mb-2">
-              {locale === 'hi' ? 'त्वरित क्लिनिकल मार्गदर्शन • आगरा एवं आसपास के जिले' : 'Clinical Quick Reference • Agra & Surrounding Districts'}
+              {locale === 'hi' ? 'त्वरित क्लिनिकल मार्गदर्शन • आगरा, उत्तर प्रदेश व आसपास के राज्य' : 'Clinical Quick Reference • Agra, Uttar Pradesh & North India'}
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0F2744]">
               {locale === 'hi'
-                ? 'परामर्श, जांच और ऑर्थोपेडिक देखभाल के प्रमुख उत्तर'
-                : 'Direct Answers on Orthopaedic Consultations & Care'}
+                ? 'हड्डी की चोट, जोड़ दर्द और सर्जरी से जुड़े प्रमुख सवालों के उत्तर'
+                : 'Direct Answers on Orthopaedic Surgery, Fractures & Joint Care'}
             </h2>
           </div>
 
@@ -133,13 +135,22 @@ export default async function HomePage({
                 ctaHi: 'ओपीडी स्लॉट बुक करें',
               },
               {
-                qEn: 'Can outstation patients confirm an OPD slot before travelling to Agra?',
-                qHi: 'क्या बाहर के मरीज आगरा आने से पहले अपना ओपीडी समय कन्फर्म कर सकते हैं?',
-                aEn: 'Yes. Located on 100 Feet Road near Guru Ka Taal Flyover (NH-19), outstation patients can call or message +91 97602 30687 before travelling and bring existing X-ray or MRI films for in-person clinical evaluation.',
-                aHi: 'जी हां। NH-19 गुरु का ताल फ्लाईओवर के पास 100 फीट रोड पर स्थित होने के कारण बाहर से आने वाले मरीज यात्रा से पहले +91 97602 30687 पर समय कन्फर्म कर सकते हैं और अपनी एक्स-रे/MRI रिपोर्ट साथ ला सकते हैं।',
+                qEn: 'How can patients across Agra Division & North India confirm an OPD or fracture slot?',
+                qHi: 'क्या आगरा मंडल व आसपास के राज्यों के मरीज फ्रैक्चर या सर्जरी परामर्श के लिए समय ले सकते हैं?',
+                aEn: 'Yes. Located on 100 Feet Road near Guru Ka Taal (NH-19), patients travelling from Western UP, Rajasthan (Bharatpur, Dholpur), and MP (Morena) can call or WhatsApp +91 97602 30687 before travel and bring X-ray or MRI films for in-person evaluation.',
+                aHi: 'जी हां। NH-19 गुरु का ताल के निकट 100 फीट रोड पर स्थित क्लिनिक में पश्चिमी उ.प्र., राजस्थान (भरतपुर, धौलपुर) और म.प्र. (मुरैना) से आने वाले मरीज यात्रा से पहले +91 97602 30687 पर स्लॉट कन्फर्म कर सकते हैं।',
                 href: '/areas-served/mathura-vrindavan',
                 ctaEn: 'View Travel Directions',
                 ctaHi: 'यात्रा मार्ग देखें',
+              },
+              {
+                qEn: 'What bone injury and fracture treatments require urgent orthopaedic surgical evaluation?',
+                qHi: 'हड्डी टूटने (फ्रैक्चर), चोट या जोड़ उतरने पर तुरंत ऑर्थोपेडिक मूल्यांकन कब जरूरी होता है?',
+                aEn: 'Sudden inability to bear weight, limb deformity after a fall or road accident, hip fractures in older adults, and locked or swollen joints with suspected ACL/meniscus tears require prompt X-ray/MRI review for splinting, ORIF locking plate fixation, interlocking nailing, or hemiarthroplasty.',
+                aHi: 'गिरने या दुर्घटना के बाद पैर पर वजन न रख पाना, हड्डी में टेढ़ापन, बुजुर्गों में कूल्हे का फ्रैक्चर या घुटने का लॉक होना—इन स्थितियों में एक्स-रे/एमआरआई जांच, प्लास्टर, ORIF प्लेटिंग या नेलिंग सर्जरी के लिए शीघ्र परामर्श जरूरी है।',
+                href: '/surgeries/intra-articular-fracture-orif',
+                ctaEn: 'View Fracture Care',
+                ctaHi: 'फ्रैक्चर उपचार देखें',
               },
             ].map((item, idx) => (
               <div

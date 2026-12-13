@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
 import {
   FEATURE_FLAG_PATIENT_STORIES,
   SEED_PATIENT_STORIES,
@@ -35,6 +36,7 @@ export default async function PatientStoriesPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
 
   return (
     <div className="bg-[#FAF8F4] min-h-screen">

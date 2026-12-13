@@ -34,25 +34,4 @@ export const CLINIC_VIDEOS: VideoGuidanceItem[] = [
     language: 'Hindi',
     thumbnailUrl: '/images/videos/knee-replacement-precautions.jpg',
   },
-  {
-    id: 'video-winter-joint-pain',
-    youtubeId: 'LXH2a25uaQg',
-    titleHindi:
-      'सर्दियों में बढ़ जाता है जोड़ों का दर्द? जानिए दर्द से बचने के लिए क्या करें और किन गलतियों से बचें',
-    titleEnglish:
-      'Why Joint Pain Worsens in Winter: Prevention, Remedies & Mistakes to Avoid',
-    descriptionHindi:
-      'सर्दियों के मौसम में घुटनों और जोड़ों में दर्द, अकड़न और भारीपन क्यों बढ़ जाता है? जानें सिनोवियल फ्लुइड का गाढ़ापन, सही सिकाई (हॉट फॉमेंटेशन) के नियम, और जोड़ों को ठंड से बचाने के सरल घरेलू व चिकित्सकीय उपाय।',
-    descriptionEnglish:
-      'In-depth discussion on why cold barometric pressure and dropping temperatures exacerbate joint stiffness and arthritis. Covers synovial fluid viscosity, correct temperature for hot compresses, and daily movement drills to keep joints supple throughout winter.',
-    keyPoints: [
-      'तापमान में गिरावट और जोड़ों के प्राकृतिक द्रव (Synovial Fluid) पर प्रभाव',
-      'गर्म सिकाई का सही तरीका और अत्यधिक गर्म पानी की गलती से बचाव',
-      'सुबह की अकड़न दूर करने के लिए बिस्तर पर ही किए जाने वाले आसान स्ट्रेच',
-    ],
-    durationDisplay: '6:30',
-    uploadDate: '2024-11-02T10:00:00+05:30',
-    language: 'Hindi',
-    thumbnailUrl: '/images/videos/winter-joint-pain-care.jpg',
-  },
 ];

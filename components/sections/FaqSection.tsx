@@ -11,7 +11,13 @@ import { Badge } from '../ui/Badge';
 import { motion, AnimatePresence } from 'motion/react';
 import { EASE } from '@/lib/animations';
 
-export function FaqSection({ limit }: { limit?: number }) {
+export function FaqSection({
+  limit,
+  includeSchema = true,
+}: {
+  limit?: number;
+  includeSchema?: boolean;
+}) {
   const locale = useLocale();
   const isHi = locale === 'hi';
   const t = useTranslations('faq');
@@ -48,12 +54,14 @@ export function FaqSection({ limit }: { limit?: number }) {
   return (
     <section id="faqs" className="py-14 md:py-20 bg-white border-b border-[#EAE4D9]">
       {/* FAQPage JSON-LD schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getFaqPageJsonLd(filteredFaqs, locale as 'en' | 'hi')),
-        }}
-      />
+      {includeSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(getFaqPageJsonLd(filteredFaqs, locale as 'en' | 'hi')),
+          }}
+        />
+      )}
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}

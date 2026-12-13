@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
 import { FAQS } from '@/content/faqs';
 import { buildMetadata, getFaqPageJsonLd } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -16,12 +17,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'अक्सर पूछे जाने वाले सवाल (FAQs) | डॉ. गौरव शर्मा क्लिनिक'
-        : 'Patient FAQs & Practical Clinical Answers | Dr. Gaurav Sharma Agra',
+        ? 'अक्सर पूछे जाने वाले सवाल (FAQs) | डॉ. गौरव शर्मा'
+        : 'Orthopaedic & Surgery FAQs | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'ऑर्थोपेडिक परामर्श, घुटना प्रत्यारोपण रिकवरी, क्लिनिक आने की तैयारी और पुरानी एक्स-रे या एमआरआई फिल्में साथ लाने से संबंधित सामान्य प्रश्नों के उत्तर।'
-        : 'Answers to common questions regarding orthopaedic consultations, knee replacement recovery, preparing for your visit, and bringing external X-rays or MRI films.',
+        ? 'ऑर्थोपेडिक परामर्श, घुटना प्रत्यारोपण रिकवरी, एक्स-रे/एमआरआई जांच व क्लिनिक समय से जुड़े सामान्य प्रश्नों के उत्तर।'
+        : 'Clinical answers on orthopaedic consultations, X-ray & MRI film review, knee & hip replacement, ACL surgery, and OPD timings in Agra.',
     path: '/faq',
     locale: locale as 'en' | 'hi',
   });
@@ -33,6 +34,7 @@ export default async function FaqPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
 
   return (
@@ -73,8 +75,8 @@ export default async function FaqPage({
       </header>
 
       <div className="py-4">
-        {/* Render all FAQs without limit */}
-        <FaqSection />
+        {/* Render all FAQs without emitting a duplicate FAQPage JSON-LD */}
+        <FaqSection includeSchema={false} />
       </div>
 
       <BookingCTA

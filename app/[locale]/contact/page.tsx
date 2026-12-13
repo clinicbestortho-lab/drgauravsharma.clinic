@@ -1,5 +1,6 @@
 import React, { Suspense } from 'react';
 import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
 import { CLINIC_LOCATION, CLINIC_TIMINGS, CLINIC_CONTACT } from '@/lib/clinic';
 import { buildMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -17,12 +18,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'अपॉइंटमेंट बुकिंग एवं संपर्क | डॉ. गौरव शर्मा क्लिनिक'
-        : 'Book Orthopaedic Consultation & Clinic Contact | Sikandra, Agra',
+        ? 'परामर्श बुकिंग एवं संपर्क | डॉ. गौरव शर्मा'
+        : 'Book Consultation & Contact | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'सत्यम कॉम्प्लेक्स, सिकंदरा, आगरा में डॉ. गौरव शर्मा के साथ ऑर्थोपेडिक परामर्श बुक करें। फोन +91 97602 30687 पर संपर्क करें या ऑनलाइन समय चुनें।'
-        : 'Schedule an outpatient orthopaedic consultation with Dr. Gaurav Sharma at Satyam Complex, Sikandra, Agra. Call +91 97602 30687 or request your slot online.',
+        ? 'सत्यम कॉम्प्लेक्स, सिकंदरा, आगरा में डॉ. गौरव शर्मा से परामर्श बुक करें। सोम–रवि 9:30 AM – 9:30 PM। कॉल: +91 97602 30687।'
+        : 'Book an orthopaedic consultation with Dr. Gaurav Sharma at Satyam Complex, Sikandra, Agra. Open Mon–Sun, 9:30 AM – 9:30 PM. Call +91 97602 30687.',
     path: '/contact',
     locale: locale as 'en' | 'hi',
   });
@@ -34,6 +35,7 @@ export default async function ContactPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
 
   return (

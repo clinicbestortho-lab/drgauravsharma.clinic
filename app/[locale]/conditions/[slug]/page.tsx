@@ -2,10 +2,17 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import { setRequestLocale } from 'next-intl/server';
 import { AREAS_OF_CARE } from '@/content/conditions';
 import { SURGERIES } from '@/content/surgeries';
 import { FAQS } from '@/content/faqs';
-import { buildLocalSnippet, buildMetadata, getFaqPageJsonLd, localePath } from '@/lib/seo';
+import {
+  buildLocalSnippet,
+  buildMetadata,
+  getFaqPageJsonLd,
+  getMedicalConditionJsonLd,
+  localePath,
+} from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -54,8 +61,8 @@ export async function generateMetadata({
 
   return buildMetadata({
     title: isHi
-      ? `आगरा में ${title} उपचार | डॉ. गौरव शर्मा`
-      : `${title} in Agra | Dr. Gaurav Sharma`,
+      ? `${title} उपचार आगरा | डॉ. गौरव शर्मा`
+      : `${title} Care, Agra | Dr. Gaurav Sharma`,
     description: desc,
     path: `/conditions/${area.slug}`,
     locale: locale as 'en' | 'hi',
@@ -68,6 +75,7 @@ export default async function ConditionDetailPage({
   params: Promise<{ locale: string; slug: string }>;
 }) {
   const { slug, locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
   const area = AREAS_OF_CARE.find((a) => a.slug === slug);
 
@@ -93,6 +101,12 @@ export default async function ConditionDetailPage({
 
   return (
     <div className="bg-[#FAF8F4] min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(getMedicalConditionJsonLd(area, locale as 'en' | 'hi')),
+        }}
+      />
       {relatedFaqs.length > 0 && (
         <script
           type="application/ld+json"
@@ -167,7 +181,9 @@ export default async function ConditionDetailPage({
         {/* Section 1: Overview */}
         <section className="bg-white rounded-3xl border border-[#E2DBD0] p-6 sm:p-10 shadow-xs space-y-4">
           <h2 className="font-serif text-2xl font-bold text-[#0F2744]">
-            {isHi ? 'क्लिनिकल अवलोकन एवं परीक्षण दृष्टिकोण' : 'Clinical Overview & Diagnostic Approach'}
+            {isHi
+              ? `${displayTitle} क्या है और इसका क्लिनिकल मूल्यांकन कैसे होता है?`
+              : `What Is ${displayTitle} and How Is It Evaluated?`}
           </h2>
           <div className="space-y-4 text-sm sm:text-base text-[#334155] leading-relaxed">
             {overviewList.map((paragraph, i) => (

@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
 import { buildMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { ClinicLocation } from '@/components/sections/ClinicLocation';
@@ -15,12 +16,12 @@ export async function generateMetadata({
   return buildMetadata({
     title:
       locale === 'hi'
-        ? 'क्लिनिक का पता एवं समय | सिकंदरा आगरा'
-        : 'Clinic Location, OPD Timings & Directions | Sikandra, Agra',
+        ? 'क्लिनिक का पता व ओपीडी समय | डॉ. गौरव शर्मा'
+        : 'Clinic Location & OPD Hours | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'सत्यम कॉम्प्लेक्स, सिकंदरा, आगरा में डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक: ओपीडी समय, होटल भावना क्लार्क्स इन के पास लैंडमार्क, गूगल मैप्स दिशा-निर्देश।'
-        : 'Visiting Dr. Gaurav Sharma Orthopaedic Clinic in Sikandra, Agra: OPD hours, landmark near Hotel Bhawna Clarks, Google Maps directions, and transit guidance from Agra Cantt, Bodla, and Dayalbagh.',
+        ? 'सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, सिकंदरा, आगरा। सोम–रवि 9:30 AM – 9:30 PM। दिशा-निर्देश व संपर्क: +91 97602 30687।'
+        : 'Satyam Complex, Sector 12, 100 Feet Road, Sikandra, Agra. Open Mon–Sun, 9:30 AM – 9:30 PM. Call +91 97602 30687 for directions & OPD visit.',
     path: '/clinic',
     locale: locale as 'en' | 'hi',
   });
@@ -32,6 +33,7 @@ export default async function ClinicPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
 
   return (

@@ -2,13 +2,13 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import { setRequestLocale } from 'next-intl/server';
 import { REGIONAL_CORRIDORS } from '@/content/regional';
 import { SURGERIES } from '@/content/surgeries';
 import { CLINIC_CONTACT, CLINIC_LOCATION } from '@/lib/clinic';
 import {
   buildLocalSnippet,
   buildMetadata,
-  getClinicJsonLd,
   getFaqPageJsonLd,
   localePath,
 } from '@/lib/seo';
@@ -78,6 +78,7 @@ export default async function RegionalCorridorPage({
   params: Promise<{ locale: string; district: string }>;
 }) {
   const { locale, district } = await params;
+  setRequestLocale(locale);
   const isHi = locale === 'hi';
   const corridor = REGIONAL_CORRIDORS.find((c) => c.slug === district);
   if (!corridor) notFound();
@@ -117,10 +118,6 @@ export default async function RegionalCorridorPage({
 
   return (
     <div className="bg-[#FAF8F4] min-h-screen">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(getClinicJsonLd()) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -194,13 +191,15 @@ export default async function RegionalCorridorPage({
         </div>
       </header>
 
-      <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
         {/* Travel & Route Box */}
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="bg-white rounded-3xl border border-[#E2DBD0] p-6 shadow-xs space-y-3">
             <h2 className="font-serif text-xl font-bold text-[#0F2744] flex items-center gap-2">
               <Navigation className="w-5 h-5 text-[#0D7E8A]" />
-              {isHi ? `${cityName} से आने का मार्ग` : `Travelling from ${cityName}`}
+              {isHi
+                ? `${cityName} से सिकंदरा क्लिनिक कैसे पहुंचें?`
+                : `How to Reach Sikandra Clinic from ${cityName}?`}
             </h2>
             <p className="text-sm text-[#334155] leading-relaxed">
               {isHi ? corridor.hindiHighwayRoute : corridor.highwayRoute}
@@ -308,7 +307,7 @@ export default async function RegionalCorridorPage({
           hindiConcern={`${corridor.hindiName} सर्जरी परामर्श`}
           locale={locale as 'en' | 'hi'}
         />
-      </main>
+      </div>
     </div>
   );
 }

@@ -85,7 +85,13 @@ export function VideoGuidance() {
         </div>
 
         {/* Video Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div
+          className={
+            CLINIC_VIDEOS.length === 1
+              ? 'max-w-3xl mx-auto'
+              : 'grid grid-cols-1 lg:grid-cols-2 gap-8'
+          }
+        >
           {CLINIC_VIDEOS.map((video) => {
             const isPlaying = activeVideoId === video.id;
 
