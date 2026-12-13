@@ -150,8 +150,8 @@ export function MeetDoctor() {
                   </div>
                   <p className="text-[11px] text-[#64748B] italic">
                     {isHi
-                      ? '* सप्ताह के सभी 7 दिन खुला। आपातकालीन फ्रैक्चर एवं ट्रॉमा भर्ती सहायता 24/7 उपलब्ध।'
-                      : '* Open all 7 days (Mon–Sun). 24/7 emergency fracture & trauma coordination available.'}
+                      ? '* सप्ताह के सभी 7 दिन खुला (सोमवार से रविवार, सुबह 9:30 – रात 9:30)।'
+                      : '* Open all 7 days (Mon–Sun, 9:30 AM – 9:30 PM).'}
                   </p>
                 </div>
               </div>

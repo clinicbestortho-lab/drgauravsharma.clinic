@@ -29,8 +29,8 @@ export async function generateMetadata({
         : 'About Dr. Gaurav Sharma | Consultant Orthopaedic Surgeon Agra',
     description:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा का परिचय: एम.बी.बी.एस. (2003, डॉ. बी.आर. अंबेडकर वि.वि./SNMC आगरा), एम.एस. ऑर्थोपेडिक्स (2008, बुंदेलखंड वि.वि./MLB झांसी), पूर्व असिस्टेंट प्रोफेसर (एफ.एच. मेडिकल कॉलेज टूंडला), 20+ वर्ष सर्जिकल अनुभव, सिकंदरा, आगरा।'
-        : 'Profile of Dr. Gaurav Sharma: MBBS (2003, Dr. B.R. Ambedkar Univ. / SNMC Agra), MS Orthopaedics (2008, Bundelkhand Univ. / MLB Jhansi), Ex-Assistant Professor (F.H. Medical College, Tundla), 20+ years surgical experience at Satyam Complex, Sikandra, Agra.',
+        ? 'डॉ. गौरव शर्मा का परिचय: एम.बी.बी.एस. (2003, डॉ. बी.आर. अंबेडकर वि.वि., आगरा), एम.एस. ऑर्थोपेडिक्स (2008, बुंदेलखंड वि.वि., झांसी), पूर्व असिस्टेंट प्रोफेसर (एफ.एच. मेडिकल कॉलेज, टूंडला), सिकंदरा, आगरा।'
+        : 'Profile of Dr. Gaurav Sharma: MBBS (2003, Dr. B.R. Ambedkar Univ., Agra), MS Orthopaedics (2008, Bundelkhand Univ., Jhansi), Ex-Assistant Professor (F.H. Medical College, Tundla), Sikandra, Agra.',
     path: '/about',
     locale: locale as 'en' | 'hi',
   });
@@ -65,7 +65,7 @@ export default async function AboutPage({
       <header className="py-12 md:py-16 bg-white border-b border-[#EAE4D9]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <Badge variant="gold" size="sm" className="mb-3 font-bold">
-            {isHi ? 'एम.एस. (हड्डी एवं जोड़ रोग) • 20+ वर्ष सर्जिकल अनुभव' : 'MS (Orthopaedics) • 20+ Years Practice'}
+            {isHi ? 'एम.बी.बी.एस. (2003) • एम.एस. ऑर्थोपेडिक्स (2008)' : 'M.B.B.S. (2003) • M.S. Orthopaedics (2008)'}
           </Badge>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#0F2744] tracking-tight leading-tight">
             {isHi && DOCTOR_PROFILE.hindiName ? DOCTOR_PROFILE.hindiName : DOCTOR_PROFILE.name}
@@ -156,12 +156,12 @@ export default async function AboutPage({
               <GraduationCap className="w-6 h-6" />
             </div>
             <h3 className="font-serif text-lg font-bold text-[#0F2744]">
-              {isHi ? 'SNMC आगरा (2003) व MLB झांसी (2008)' : 'SNMC Agra (2003) & MLB Jhansi (2008)'}
+              {isHi ? 'आगरा (2003) व झांसी (2008)' : 'Agra (2003) & Jhansi (2008)'}
             </h3>
             <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
               {isHi
-                ? 'डॉ. बी.आर. अंबेडकर वि.वि. (SNMC आगरा) से 2003 में एम.बी.बी.एस., बुंदेलखंड वि.वि. (MLB झांसी) से 2008 में एम.एस., व एफ.एच. मेडिकल कॉलेज टूंडला में असिस्टेंट प्रोफेसर का अनुभव।'
-                : 'M.B.B.S. from Dr. B.R. Ambedkar Univ. / SNMC Agra (2003), M.S. (Orthopaedics) from Bundelkhand Univ. / MLB Jhansi (2008), and former Assistant Professor at F.H. Medical College, Tundla.'}
+                ? 'डॉ. बी.आर. अंबेडकर वि.वि., आगरा से 2003 में एम.बी.बी.एस., बुंदेलखंड वि.वि., झांसी से 2008 में एम.एस. (ऑर्थोपेडिक्स), व एफ.एच. मेडिकल कॉलेज टूंडला में असिस्टेंट प्रोफेसर का अनुभव।'
+                : 'M.B.B.S. from Dr. B.R. Ambedkar University, Agra (2003), M.S. (Orthopaedics) from Bundelkhand University, Jhansi (2008), and former Assistant Professor at F.H. Medical College, Tundla.'}
             </p>
           </div>
 
@@ -170,12 +170,12 @@ export default async function AboutPage({
               <ShieldCheck className="w-6 h-6" />
             </div>
             <h3 className="font-serif text-lg font-bold text-[#0F2744]">
-              {isHi ? 'पश्चिमी यूपी में 20+ वर्ष' : '20+ Years in Western UP'}
+              {isHi ? 'आगरा अस्पताल कंसल्टेंट अनुभव' : 'Hospital Consultant Tenures'}
             </h3>
             <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
               {isHi
-                ? 'आगरा एवं आसपास के जिलों में प्राथमिक व जटिल जोड़ प्रत्यारोपण, ट्रॉमा पुनर्निर्माण एवं बिना सर्जरी सुरक्षित जोड़ संरक्षण का व्यापक अनुभव।'
-                : 'Extensive surgical practice across primary joint replacement, trauma reconstruction, and non-surgical joint preservation in Agra and surrounding districts.'}
+                ? 'आगरा में शांति मांगलिक अस्पताल (2009–2010), हेरिटेज अस्पताल एवं मूलचंद अस्पताल (2016–2019) में ऑर्थोपेडिक कंसल्टेंट के रूप में सेवाएं।'
+                : 'Served as Orthopaedic Consultant at Shanti Manglic Hospital (2009–2010), Heritage Hospital, and Moolchand Hospital (2016–2019) in Agra.'}
             </p>
           </div>
         </section>

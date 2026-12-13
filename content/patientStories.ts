@@ -32,12 +32,12 @@ export const SEED_PATIENT_STORIES: PatientStorySeed[] = [
     condition: 'Bilateral Advanced Knee Osteoarthritis (Grade 4)',
     hindiCondition: 'द्विपक्षीय उन्नत घुटना ऑस्टियोआर्थराइटिस',
     clinicalPathway:
-      'Conservative failure followed by unilateral Total Knee Replacement (TKR) with rapid Day-1 assisted standing.',
-    hindiPathway: 'टोटल नी रिप्लेसमेंट सर्जरी एवं प्रथम दिवस से वॉकर मोबिलाइजेशन।',
+      'Conservative failure followed by unilateral Total Knee Replacement (TKR) with guided post-operative physiotherapy.',
+    hindiPathway: 'टोटल नी रिप्लेसमेंट सर्जरी एवं निर्देशित फिजियोथेरेपी पुनर्वास।',
     outcomeSummary:
       'Restored pain-free independent walking and stair climbing within 6 weeks post-surgery.',
     quote:
-      'Physical examination and film review were explained in plain words without rushing. Standing up on day one gave my family immense confidence in the recovery process.',
+      'Physical examination and film review were explained in plain words without rushing. Clear post-operative milestones gave my family confidence in the recovery process.',
     consentOnFile: true,
   },
   {

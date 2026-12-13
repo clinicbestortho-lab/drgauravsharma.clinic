@@ -173,9 +173,9 @@ export function BookingForm({ initialConcern }: { initialConcern?: string }) {
               </span>
             </div>
             <div className="flex justify-between py-1">
-              <span className="text-[#7C8894]">{isHi ? 'ओपीडी शुल्क:' : 'OPD Consultation:'}</span>
+              <span className="text-[#7C8894]">{isHi ? 'ओपीडी स्थान:' : 'OPD Clinic:'}</span>
               <span className="font-semibold text-[#0D7E8A]">
-                {isHi ? '₹500 (सिकंदरा क्लिनिक)' : '₹500 (Sikandra Clinic)'}
+                {isHi ? 'सिकंदरा क्लिनिक, आगरा' : 'Sikandra Clinic, Agra'}
               </span>
             </div>
           </div>

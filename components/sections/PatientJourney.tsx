@@ -62,12 +62,12 @@ export function PatientJourney() {
       keyFocus: isHi
         ? [
             'जोड़ के घिसाव की अवस्था के अनुसार बिना सर्जरी सुरक्षित दवा व व्यायाम प्रोटोकॉल',
-            'यदि सर्जरी आवश्यक हो, तो आधुनिक टिशू-प्रिजर्विंग तकनीक से पहले दिन खड़ा करना',
+            'यदि सर्जरी आवश्यक हो, तो आधुनिक टिशू-प्रिजर्विंग तकनीक से सुरक्षित रिकवरी',
             'नियमित फॉलो-अप द्वारा मरीज की सुरक्षित गतिशीलता और दर्दमुक्ति की निगरानी',
           ]
         : [
             'Stage-specific conservative joint preservation regimens',
-            'Advanced tissue-sparing surgical techniques for Day-1 standing',
+            'Tissue-sparing surgical techniques with structured rehabilitation',
             'Close follow-up schedule monitoring progressive mobility gains',
           ],
       icon: Activity,

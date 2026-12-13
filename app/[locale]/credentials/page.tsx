@@ -26,8 +26,8 @@ export async function generateMetadata({
         : 'Doctor Credentials & Medical Registration Verification | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'डॉ. गौरव शर्मा के आधिकारिक चिकित्सा प्रमाण पत्र एवं डिग्रियां: यूपी मेडिकल काउंसिल पंजीकरण 48757/05/04/2004, MCI-201(34)/2004-IMR/12783, एम.बी.बी.एस. (2003, डॉ. बी.आर. अंबेडकर वि.वि./SNMC आगरा), एम.एस. हड्डी रोग (2008, बुंदेलखंड वि.वि./MLB झांसी), पूर्व असिस्टेंट प्रोफेसर (एफ.एच. मेडिकल कॉलेज, टूंडला)।'
-        : 'Official credentials, medical registrations, and qualifications of Dr. Gaurav Sharma: UPMC/MCI Reg. 48757/05/04/2004, MBBS (2003, Dr. B.R. Ambedkar Univ. / SNMC Agra), MS Orthopaedics (2008, Bundelkhand Univ. / MLB Medical College Jhansi), Ex-Assistant Professor (F.H. Medical College, Tundla).',
+        ? 'डॉ. गौरव शर्मा के आधिकारिक चिकित्सा प्रमाण पत्र एवं डिग्रियां: यूपी मेडिकल काउंसिल पंजीकरण 48757/05/04/2004, MCI-201(34)/2004-IMR/12783, एम.बी.बी.एस. (2003, डॉ. बी.आर. अंबेडकर वि.वि., आगरा), एम.एस. हड्डी रोग (2008, बुंदेलखंड वि.वि., झांसी), पूर्व असिस्टेंट प्रोफेसर (एफ.एच. मेडिकल कॉलेज, टूंडला)।'
+        : 'Official credentials, medical registrations, and qualifications of Dr. Gaurav Sharma: UPMC/MCI Reg. 48757/05/04/2004, MBBS (2003, Dr. B.R. Ambedkar Univ., Agra), MS Orthopaedics (2008, Bundelkhand Univ., Jhansi), Ex-Assistant Professor (F.H. Medical College, Tundla).',
     path: '/credentials',
     locale: locale as 'en' | 'hi',
   });
@@ -54,21 +54,21 @@ export default async function CredentialsPage({
         },
         {
           title: 'मास्टर ऑफ सर्जरी — एम.एस. (ऑर्थोपेडिक्स)',
-          authority: 'बुंदेलखंड विश्वविद्यालय / महारानी लक्ष्मीबाई (MLB) मेडिकल कॉलेज, झांसी',
+          authority: 'बुंदेलखंड विश्वविद्यालय, झांसी',
           registrationNumber: 'शोध विषय: घुटने की डायग्नोस्टिक आर्थ्रोस्कोपी एवं लैवेज',
           year: 'स्नातकोत्तर (2008)',
           icon: Award,
           details:
-            'बुंदेलखंड विश्वविद्यालय (MLB मेडिकल कॉलेज, झांसी) से 2008 में एम.एस. (ऑर्थोपेडिक्स) पूर्ण किया। प्रमुख स्नातकोत्तर शोध: "Diagnostic Arthroscopy of Knee Joint and Arthroscopic Lavage"। जोड़ प्रत्यारोपण (TKR/THR), आर्थ्रोस्कोपी एवं जटिल फ्रैक्चर फिक्सेशन में गहन सर्जिकल प्रशिक्षण।',
+            'बुंदेलखंड विश्वविद्यालय, झांसी से 2008 में एम.एस. (ऑर्थोपेडिक्स) पूर्ण किया। प्रमुख स्नातकोत्तर शोध: "Diagnostic Arthroscopy of Knee Joint and Arthroscopic Lavage"।',
         },
         {
           title: 'बैचलर ऑफ मेडिसिन एंड बैचलर ऑफ सर्जरी (M.B.B.S.)',
-          authority: 'डॉ. बी.आर. अंबेडकर विश्वविद्यालय / सरोजिनी नायडू मेडिकल कॉलेज (SNMC), आगरा',
+          authority: 'डॉ. बी.आर. अंबेडकर विश्वविद्यालय, आगरा',
           registrationNumber: 'प्राथमिक चिकित्सा उपाधि',
           year: 'स्नातक उपाधि (2003)',
           icon: GraduationCap,
           details:
-            'डॉ. भीमराव अंबेडकर विश्वविद्यालय (SNMC, आगरा) से 2003 में एम.बी.बी.एस. पूर्ण किया, जिसमें आपातकालीन चिकित्सा, सामान्य सर्जरी व मस्कुलोस्केलेटल एनाटॉमी का व्यापक क्लिनिकल प्रशिक्षण सम्मिलित है।',
+            'डॉ. बी.आर. अंबेडकर विश्वविद्यालय, आगरा से 2003 में एम.बी.बी.एस. की उपाधि प्राप्त की।',
         },
         {
           title: 'शैक्षणिक एवं अस्पताल कंसल्टेंट अनुभव',
@@ -101,21 +101,21 @@ export default async function CredentialsPage({
         },
         {
           title: 'Master of Surgery (M.S. Orthopaedics)',
-          authority: 'Bundelkhand University / Maharani Laxmi Bai (MLB) Medical College, Jhansi',
+          authority: 'Bundelkhand University, Jhansi',
           registrationNumber: 'Thesis: Diagnostic Arthroscopy of Knee Joint and Arthroscopic Lavage',
           year: 'Postgraduate (2008)',
           icon: Award,
           details:
-            'Completed M.S. in Orthopaedics from Bundelkhand University (M.L.B. Medical College, Jhansi) in 2008 with thesis research on Diagnostic Arthroscopy of Knee Joint and Arthroscopic Lavage, alongside intensive residency training in joint replacement, fracture fixation, and reconstructive surgery.',
+            'Completed Master of Surgery in Orthopaedics from Bundelkhand University, Jhansi in 2008 with thesis research on Diagnostic Arthroscopy of Knee Joint and Arthroscopic Lavage.',
         },
         {
           title: 'Bachelor of Medicine & Bachelor of Surgery (M.B.B.S.)',
-          authority: 'Dr. B.R. Ambedkar University / Sarojini Naidu Medical College (SNMC), Agra',
+          authority: 'Dr. B.R. Ambedkar University, Agra',
           registrationNumber: 'Primary Medical Qualification',
           year: 'Graduation (2003)',
           icon: GraduationCap,
           details:
-            'Completed undergraduate medical graduation (M.B.B.S.) from Dr. B.R. Ambedkar University (SNMC), Agra in 2003 across general surgery, emergency medicine, and musculoskeletal clinical rotations.',
+            'Completed undergraduate medical graduation (M.B.B.S.) from Dr. B.R. Ambedkar University, Agra in 2003.',
         },
         {
           title: 'Academic Faculty & Hospital Consultant Tenures',

@@ -162,7 +162,7 @@ export function ClinicLocation() {
               </div>
             </div>
 
-            {/* Insurance & TPA Note */}
+            {/* Consultation & Pathway Note */}
             <div className="p-5 rounded-3xl bg-[#0F2744]/5 border border-[#0F2744]/15 flex items-start gap-3.5">
               <CreditCard className="w-5 h-5 text-[#0D7E8A] shrink-0 mt-0.5" />
               <div>
@@ -171,7 +171,7 @@ export function ClinicLocation() {
                 </h5>
                 <p className="text-xs sm:text-sm text-[#475569] mt-1 leading-relaxed">
                   {isHi
-                    ? 'क्लिनिक ओपीडी परामर्श शुल्क ₹500 एवं इन-हाउस एक्स-रे की सुविधा उपलब्ध है। अस्पताल में भर्ती, जोड़ प्रत्यारोपण एवं फ्रैक्चर सर्जरी हेतु आयुष्मान भारत कार्ड (PM-JAY) व सभी प्रमुख टीपीए (TPA) कैशलेस स्वास्थ्य बीमा पैनलों की सुविधा संबद्ध अस्पतालों में उपलब्ध है।'
+                    ? 'नियमित ओपीडी परामर्श सिकंदरा क्लिनिक में सोमवार से रविवार (सुबह 9:30 – रात 9:30) तक उपलब्ध हैं। सर्जिकल मूल्यांकन व अस्पताल भर्ती से संबंधित मार्गदर्शन परामर्श के समय दिया जाता है।'
                     : CLINIC_INSURANCE_NOTE}
                 </p>
               </div>

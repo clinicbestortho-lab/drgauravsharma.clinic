@@ -115,15 +115,15 @@ export async function generateMetadata({
   const desc = buildLocalSnippet(
     rawDesc,
     isHi
-      ? `आगरा में डॉ. गौरव शर्मा (20+ वर्ष अनुभव, MS ऑर्थो) द्वारा ${shortTitle}।`
-      : `${shortTitle} in Agra by Dr. Gaurav Sharma (20+ Yrs Exp, MS Ortho).`,
-    isHi ? 'OPD ₹500 • आयुष्मान PM-JAY व TPA।' : 'OPD ₹500 • Ayushman PM-JAY & TPA.'
+      ? `आगरा में डॉ. गौरव शर्मा (एम.एस. ऑर्थोपेडिक्स, पंजी. 48757) द्वारा ${shortTitle} मार्गदर्शन।`
+      : `${shortTitle} consultation in Agra by Dr. Gaurav Sharma (M.S. Orthopaedics).`,
+    isHi ? 'सिकंदरा, आगरा (सोम–रवि)।' : 'Sikandra, Agra (Mon–Sun).'
   );
 
   return buildMetadata({
     title: isHi
-      ? `आगरा में ${shortTitle} (आयुष्मान व TPA) | डॉ. गौरव शर्मा`
-      : `${shortTitle} in Agra (Ayushman & TPA) | Dr. Gaurav Sharma`,
+      ? `आगरा में ${shortTitle} परामर्श | डॉ. गौरव शर्मा`
+      : `${shortTitle} Consultation in Agra | Dr. Gaurav Sharma`,
     description: desc,
     path: `/surgeries/${surgery.slug}`,
     locale: locale as 'en' | 'hi',

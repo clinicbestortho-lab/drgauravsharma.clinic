@@ -584,7 +584,7 @@ export const AREAS_OF_CARE: AreaOfCare[] = [
     title: 'Joint Replacement Surgeries (TKR & THR)',
     hindiTitle: 'जोड़ प्रत्यारोपण सर्जरी (TKR और THR)',
     hindiShortSummary:
-      'एनाटोमिकल अलाइनमेंट, ऊतक संरक्षण और सर्जरी के पहले दिन चलने (Day-1 Walking) हेतु आधुनिक घुटना व कूल्हा प्रत्यारोपण।',
+      'एनाटोमिकल अलाइनमेंट और ऊतक संरक्षण हेतु आधुनिक घुटना व कूल्हा प्रत्यारोपण।',
     hindiFullOverview: [
       'जब जोड़ का कार्टिलेज पूरी तरह घिस जाता है, तो जोड़ प्रत्यारोपण दर्द से स्थायी राहत और सामान्य चाल लौटाने का सबसे प्रभावी उपाय है। डॉ. गौरव शर्मा अंतरराष्ट्रीय स्तर पर प्रमाणित बायो-कंपैटिबल इम्प्लांट्स और ऊतक-संरक्षण तकनीकों के साथ सर्जरी करते हैं।',
       'प्रत्येक प्रक्रिया मरीज की प्राकृतिक शारीरिक रचना के अनुसार प्री-ऑपरेटिव डिजिटल टेम्प्लेटिंग द्वारा नियोजित की जाती है, ताकि दोनों पैरों की लंबाई बराबर रहे और रिकवरी अत्यंत तेज हो।',
@@ -609,7 +609,7 @@ export const AREAS_OF_CARE: AreaOfCare[] = [
       'बुजुर्गों में फीमर गर्दन के फ्रैक्चर हेतु बाईपोलर हेमीआर्थ्रोप्लास्टी',
     ],
     shortSummary:
-      'Primary knee and hip replacement engineered for anatomic alignment, tissue preservation, and Day-1 walking.',
+      'Primary knee and hip replacement engineered for anatomic alignment, tissue preservation, and structured rehabilitation.',
     fullOverview: [
       'When articular cartilage is severely worn, joint replacement provides reliable, long-lasting relief from pain and restores upright mobility. Dr. Gaurav Sharma performs modern total knee and hip replacements using proven biocompatible implants and tissue-preserving exposures.',
       'Every procedure is individually planned through pre-operative digital templating to reconstruct the patient’s natural anatomy, restore equal limb length, and support rapid post-operative recovery.',

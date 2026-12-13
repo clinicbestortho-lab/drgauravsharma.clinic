@@ -48,13 +48,13 @@ export function EmergencyBlock() {
           icon: '🏥',
         },
         {
-          title: '24/7 आपातकालीन भर्ती व सर्जरी',
-          subtitle: 'आगरा के संबद्ध अस्पतालों में तत्काल ऑपरेशन (ORIF/नेलिंग)',
+          title: 'आपातकालीन भर्ती व सर्जरी मार्गदर्शन',
+          subtitle: 'चोट की स्थिति के अनुसार अस्पताल में सर्जरी (ORIF/नेलिंग) का परामर्श',
           icon: '🏨',
         },
         {
           title: 'बुजुर्गों का हिप फ्रैक्चर',
-          subtitle: 'गिरने के 24-48 घंटों के भीतर प्राथमिक हेमीआर्थ्रोप्लास्टी व रिकवरी',
+          subtitle: 'गिरने के बाद समय पर प्राथमिक हेमीआर्थ्रोप्लास्टी व रिकवरी मूल्यांकन',
           icon: '🛡️',
         },
       ]
@@ -80,13 +80,13 @@ export function EmergencyBlock() {
           icon: '🏥',
         },
         {
-          title: '24/7 Emergency Hospital Admission',
-          subtitle: 'Priority surgical fixation (ORIF/nailing) at partner hospitals in Agra',
+          title: 'Urgent Hospital Admission Guidance',
+          subtitle: 'Clinical evaluation and surgical fixation (ORIF/nailing) guidance in Agra',
           icon: '🏨',
         },
         {
           title: 'Geriatric Hip Fracture Care',
-          subtitle: 'Timely 24–48 hr surgical stabilization for elderly mobility and safety',
+          subtitle: 'Timely clinical evaluation and surgical stabilization for elderly mobility',
           icon: '🛡️',
         },
       ];
@@ -110,8 +110,8 @@ export function EmergencyBlock() {
         },
         {
           num: '4',
-          head: 'हेल्पलाइन पर सीधे कॉल करें',
-          desc: 'डॉक्टर से सीधे परामर्श एवं नजदीकी संबद्ध अस्पताल में तुरंत पहुंचने की सलाह लें।',
+          head: 'क्लिनिक हेल्पलाइन पर कॉल करें',
+          desc: 'सीधे परामर्श एवं आगे के चिकित्सकीय उपचार की उचित सलाह प्राप्त करें।',
         },
       ]
     : [
@@ -153,8 +153,8 @@ export function EmergencyBlock() {
             <span className="w-2 h-2 rounded-full bg-red-400 animate-pulse" />
             <span>
               {isHi
-                ? '24/7 आपातकालीन ऑर्थोपेडिक सहायता'
-                : '24/7 Emergency Orthopaedic Response'}
+                ? 'फ्रैक्चर एवं ट्रॉमा परामर्श सहायता'
+                : 'Fracture & Acute Trauma Care'}
             </span>
           </div>
           <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight">
@@ -164,8 +164,8 @@ export function EmergencyBlock() {
           </h3>
           <p className="text-sm sm:text-base text-gray-300 max-w-2xl leading-relaxed">
             {isHi
-              ? 'अचानक हड्डी टूटने (फ्रैक्चर), जोड़ उतरने, गिरने या लिगामेंट इंजरी में डॉ. गौरव शर्मा द्वारा तत्काल चिकित्सकीय मूल्यांकन, प्लास्टर स्थिरीकरण एवं आगरा के प्रमुख अस्पतालों में आपातकालीन सर्जिकल भर्ती।'
-              : 'Immediate clinical evaluation, urgent plaster immobilization, and 24/7 emergency surgical admission in Agra by Dr. Gaurav Sharma (MS Orthopaedics, 20+ Yrs Exp.) for acute bone fractures, dislocations, and falls.'}
+              ? 'अचानक हड्डी टूटने (फ्रैक्चर), जोड़ उतरने, गिरने या लिगामेंट इंजरी में डॉ. गौरव शर्मा द्वारा क्लिनिकल मूल्यांकन, प्लास्टर स्थिरीकरण एवं सर्जिकल परामर्श।'
+              : 'Clinical evaluation, plaster immobilization, and surgical consultation in Agra by Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics) for acute bone fractures, dislocations, and falls.'}
           </p>
         </div>
 
@@ -263,16 +263,16 @@ export function EmergencyBlock() {
         </div>
       </div>
 
-      {/* Hospital Tie-up & Ethical Safety Note */}
+      {/* Hospital & Clinical Pathway Note */}
       <div className="relative z-10 pt-2 flex flex-col md:flex-row md:items-center justify-between gap-4 text-xs text-gray-400 border-t border-white/10">
         <p className="leading-relaxed">
           {isHi ? (
             <>
-              <strong className="text-white">क्लिनिक एवं अस्पताल व्यवस्था:</strong> नियमित ओपीडी परामर्श सिकंदरा क्लिनिक में संचालित होते हैं। गंभीर फ्रैक्चर या आपातकालीन सर्जरी की आवश्यकता होने पर डॉ. गौरव शर्मा द्वारा आगरा के संबद्ध 24/7 सुपर-स्पेशलिटी सर्जिकल अस्पतालों में तत्काल भर्ती, कैशलेस मेडिक्लेम एवं इमरजेंसी ऑपरेशन की पूरी व्यवस्था कराई जाती है।
+              <strong className="text-white">क्लिनिक एवं सर्जिकल व्यवस्था:</strong> नियमित ओपीडी परामर्श सिकंदरा क्लिनिक में सोमवार से रविवार (सुबह 9:30 – रात 9:30) तक संचालित होते हैं। गंभीर फ्रैक्चर या सर्जरी की आवश्यकता होने पर डॉ. गौरव शर्मा द्वारा मूल्यांकन व उपयुक्त अस्पताल में सर्जिकल उपचार का मार्गदर्शन दिया जाता है।
             </>
           ) : (
             <>
-              <strong className="text-white">Clinical & Surgical Pathway:</strong> Routine outpatient consultations are held at Satyam Complex, Sikandra. For acute fractures requiring immediate surgery or hospitalization, priority admission and cashless Mediclaim assistance are facilitated round-the-clock at Dr. Sharma&apos;s empanelled surgical partner hospitals in Agra.
+              <strong className="text-white">Clinical &amp; Surgical Pathway:</strong> Routine outpatient consultations are held at Satyam Complex, Sikandra (Mon–Sun, 9:30 AM – 9:30 PM). For acute fractures requiring surgery, clinical evaluation and hospital surgical scheduling are guided directly upon consultation.
             </>
           )}
         </p>
@@ -281,8 +281,8 @@ export function EmergencyBlock() {
           <Clock className="w-3.5 h-3.5 shrink-0" />
           <span>
             {isHi
-              ? 'आपातकालीन हेल्पलाइन: 24 घंटे सक्रिय'
-              : 'Trauma Helpline: 24/7 Active'}
+              ? 'ओपीडी: सोम–रवि (9:30 AM – 9:30 PM)'
+              : 'OPD: Mon–Sun (9:30 AM – 9:30 PM)'}
           </span>
         </div>
       </div>

@@ -31,8 +31,8 @@ export async function generateMetadata({
       ? 'डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक | सिकंदरा, आगरा'
       : 'Dr. Gaurav Sharma Orthopaedic Clinic | Sikandra, Agra',
     description: isHi
-      ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (एम.बी.बी.एस., एम.एस. ऑर्थोपेडिक्स, 20+ वर्ष सर्जिकल अनुभव) द्वारा टोटल नी रिप्लेसमेंट (TKR), हिप रिप्लेसमेंट (THR), आर्थ्रोस्कोपी (ACL/कंधा), रिवीजन सर्जरी व फ्रैक्चर ट्रॉमा सर्जरी।'
-      : 'Senior Orthopaedic & Joint Replacement Surgeon in Sikandra, Agra — Dr. Gaurav Sharma (MS Orthopaedics, 20+ Years Surgical Experience). Total Knee Replacement (TKR), Total Hip Replacement (THR), Arthroscopic ACL/Shoulder Surgery, Revision Arthroplasty, and Fracture Trauma Care.',
+      ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (एम.बी.बी.एस. 2003, एम.एस. ऑर्थोपेडिक्स 2008; पंजी. 48757) द्वारा हड्डी, जोड़, घुटना, कूल्हा, कंधा आर्थ्रोस्कोपी व फ्रैक्चर परामर्श। सोमवार–रविवार: सुबह 09:30 – रात 09:30।'
+      : 'Consultant Orthopaedic Surgeon in Sikandra, Agra — Dr. Gaurav Sharma (M.B.B.S. 2003, M.S. Orthopaedics 2008; MCI/UPMC Reg. 48757/05/04/2004). Outpatient evaluation for knee, hip, arthroscopy, spine & fracture care.',
     locale: locale as 'en' | 'hi',
   });
 }

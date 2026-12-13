@@ -30,8 +30,8 @@ export async function generateMetadata({
         : 'Orthopaedic & Joint Replacement Surgeon Agra | Dr. Gaurav Sharma',
     description:
       locale === 'hi'
-        ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (MS ऑर्थो, UPMC 48757) से परामर्श। घुटना (TKR), कूल्हा (THR), ACL व फ्रैक्चर सर्जरी। OPD ₹500 • उसी दिन एक्स-रे जांच • आयुष्मान व TPA।'
-        : 'Consult Dr. Gaurav Sharma (MS Orthopaedics, UPMC 48757) in Sikandra, Agra. TKR, THR, ACL & Fracture Surgery. OPD ₹500 • Same-Day X-Ray Review • Ayushman PM-JAY & TPA.',
+        ? 'सिकंदरा, आगरा में डॉ. गौरव शर्मा (M.B.B.S. 2003, M.S. ऑर्थोपेडिक्स 2008, पंजी. 48757) से हड्डी व जोड़ परामर्श। सोमवार–रविवार, सुबह 09:30 – रात 09:30। कॉल: +91 97602 30687।'
+        : 'Consult Dr. Gaurav Sharma (M.B.B.S. 2003, M.S. Orthopaedics 2008; Reg. 48757) at Satyam Complex, Sikandra, Agra. Open Mon–Sun, 9:30 AM–9:30 PM. Call +91 97602 30687.',
     locale: locale as 'en' | 'hi',
     path: '/',
   });
@@ -89,57 +89,57 @@ export default async function HomePage({
       {/* 11. Clinic Location & Hours (Click-to-Load Map & Agra Travel Guide) */}
       <ClinicLocation />
 
-      {/* 11b. AEO/GEO Direct Clinical Answers (Agra & 150 km Corridor) */}
+      {/* 11b. AEO/GEO Direct Clinical Answers (Agra & Surrounding Districts) */}
       <section className="py-12 bg-white border-b border-[#EAE4D9]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-8">
             <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#0D7E8A] mb-2">
-              {locale === 'hi' ? 'त्वरित क्लिनिकल मार्गदर्शन • आगरा एवं 150 किमी क्षेत्र' : 'Clinical Quick Reference • Agra & 150 km Corridor'}
+              {locale === 'hi' ? 'त्वरित क्लिनिकल मार्गदर्शन • आगरा एवं आसपास के जिले' : 'Clinical Quick Reference • Agra & Surrounding Districts'}
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0F2744]">
               {locale === 'hi'
-                ? 'सर्जरी, आयुष्मान व एक ही दिन जांच के प्रमुख उत्तर'
-                : 'Direct Answers on Joint Surgery, Ayushman & Same-Day Review'}
+                ? 'परामर्श, जांच और ऑर्थोपेडिक देखभाल के प्रमुख उत्तर'
+                : 'Direct Answers on Orthopaedic Consultations & Care'}
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {[
               {
-                qEn: 'How soon can patients walk after Total Knee Replacement (TKR) in Agra?',
-                qHi: 'आगरा में टोटल नी रिप्लेसमेंट (TKR) के बाद मरीज कितने समय में चलना शुरू करता है?',
-                aEn: 'With tissue-sparing subvastus exposure and nerve-block pain protocols, most TKR patients stand and take assisted steps with a walker within 24 hours of surgery, climb stairs by week 3–4, and walk unassisted by week 6–8.',
-                aHi: 'टिशू-स्पेयरिंग सबवास्टस तकनीक व आधुनिक दर्द नियंत्रण के साथ अधिकांश TKR मरीज सर्जरी के 24 घंटे के भीतर वॉकर से खड़े होकर चलते हैं, 3–4 सप्ताह में सीढ़ियां चढ़ते हैं और 6–8 सप्ताह में बिना सहारे चलते हैं।',
+                qEn: 'How is recovery planned after Total Knee Replacement (TKR)?',
+                qHi: 'टोटल नी रिप्लेसमेंट (TKR) के बाद रिकवरी योजना कैसे तय की जाती है?',
+                aEn: 'Following detailed physical joint examination and weight-bearing X-ray correlation, Dr. Sharma outlines a structured physiotherapy and walker-assisted mobilization plan tailored to the patient’s general health and bone alignment.',
+                aHi: 'प्रत्यक्ष शारीरिक परीक्षण और एक्स-रे समीक्षा के बाद, मरीज के स्वास्थ्य व हड्डी की स्थिति के अनुसार चरणबद्ध फिजियोथेरेपी और सुरक्षित वॉकर अभ्यास की योजना समझाई जाती है।',
                 href: '/surgeries/total-knee-replacement',
-                ctaEn: 'Read TKR Timeline',
-                ctaHi: 'TKR रिकवरी समय देखें',
+                ctaEn: 'Read TKR Guide',
+                ctaHi: 'TKR मार्गदर्शन पढ़ें',
               },
               {
-                qEn: 'Total vs Partial Knee Replacement (UKA): Which do you need?',
-                qHi: 'पूर्ण (TKR) और आंशिक (पार्शियल UKA) घुटना प्रत्यारोपण में क्या चुनें?',
-                aEn: 'When osteoarthritis damages only the inner medial compartment and ligaments (ACL/PCL) remain healthy, Partial Knee Replacement (UKA) preserves native cartilage with a shorter 2–3 day stay. Tricompartmental Grade 4 wear requires TKR.',
-                aHi: 'जब घिसाव केवल घुटने के एक हिस्से तक सीमित हो और ACL/PCL लिगामेंट स्वस्थ हों, तब पार्शियल नी रिप्लेसमेंट (UKA) में कम चीरा और 2–3 दिन में छुट्टी होती है। पूरे जोड़ के घिसाव में TKR किया जाता है।',
+                qEn: 'Total vs Partial Knee Replacement (UKA): How is candidacy decided?',
+                qHi: 'पूर्ण (TKR) और आंशिक (पार्शियल UKA) घुटना प्रत्यारोपण का निर्णय कैसे होता है?',
+                aEn: 'Suitability depends strictly on in-person clinical examination and imaging findings—such as whether wear is limited to a single compartment with intact ligaments (UKA) or involves multiple compartments (TKR).',
+                aHi: 'उपयुक्त विकल्प का निर्णय केवल प्रत्यक्ष जांच व एक्स-रे/MRI के आधार पर किया जाता है—कि घिसाव एक हिस्से तक सीमित है (UKA) या पूरे जोड़ में फैला है (TKR)।',
                 href: '/surgeries/partial-knee-replacement',
                 ctaEn: 'Compare TKR & UKA',
                 ctaHi: 'UKA विवरण पढ़ें',
               },
               {
-                qEn: 'Does Dr. Gaurav Sharma accept Ayushman Bharat (PM-JAY) & cashless TPA?',
-                qHi: 'क्या सर्जरी हेतु आयुष्मान भारत (PM-JAY) और कैशलेस TPA सुविधा उपलब्ध है?',
-                aEn: 'Yes. In-person OPD consultations (₹500) and X-ray/MRI film reviews take place at Satyam Complex, Sector 12, Sikandra. Inpatient surgeries (TKR, THR, ACL, Fracture ORIF) are performed at empanelled Agra hospitals under Ayushman PM-JAY and major TPA panels.',
-                aHi: 'जी हां। OPD परामर्श (₹500) व एक्स-रे/MRI जांच सत्यम कॉम्प्लेक्स, सेक्टर 12, सिकंदरा में होती है, जबकि भर्ती होने वाली सर्जरी (TKR, THR, ACL, फ्रैक्चर) आगरा के संबद्ध अस्पतालों में आयुष्मान PM-JAY व TPA पैनल के अंतर्गत की जाती है।',
-                href: '/surgeries',
-                ctaEn: 'Explore Surgeries & Panels',
-                ctaHi: 'सर्जरी सूची देखें',
+                qEn: 'What are the OPD hours and location in Sikandra, Agra?',
+                qHi: 'सिकंदरा, आगरा क्लिनिक का पता और ओपीडी समय क्या है?',
+                aEn: 'Dr. Gaurav Sharma Orthopaedic Clinic at Satyam Complex, Sector 12, 100 Feet Road (Opposite Hotel Bhawna Clarks Inn), Sikandra, Agra is open Monday through Sunday from 09:30 AM to 09:30 PM. Call +91 97602 30687 to schedule.',
+                aHi: 'डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक (सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, होटल भावना क्लार्क्स इन के सामने, सिकंदरा, आगरा) सोमवार से रविवार सुबह 09:30 से रात 09:30 बजे तक खुला रहता है। अपॉइंटमेंट हेतु +91 97602 30687 पर कॉल करें।',
+                href: '/contact',
+                ctaEn: 'Book OPD Slot',
+                ctaHi: 'ओपीडी स्लॉट बुक करें',
               },
               {
-                qEn: 'Can outstation families (Mathura, Firozabad, Hathras, Aligarh, Bharatpur) finish X-ray review in one day?',
-                qHi: 'मथुरा, फिरोजाबाद, हाथरस, अलीगढ़ या भरतपुर के मरीज क्या एक ही दिन में जांच करा सकते हैं?',
-                aEn: 'Yes. Located on 100 Feet Road near Guru Ka Taal Flyover (NH-19), outstation patients confirm an OPD slot on WhatsApp (+91 81929 23068) before travelling and complete same-day physical X-ray/MRI film evaluation at our Sikandra clinic.',
-                aHi: 'जी हां। NH-19 गुरु का ताल फ्लाईओवर के पास 100 फीट रोड पर स्थित होने के कारण बाहरी मरीज यात्रा से पहले WhatsApp (+91 81929 23068) पर स्लॉट कन्फर्म कर एक ही दिन एक्स-रे/MRI जांच करा सकते हैं।',
+                qEn: 'Can outstation patients confirm an OPD slot before travelling to Agra?',
+                qHi: 'क्या बाहर के मरीज आगरा आने से पहले अपना ओपीडी समय कन्फर्म कर सकते हैं?',
+                aEn: 'Yes. Located on 100 Feet Road near Guru Ka Taal Flyover (NH-19), outstation patients can call or message +91 97602 30687 before travelling and bring existing X-ray or MRI films for in-person clinical evaluation.',
+                aHi: 'जी हां। NH-19 गुरु का ताल फ्लाईओवर के पास 100 फीट रोड पर स्थित होने के कारण बाहर से आने वाले मरीज यात्रा से पहले +91 97602 30687 पर समय कन्फर्म कर सकते हैं और अपनी एक्स-रे/MRI रिपोर्ट साथ ला सकते हैं।',
                 href: '/areas-served/mathura-vrindavan',
-                ctaEn: 'View 150 km Travel Guides',
-                ctaHi: '150 किमी यात्रा गाइड देखें',
+                ctaEn: 'View Travel Directions',
+                ctaHi: 'यात्रा मार्ग देखें',
               },
             ].map((item, idx) => (
               <div

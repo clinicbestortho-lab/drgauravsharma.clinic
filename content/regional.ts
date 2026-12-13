@@ -31,9 +31,9 @@ export const REGIONAL_CORRIDORS: RegionalCorridor[] = [
     landmarksCovered: 'Mathura Junction, Vrindavan, Govardhan, Chhata, Kosikalan & Raya',
     hindiLandmarksCovered: 'मथुरा जंक्शन, वृंदावन, गोवर्धन, छाता, कोसीकलां व राया',
     outstationSummary:
-      'Patients from Mathura and Vrindavan can reach Satyam Complex, Sector 12, Sikandra in under an hour via NH-19 without entering congested central Agra traffic. Same-day X-ray/MRI film reviews and Ayushman Bharat (PM-JAY) / TPA surgical admissions are coordinated directly.',
+      'Patients from Mathura and Vrindavan can reach Satyam Complex, Sector 12, Sikandra via NH-19 for clinical consultation and X-ray or MRI film review.',
     hindiOutstationSummary:
-      'मथुरा और वृंदावन के मरीज बिना शहर के भारी ट्रैफिक में फंसे NH-19 से सीधे 1 घंटे के भीतर सत्यम कॉम्प्लेक्स, सेक्टर 12, सिकंदरा पहुंच सकते हैं। उसी दिन एक्स-रे/एमआरआई जांच तथा आयुष्मान भारत व TPA कैशलेस सर्जरी की सुविधा उपलब्ध है।',
+      'मथुरा और वृंदावन के मरीज NH-19 से सत्यम कॉम्प्लेक्स, सेक्टर 12, सिकंदरा पहुंचकर प्रत्यक्ष हड्डी-जोड़ परामर्श और एक्स-रे/एमआरआई समीक्षा करा सकते हैं।',
     keywords: [
       'knee replacement surgeon near Mathura',
       'orthopaedic doctor Mathura Vrindavan',
@@ -56,9 +56,9 @@ export const REGIONAL_CORRIDORS: RegionalCorridor[] = [
     landmarksCovered: 'Firozabad, Shikohabad, Tundla, Sirsaganj & Jasrana',
     hindiLandmarksCovered: 'फिरोजाबाद, शिकोहाबाद, टूंडला, सिरसागंज व जसराना',
     outstationSummary:
-      'For Firozabad, Shikohabad, and Tundla families seeking Total Knee Replacement (TKR), Total Hip Replacement (THR), ACL reconstruction, or complex fracture fixation, Dr. Gaurav Sharma (ex-Assistant Professor, F.H. Medical College, Tundla) offers same-day OPD assessment and empanelled hospital surgery in Agra.',
+      'For Firozabad, Shikohabad, and Tundla families seeking Total Knee Replacement (TKR), Total Hip Replacement (THR), ACL reconstruction, or fracture care, Dr. Gaurav Sharma (former Assistant Professor, F.H. Medical College, Tundla) provides OPD evaluation and surgical guidance in Agra.',
     hindiOutstationSummary:
-      'फिरोजाबाद, शिकोहाबाद और टूंडला के मरीजों के लिए डॉ. गौरव शर्मा (पूर्व असिस्टेंट प्रोफेसर, एफ.एच. मेडिकल कॉलेज, टूंडला) सिकंदरा, आगरा में उसी दिन एक्स-रे जांच तथा टोटल नी रिप्लेसमेंट, हिप रिप्लेसमेंट, ACL व फ्रैक्चर सर्जरी की सुविधा प्रदान करते हैं।',
+      'फिरोजाबाद, शिकोहाबाद और टूंडला के मरीजों के लिए डॉ. गौरव शर्मा (पूर्व असिस्टेंट प्रोफेसर, एफ.एच. मेडिकल कॉलेज, टूंडला) सिकंदरा, आगरा में टोटल नी रिप्लेसमेंट, हिप रिप्लेसमेंट, ACL व फ्रैक्चर सर्जरी परामर्श प्रदान करते हैं।',
     keywords: [
       'orthopaedic surgeon near Firozabad',
       'knee replacement Shikohabad Tundla',
@@ -104,7 +104,7 @@ export const REGIONAL_CORRIDORS: RegionalCorridor[] = [
     landmarksCovered: 'Aligarh, Atrauli, Khair, Iglas & Gabhana',
     hindiLandmarksCovered: 'अलीगढ़, अतरौली, खैर, इगलास व गभाना',
     outstationSummary:
-      'Patients from Aligarh regularly consult Dr. Gaurav Sharma for unbiased second opinions on revision knee/hip replacement, Grade 4 arthritis, and sports ligament injuries—avoiding expensive Delhi-NCR travel while receiving Day-1 mobilization surgical care in Agra.',
+      'Patients from Aligarh regularly consult Dr. Gaurav Sharma for unbiased second opinions on revision knee/hip replacement, Grade 4 arthritis, and sports ligament injuries in Agra.',
     hindiOutstationSummary:
       'अलीगढ़ से मरीज दिल्ली-एनसीआर की लंबी यात्रा के बिना आगरा में रिवीजन जॉइंट सर्जरी, ग्रेड 4 आर्थराइटिस और ACL खेल चोटों के लिए दूसरी निष्पक्ष राय (Second Opinion) व सर्जरी हेतु आते हैं।',
     keywords: [
@@ -128,9 +128,9 @@ export const REGIONAL_CORRIDORS: RegionalCorridor[] = [
     landmarksCovered: 'Bharatpur, Kumher, Deeg, Nadbai & Bayana',
     hindiLandmarksCovered: 'भरतपुर, कुम्हेर, डीग, नदबई व बयाना',
     outstationSummary:
-      'Located just ~75 minutes east along NH-21 via Bodla and Avas Vikas Colony, Bharatpur patients can complete same-day X-ray/MRI film reviews and plan Ayushman Bharat PM-JAY or TPA cashless knee, hip, or shoulder surgery in Agra.',
+      'Located along NH-21 via Bodla and Avas Vikas Colony, Bharatpur patients can bring X-ray/MRI films for in-person clinical evaluation and surgical planning in Agra.',
     hindiOutstationSummary:
-      'NH-21 से बोदला व आवास विकास होते हुए मात्र 75 मिनट में भरतपुर के मरीज सिकंदरा क्लिनिक पहुंचकर उसी दिन एक्स-रे जांच व आयुष्मान भारत / TPA कैशलेस सर्जरी की योजना बना सकते हैं।',
+      'NH-21 से बोदला व आवास विकास होते हुए भरतपुर के मरीज सिकंदरा क्लिनिक पहुंचकर अपने एक्स-रे/एमआरआई की प्रत्यक्ष जांच व सर्जिकल परामर्श ले सकते हैं।',
     keywords: [
       'knee replacement surgeon near Bharatpur',
       'orthopaedic doctor near Bharatpur Rajasthan',
@@ -152,9 +152,9 @@ export const REGIONAL_CORRIDORS: RegionalCorridor[] = [
     landmarksCovered: 'Dholpur, Bari, Rajakhera, Mania & Baseri',
     hindiLandmarksCovered: 'धौलपुर, बाड़ी, राजाखेड़ा, मनियां व बसेड़ी',
     outstationSummary:
-      'Patients from Dholpur, Bari, and Rajakhera travel ~75 minutes via NH-44 for Total Knee Replacement, Bipolar Hemiarthroplasty for elderly hip fractures, and 24/7 emergency trauma fixation with cashless TPA and Ayushman PM-JAY panels.',
+      'Patients from Dholpur, Bari, and Rajakhera travel via NH-44 to Sikandra, Agra for Total Knee Replacement, Bipolar Hemiarthroplasty for elderly hip fractures, and fracture trauma evaluation.',
     hindiOutstationSummary:
-      'धौलपुर, बाड़ी व राजाखेड़ा के मरीज NH-44 से लगभग 75 मिनट में टोटल नी रिप्लेसमेंट, बुजुर्गों के हिप फ्रैक्चर (बाइपोलर हेमीआर्थ्रोप्लास्टी) और 24/7 ट्रॉमा सर्जरी के लिए आगरा आते हैं।',
+      'धौलपुर, बाड़ी व राजाखेड़ा के मरीज NH-44 से टोटल नी रिप्लेसमेंट, बुजुर्गों के हिप फ्रैक्चर (बाइपोलर हेमीआर्थ्रोप्लास्टी) और ट्रॉमा परामर्श के लिए आगरा आते हैं।',
     keywords: [
       'orthopaedic surgeon near Dholpur',
       'knee replacement Dholpur Agra',
@@ -199,9 +199,9 @@ export const REGIONAL_CORRIDORS: RegionalCorridor[] = [
     landmarksCovered: 'Mainpuri, Karhal, Bhongaon, Morena, Ambah & Joura',
     hindiLandmarksCovered: 'मैनपुरी, करहल, भोगांव, मुरैना, अंबाह व जौरा',
     outstationSummary:
-      'Serving Mainpuri and Morena (MP) with tertiary-grade Joint Replacement (TKR, THR, UKA), Revision Arthroplasty, Arthroscopic ACL/Shoulder repair, and 24/7 trauma fixation in Agra under Ayushman PM-JAY and major TPA panels.',
+      'Serving Mainpuri and Morena (MP) with Joint Replacement (TKR, THR, UKA), Revision Arthroplasty, Arthroscopic ACL/Shoulder repair, and fracture fixation consultation in Agra.',
     hindiOutstationSummary:
-      'मैनपुरी और मुरैना (म.प्र.) के मरीजों के लिए आगरा में टोटल नी/हिप रिप्लेसमेंट, रिवीजन सर्जरी, दूरबीन आर्थ्रोस्कोपी और 24/7 ट्रॉमा सर्जरी (आयुष्मान PM-JAY व TPA पैनल सहित) उपलब्ध है।',
+      'मैनपुरी और मुरैना (म.प्र.) के मरीजों के लिए आगरा में टोटल नी/हिप रिप्लेसमेंट, रिवीजन सर्जरी, दूरबीन आर्थ्रोस्कोपी और ट्रॉमा परामर्श उपलब्ध है।',
     keywords: [
       'knee replacement surgeon near Morena MP',
       'orthopaedic doctor near Mainpuri',

@@ -52,9 +52,9 @@ export async function generateMetadata({
   const desc = buildLocalSnippet(
     isHi ? corridor.hindiOutstationSummary : corridor.outstationSummary,
     isHi
-      ? `${cityName} के मरीजों के लिए आगरा में डॉ. गौरव शर्मा (MS ऑर्थो) द्वारा जोड़ व हड्डी सर्जरी।`
-      : `Orthopaedic & Joint Replacement Surgery in Agra for ${cityName} patients by Dr. Gaurav Sharma.`,
-    isHi ? 'OPD ₹500 • आयुष्मान PM-JAY व TPA।' : 'OPD ₹500 • Ayushman PM-JAY & TPA.'
+      ? `${cityName} के मरीजों के लिए सिकंदरा, आगरा में डॉ. गौरव शर्मा (MS ऑर्थो) द्वारा परामर्श।`
+      : `Orthopaedic consultation in Sikandra, Agra for ${cityName} patients by Dr. Gaurav Sharma.`,
+    isHi ? 'सोम–रवि: 09:30 AM–09:30 PM।' : 'Open Mon–Sun: 9:30 AM–9:30 PM.'
   );
 
   const meta = buildMetadata({
@@ -107,10 +107,10 @@ export default async function RegionalCorridorPage({
     {
       id: `faq-${corridor.slug}-sameday`,
       category: 'General' as const,
-      question: `Can patients from ${corridor.name} get same-day X-ray review and Ayushman / TPA surgery in Agra?`,
-      hindiQuestion: `क्या ${corridor.hindiName} के मरीजों को उसी दिन एक्स-रे जांच और आयुष्मान / TPA सर्जरी की सुविधा मिलती है?`,
-      answer: `Yes. Confirm your OPD slot on WhatsApp (+91 81929 23068) before travelling from ${corridor.name}. OPD fee is ₹500 including physical X-ray/MRI film evaluation, and inpatient surgeries (TKR, THR, ACL, Fracture ORIF) are performed at empanelled Agra hospitals with Ayushman Bharat PM-JAY & cashless TPA support.`,
-      hindiAnswer: `जी हां। ${corridor.hindiName} से चलने से पहले व्हाट्सएप (+91 81929 23068) पर स्लॉट कन्फर्म करें। ओपीडी शुल्क ₹500 में प्रत्यक्ष एक्स-रे/MRI जांच शामिल है, और आयुष्मान भारत PM-JAY व कैशलेस TPA के साथ आगरा के संबद्ध अस्पतालों में सर्जरी की जाती है।`,
+      question: `Can patients from ${corridor.name} book an appointment before travelling to Agra?`,
+      hindiQuestion: `क्या ${corridor.hindiName} के मरीज आगरा आने से पहले अपॉइंटमेंट बुक कर सकते हैं?`,
+      answer: `Yes. Confirm your OPD slot by calling +91 97602 30687 before travelling from ${corridor.name}, and bring existing X-ray or MRI films for in-person clinical evaluation at Satyam Complex, Sikandra, Agra.`,
+      hindiAnswer: `जी हां। ${corridor.hindiName} से चलने से पहले +91 97602 30687 पर कॉल करके ओपीडी स्लॉट कन्फर्म करें और परामर्श हेतु अपनी पुरानी एक्स-रे/MRI रिपोर्ट साथ लाएं।`,
       doctorReviewFlag: false,
     },
   ];
@@ -151,7 +151,7 @@ export default async function RegionalCorridorPage({
               {corridor.distanceKm} • {isHi ? corridor.hindiTravelTime : corridor.travelTime}
             </Badge>
             <Badge variant="outline" size="sm">
-              {isHi ? 'उसी दिन एक्स-रे जांच • आयुष्मान PM-JAY व TPA' : 'Same-Day X-Ray Review • Ayushman PM-JAY & TPA'}
+              {isHi ? 'सोम–रवि: सुबह 09:30 – रात 09:30' : 'Open Mon–Sun: 09:30 AM – 09:30 PM'}
             </Badge>
           </div>
 
@@ -263,8 +263,8 @@ export default async function RegionalCorridorPage({
                 <ShieldCheck className="w-4 h-4 text-[#0D7E8A] mt-0.5 shrink-0" />
                 <span>
                   {isHi
-                    ? 'OPD शुल्क ₹500 (प्रत्यक्ष एक्स-रे/MRI जांच सहित) • सर्जरी हेतु आयुष्मान भारत व TPA पैनल'
-                    : 'OPD ₹500 (includes physical X-ray/MRI film review) • Ayushman PM-JAY & TPA surgical panels'}
+                    ? 'प्रत्यक्ष परामर्श के समय अपनी पुरानी एक्स-रे व MRI रिपोर्ट साथ लाएं • कॉल: +91 97602 30687'
+                    : 'Please bring your existing X-ray / MRI films for direct review • Call: +91 97602 30687'}
                 </span>
               </li>
             </ul>

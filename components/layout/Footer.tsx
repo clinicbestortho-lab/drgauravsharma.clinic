@@ -42,9 +42,6 @@ export function Footer() {
             <div>
               <p className="font-semibold text-white text-sm sm:text-base flex items-center gap-2">
                 <span>{t('emergencyTitle')}</span>
-                <span className="text-[10px] px-2 py-0.5 rounded-full bg-red-500/20 text-red-300 font-bold uppercase tracking-wider">
-                  24/7
-                </span>
               </p>
               <p className="text-xs sm:text-sm text-gray-300">
                 {t('emergencySubtitle')}
@@ -280,12 +277,12 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Insurance and Cashless Note */}
+        {/* Consultation & Clinical Pathway Note */}
         <div className="py-6 border-b border-[#1E3A5F] text-xs text-[#94A3B8] leading-relaxed">
           <p>
             <strong className="text-[#E2E8F0]">{t('insuranceLabel')}</strong>{' '}
             {isHi
-              ? 'अस्पताल में भर्ती प्रक्रिया, जोड़ प्रत्यारोपण एवं फ्रैक्चर सर्जरी हेतु सभी प्रमुख टीपीए (TPA) एवं कैशलेस स्वास्थ्य बीमा की सुविधा उपलब्ध है।'
+              ? 'नियमित ओपीडी परामर्श सिकंदरा क्लिनिक, आगरा में सोमवार से रविवार (सुबह 9:30 – रात 9:30) तक उपलब्ध हैं। सर्जिकल मूल्यांकन व भर्ती मार्गदर्शन परामर्श के समय दिया जाता है।'
               : CLINIC_INSURANCE_NOTE}
           </p>
         </div>

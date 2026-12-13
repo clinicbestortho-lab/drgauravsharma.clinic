@@ -91,14 +91,14 @@ export const FAQS: FaqItem[] = [
 
   // Clinic
   {
-    id: 'faq-opd-consultation-fee',
+    id: 'faq-opd-consultation-process',
     category: 'Clinic',
-    question: 'What is the OPD consultation fee for Dr. Gaurav Sharma in Sikandra, Agra?',
-    hindiQuestion: 'सिकंदरा, आगरा में डॉ. गौरव शर्मा की ओपीडी परामर्श फीस (Consultation Fee) कितनी है?',
+    question: 'What happens during an OPD consultation with Dr. Gaurav Sharma in Sikandra, Agra?',
+    hindiQuestion: 'सिकंदरा, आगरा में डॉ. गौरव शर्मा के ओपीडी परामर्श में क्या-क्या जांच की जाती है?',
     answer:
-      'The in-person OPD consultation fee at Dr. Gaurav Sharma Orthopaedic Clinic, Sikandra, Agra is ₹500 (payable at the clinic desk). It includes a physical orthopaedic examination and direct review of your X-ray or MRI films on the clinic viewbox. Note that older ₹200 listings on external third-party directories are outdated. Inpatient surgeries also support Ayushman Bharat (PM-JAY) and cashless TPA insurance panels at empanelled partner hospitals.',
+      'An in-person consultation at Dr. Gaurav Sharma Orthopaedic Clinic, Sikandra, Agra includes a detailed physical orthopaedic examination and direct review of your X-ray or MRI films on the clinic viewbox. For fee details or appointment scheduling, please contact the clinic desk at +91 97602 30687.',
     hindiAnswer:
-      'सिकंदरा, आगरा स्थित डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक में प्रत्यक्ष ओपीडी परामर्श शुल्क ₹500 है। इसमें विस्तृत शारीरिक हड्डी व जोड़ जांच और व्यूबॉक्स पर आपके एक्स-रे/एमआरआई की प्रत्यक्ष समीक्षा शामिल है (कुछ बाहरी वेबसाइटों पर दिखने वाला ₹200 शुल्क पुराना व अमान्य है)। भर्ती व सर्जरी हेतु संबद्ध अस्पतालों में आयुष्मान भारत (PM-JAY) व कैशलेस टीपीए बीमा सुविधा भी उपलब्ध है।',
+      'सिकंदरा, आगरा स्थित डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक में प्रत्यक्ष ओपीडी परामर्श के दौरान विस्तृत शारीरिक हड्डी व जोड़ जांच और व्यूबॉक्स पर आपके एक्स-रे/एमआरआई की प्रत्यक्ष समीक्षा की जाती है। परामर्श शुल्क व अपॉइंटमेंट की जानकारी के लिए +91 97602 30687 पर संपर्क करें।',
     doctorReviewFlag: false,
   },
   {
@@ -107,9 +107,9 @@ export const FAQS: FaqItem[] = [
     question: 'Where is the clinic located and what is the landmark in Sikandra?',
     hindiQuestion: 'क्लिनिक कहाँ स्थित है और सिकंदरा में लैंडमार्क क्या है?',
     answer:
-      'The clinic is situated at Satyam Complex, Sector 12, 100 Feet Road, Avas Vikas Colony, Sikandra, Agra (PIN 282007, just south of Guru Ka Taal Flyover / NH-19; Plus Code: 6X4C+7P Agra). Key landmarks include Hotel Bhawna Clarks Inn (directly opposite) and Paras Pearls Mall (adjacent).',
+      'The clinic is situated at Satyam Complex, Sector 12, 100 Feet Road, Avas Vikas Colony, Sikandra, Agra (PIN 282007, opposite Hotel Bhawna Clarks Inn; Plus Code: 6X4C+7P Agra).',
     hindiAnswer:
-      'क्लिनिक सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, आवास विकास कॉलोनी, सिकंदरा, आगरा (पिन 282007, गुरु का ताल फ्लाईओवर / NH-19 के पास; Plus Code: 6X4C+7P Agra) में स्थित है। यह होटल भावना क्लार्क्स इन के ठीक सामने और पारस पर्ल्स मॉल के ठीक बगल में स्थित है।',
+      'क्लिनिक सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, आवास विकास कॉलोनी, सिकंदरा, आगरा (पिन 282007, होटल भावना क्लार्क्स इन के सामने; Plus Code: 6X4C+7P Agra) में स्थित है।',
     doctorReviewFlag: false,
   },
   {
@@ -118,20 +118,20 @@ export const FAQS: FaqItem[] = [
     question: 'What are the daily OPD consultation hours at the Sikandra clinic?',
     hindiQuestion: 'सिकंदरा क्लिनिक में दैनिक ओपीडी परामर्श का समय क्या है?',
     answer:
-      'The clinic is open Monday through Sunday (all 7 days) from 09:30 AM to 09:30 PM for outpatient consultations, physical X-ray/MRI film reviews, and plaster care. For acute fractures and trauma admissions, 24/7 emergency coordination is available on +91 97602 30687.',
+      'The clinic is open Monday through Sunday (all 7 days) from 09:30 AM to 09:30 PM for outpatient consultations, physical X-ray/MRI film reviews, and plaster care. For appointment inquiries or urgent fracture guidance, call +91 97602 30687.',
     hindiAnswer:
-      'क्लिनिक सोमवार से रविवार (सप्ताह के सभी 7 दिन) सुबह 09:30 बजे से रात 09:30 बजे तक ओपीडी परामर्श, एक्स-रे/एमआरआई जांच और प्लास्टर उपचार के लिए खुला रहता है। अचानक फ्रैक्चर व ट्रॉमा भर्ती के लिए +91 97602 30687 पर 24/7 आपातकालीन सहायता भी उपलब्ध है।',
+      'क्लिनिक सोमवार से रविवार (सप्ताह के सभी 7 दिन) सुबह 09:30 बजे से रात 09:30 बजे तक ओपीडी परामर्श, एक्स-रे/एमआरआई जांच और प्लास्टर उपचार के लिए खुला रहता है। अपॉइंटमेंट या फ्रैक्चर परामर्श के लिए +91 97602 30687 पर कॉल करें।',
     doctorReviewFlag: false,
   },
   {
-    id: 'faq-cashless-insurance',
+    id: 'faq-hospital-surgical-guidance',
     category: 'Clinic',
-    question: 'Does the clinic accept health insurance or cashless Mediclaim?',
-    hindiQuestion: 'क्या क्लिनिक में कैशलेस मेडिक्लेम या बीमा सुविधा है?',
+    question: 'How are hospital admissions and surgical logistics coordinated after OPD evaluation?',
+    hindiQuestion: 'ओपीडी जांच के बाद अस्पताल में भर्ती एवं सर्जरी की प्रक्रिया कैसे तय होती है?',
     answer:
-      'Outpatient (OPD) consultations are settled directly at the clinic desk. For surgical admissions and daycare operative interventions, cashless Mediclaim and TPA pre-authorisation assistance is provided through our affiliated hospital partner desks.',
+      'Outpatient evaluations and X-ray/MRI film reviews are conducted at our Sikandra clinic. When surgery is clinically indicated, Dr. Gaurav Sharma explains the surgical plan, implant options, and inpatient hospital admission process during your consultation.',
     hindiAnswer:
-      'ओपीडी परामर्श व प्लास्टर का भुगतान क्लिनिक काउंटर पर सीधे देय है। जिन सर्जिकल प्रक्रियाओं में अस्पताल में भर्ती होने की आवश्यकता होती है, उनके लिए सूचीबद्ध अस्पतालों के माध्यम से टीपीए व मेडिक्लेम कैशलेस सुविधा उपलब्ध कराई जाती है।',
+      'ओपीडी जांच एवं एक्स-रे/एमआरआई समीक्षा सिकंदरा क्लिनिक में की जाती है। यदि सर्जरी आवश्यक होती है, तो परामर्श के समय ही डॉ. गौरव शर्मा द्वारा सर्जिकल प्रक्रिया और अस्पताल में भर्ती की जानकारी दी जाती है।',
     doctorReviewFlag: false,
   },
 
@@ -142,9 +142,9 @@ export const FAQS: FaqItem[] = [
     question: 'Does Dr. Gaurav Sharma perform joint replacement and trauma surgeries, or only non-surgical OPD consultations?',
     hindiQuestion: 'क्या डॉ. गौरव शर्मा केवल बिना सर्जरी वाला ओपीडी परामर्श देते हैं या प्रमुख ऑर्थोपेडिक सर्जरी भी करते हैं?',
     answer:
-      'Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics) is an active Consultant Orthopaedic, Joint Replacement, Arthroscopy, and Trauma Surgeon—not limited to non-surgical consultations. While outpatient OPD visits, X-ray viewbox evaluations, and plaster procedures take place at his Sikandra clinic, Dr. Sharma personally performs Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Revision Arthroplasty, ACL/PCL & Shoulder Arthroscopy, and Complex Fracture Fixation (ORIF & Interlocking Nailing) at empanelled surgical hospitals in Agra.',
+      'Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics) is an active Consultant Orthopaedic, Joint Replacement, Arthroscopy, and Trauma Surgeon—not limited to non-surgical consultations. Alongside outpatient OPD visits, X-ray viewbox evaluations, and plaster care at his Sikandra clinic, he performs Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Revision Arthroplasty, ACL/PCL & Shoulder Arthroscopy, and Complex Fracture Fixation (ORIF & Interlocking Nailing).',
     hindiAnswer:
-      'डॉ. गौरव शर्मा (M.B.B.S., M.S. Orthopaedics) एक अनुभवी जोड़ प्रत्यारोपण, आर्थ्रोस्कोपी और ट्रॉमा सर्जन हैं—उनकी सेवाएं केवल गैर-सर्जिकल ओपीडी तक सीमित नहीं हैं। सिकंदरा क्लिनिक में ओपीडी जांच, एक्स-रे समीक्षा और प्लास्टर उपचार के साथ-साथ डॉ. शर्मा आगरा के संबद्ध सर्जिकल अस्पतालों में स्वयं टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), रिवीजन सर्जरी, एसीएल/शोल्डर आर्थ्रोस्कोपी और जटिल फ्रैक्चर ऑपरेशन (ORIF व नेलिंग) करते हैं।',
+      'डॉ. गौरव शर्मा (M.B.B.S., M.S. Orthopaedics) एक जोड़ प्रत्यारोपण, आर्थ्रोस्कोपी और ट्रॉमा सर्जन हैं—उनकी सेवाएं केवल गैर-सर्जिकल ओपीडी तक सीमित नहीं हैं। सिकंदरा क्लिनिक में ओपीडी जांच, एक्स-रे समीक्षा और प्लास्टर उपचार के साथ-साथ डॉ. शर्मा टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), रिवीजन सर्जरी, एसीएल/शोल्डर आर्थ्रोस्कोपी और फ्रैक्चर ऑपरेशन (ORIF व नेलिंग) करते हैं।',
     doctorReviewFlag: false,
   },
   {
@@ -164,9 +164,9 @@ export const FAQS: FaqItem[] = [
     question: 'How does Dr. Gaurav Sharma manage acute emergency fractures and sudden trauma?',
     hindiQuestion: 'अचानक हड्डी टूटने (फ्रैक्चर) या गंभीर चोट लगने पर आपातकालीन उपचार कैसे प्राप्त करें?',
     answer:
-      'For acute orthopaedic trauma—including sudden bone fractures, joint dislocations, severe falls, sports tears, or locked joints—patients can immediately contact our 24/7 emergency helpline (+91 97602 30687) or send X-rays on WhatsApp. Dr. Gaurav Sharma provides rapid clinical evaluation, urgent plaster immobilization/splinting, and seamless emergency admission at empanelled 24-hour surgical partner hospitals in Agra for priority surgical fixation (ORIF, interlocking nailing, or joint reduction). For multi-organ trauma or severe head injury, immediate tertiary trauma ICU stabilization is advised alongside orthopaedic care.',
+      'For acute orthopaedic trauma—including sudden bone fractures, joint dislocations, severe falls, or locked joints—patients can contact our clinic helpline (+91 97602 30687) during OPD hours (9:30 AM – 9:30 PM) or share X-rays on WhatsApp. Dr. Gaurav Sharma provides clinical evaluation, plaster immobilization/splinting, and surgical fixation guidance (ORIF, interlocking nailing, or joint reduction). For severe multi-organ trauma or head injury, immediate hospital emergency ICU care is advised.',
     hindiAnswer:
-      'अचानक हड्डी टूटने (फ्रैक्चर), जोड़ उतरने (डिसलोकेशन), गिरने से आई चोट या गंभीर लिगामेंट टियर की स्थिति में आप सीधे हमारी 24/7 आपातकालीन हेल्पलाइन (+91 97602 30687) पर कॉल कर सकते हैं या व्हाट्सएप पर एक्स-रे भेज सकते हैं। डॉ. गौरव शर्मा तत्काल क्लिनिकल परीक्षण, तात्कालिक प्लास्टर/स्प्लिंट स्थिरीकरण एवं आगरा के संबद्ध 24 घंटे खुले सर्जिकल अस्पतालों में तत्काल ऑपरेशन व भर्ती की त्वरित सुविधा प्रदान करते हैं। सिर की गंभीर चोट जैसी गैर-हड्डी जीवन-रक्षक स्थितियों में मल्टी-स्पेशलिटी ट्रॉमा आईसीयू में भी तुरंत संपर्क करने की सलाह दी जाती है।',
+      'अचानक हड्डी टूटने (फ्रैक्चर), जोड़ उतरने (डिसलोकेशन), गिरने से आई चोट या गंभीर लिगामेंट टियर की स्थिति में आप हमारे क्लिनिक हेल्पलाइन (+91 97602 30687) पर संपर्क कर सकते हैं या व्हाट्सएप पर एक्स-रे भेज सकते हैं। डॉ. गौरव शर्मा द्वारा क्लिनिकल परीक्षण, प्लास्टर/स्प्लिंट स्थिरीकरण एवं आवश्यकतानुसार सर्जिकल उपचार का मार्गदर्शन दिया जाता है। सिर की गंभीर चोट जैसी जीवन-रक्षक स्थितियों में तुरंत अस्पताल के आपातकालीन आईसीयू में संपर्क करने की सलाह दी जाती है।',
     doctorReviewFlag: false,
   },
   {
@@ -245,9 +245,9 @@ export const FAQS: FaqItem[] = [
     question: 'How soon can a patient walk after Total Knee Replacement?',
     hindiQuestion: 'नी रिप्लेसमेंट के बाद मरीज कब चलना शुरू करता है?',
     answer:
-      'Under modern multimodal pain management and nerve blocks, patients typically stand and take their first steps with a walker within 24 to 48 hours of surgery. Independent stair negotiation is usually achieved by week 3–4, and unassisted walking by week 6–8.',
+      'Following modern pain management and physiotherapy protocols, assisted standing and walker ambulation are initiated once medically cleared by the surgical team. Gradual transition toward stick walking and independent mobility is monitored through structured follow-up.',
     hindiAnswer:
-      'मरीज सर्जरी के अगले ही दिन (24–48 घंटे में) वॉकर के सहारे खड़े होकर चलने लगते हैं। 3–4 सप्ताह में छड़ी से और 6–8 सप्ताह में पूरी तरह बिना किसी सहारे के सामान्य दैनिक कार्य करने में सक्षम हो जाते हैं।',
+      'आधुनिक दर्द प्रबंधन और फिजियोथेरेपी प्रोटोकॉल के तहत चिकित्सकीय अनुमति मिलने पर मरीज वॉकर के सहारे खड़े होकर चलना शुरू करते हैं। नियमित फॉलो-अप के साथ धीरे-धीरे सामान्य गतिशीलता की ओर प्रगति की जाती है।',
     doctorReviewFlag: false,
   },
   {
@@ -278,9 +278,9 @@ export const FAQS: FaqItem[] = [
     question: 'Why is quick surgery essential for elderly hip fractures?',
     hindiQuestion: 'बुजुर्गों के हिप फ्रैक्चर में तुरंत सर्जरी क्यों जरूरी है?',
     answer:
-      '// NEEDS DOCTOR REVIEW: Prolonged bed rest in seniors quickly leads to severe systemic complications such as hypostatic pneumonia, painful pressure sores, deep vein thrombosis, and cognitive decline. Bipolar hemiarthroplasty replaces the broken bone so the patient can stand upright and walk with a frame within 24–48 hours.',
+      '// NEEDS DOCTOR REVIEW: Prolonged bed rest in seniors increases risks such as pneumonia, pressure sores, and deep vein thrombosis. Bipolar hemiarthroplasty replaces the fractured femoral head so early physiotherapist-guided mobilization can begin once medically stable.',
     hindiAnswer:
-      'बुजुर्गों में कूल्हे का फ्रैक्चर होने पर जल्द से जल्द (बाईपोलर हेमीआर्थ्रोप्लास्टी या फिक्सेशन) सर्जरी की जाती है ताकि मरीज बिस्तर पर न रहे और अगले ही दिन बैठकर चलना शुरू कर सके।',
+      'बुजुर्गों में कूल्हे का फ्रैक्चर होने पर लंबे समय तक बिस्तर पर पड़े रहने के जोखिम से बचने के लिए समय पर (बाईपोलर हेमीआर्थ्रोप्लास्टी या फिक्सेशन) सर्जिकल परामर्श और सुरक्षित मोबिलाइजेशन की सलाह दी जाती है।',
     doctorReviewFlag: true,
   },
   {
@@ -300,31 +300,31 @@ export const FAQS: FaqItem[] = [
     question: 'What is Dr. Gaurav Sharma Ortho’s exact Google Maps location, OPD hours, and consultation fee?',
     hindiQuestion: 'डॉ. गौरव शर्मा ऑर्थो क्लिनिक (Dr Gaurav Sharma Ortho) का सही पता, गूगल मैप्स लोकेशन, ओपीडी समय और फीस क्या है?',
     answer:
-      'Dr. Gaurav Sharma Orthopaedic Clinic (listed on Google Business Profile as Dr Gaurav Sharma Ortho) is located at Satyam Complex, Sector 12, 100 Feet Road, Avas Vikas Colony, Sikandra, Agra 282007 (just south of Guru Ka Taal Flyover / NH-19, opposite Hotel Bhawna Clarks Inn, adjacent to Paras Pearls Mall; Google Maps Plus Code: 6X4C+7P Agra). OPD fee is ₹500 (includes physical X-ray/MRI film review). Hours: Monday to Sunday, 09:30 AM – 09:30 PM (Open all 7 days). Call +91 97602 30687.',
+      'Dr. Gaurav Sharma Orthopaedic Clinic (listed on Google Business Profile as Dr Gaurav Sharma Ortho) is located at Satyam Complex, Sector 12, 100 Feet Road, Avas Vikas Colony, Sikandra, Agra 282007 (opposite Hotel Bhawna Clarks Inn; Google Maps Plus Code: 6X4C+7P Agra). Hours: Monday to Sunday, 09:30 AM – 09:30 PM (Open all 7 days). Call +91 97602 30687.',
     hindiAnswer:
-      'डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक (गूगल बिजनेस प्रोफाइल पर Dr Gaurav Sharma Ortho) सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, आवास विकास कॉलोनी, सिकंदरा, आगरा 282007 में स्थित है (गुरु का ताल फ्लाईओवर / NH-19 के पास, होटल भावना क्लार्क्स इन के सामने, पारस पर्ल्स मॉल के बगल में; Plus Code: 6X4C+7P Agra)। ओपीडी परामर्श शुल्क ₹500 है। समय: सोमवार से रविवार, सुबह 09:30 से रात 09:30 बजे तक (सप्ताह के सभी 7 दिन खुला)। कॉल: +91 97602 30687।',
+      'डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक (गूगल बिजनेस प्रोफाइल पर Dr Gaurav Sharma Ortho) सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, आवास विकास कॉलोनी, सिकंदरा, आगरा 282007 में स्थित है (होटल भावना क्लार्क्स इन के सामने; Plus Code: 6X4C+7P Agra)। समय: सोमवार से रविवार, सुबह 09:30 से रात 09:30 बजे तक (सप्ताह के सभी 7 दिन खुला)। कॉल: +91 97602 30687।',
     doctorReviewFlag: false,
   },
   {
-    id: 'faq-ayushman-tpa-surgeries',
+    id: 'faq-orthopaedic-surgical-procedures',
     category: 'General',
-    question: 'Which orthopaedic surgeries are performed under Ayushman Bharat (PM-JAY) and cashless TPA in Agra?',
-    hindiQuestion: 'आगरा में आयुष्मान भारत (PM-JAY) और कैशलेस TPA के तहत कौन-कौन सी हड्डी व जोड़ सर्जरी की जाती हैं?',
+    question: 'Which orthopaedic procedures and surgeries does Dr. Gaurav Sharma evaluate and perform?',
+    hindiQuestion: 'डॉ. गौरव शर्मा द्वारा किन हड्डी व जोड़ सर्जरी प्रक्रियाओं का परामर्श एवं उपचार किया जाता है?',
     answer:
-      'At empanelled surgical hospitals in Agra, Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, UPMC 48757) performs Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Bipolar Hemiarthroplasty, Revision Joint Replacement, Knee & Shoulder Arthroscopy (ACL/PCL, Meniscus, Rotator Cuff), and Trauma Fracture Fixation (ORIF & Interlocking Nailing), with cashless Ayushman Bharat (PM-JAY) and major TPA pre-authorization support.',
+      'Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, UPMC Reg. 48757/05/04/2004) evaluates and performs Total Knee Replacement (TKR), Partial Knee Replacement (UKA), Total Hip Replacement (THR), Bipolar Hemiarthroplasty, Revision Joint Replacement, Knee & Shoulder Arthroscopy (ACL/PCL, Meniscus, Rotator Cuff), and Trauma Fracture Fixation (ORIF & Interlocking Nailing).',
     hindiAnswer:
-      'आगरा के संबद्ध सर्जिकल अस्पतालों में डॉ. गौरव शर्मा (M.B.B.S., M.S. Orthopaedics, UPMC 48757) द्वारा टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), बाइपोलर हेमीआर्थ्रोप्लास्टी, रिवीजन जॉइंट सर्जरी, घुटने व कंधे की दूरबीन आर्थ्रोस्कोपी (ACL, मेनिस्कस, रोटेटर कफ) और फ्रैक्चर सर्जरी (ORIF व नेलिंग) आयुष्मान भारत (PM-JAY) व प्रमुख कैशलेस TPA पैनल के अंतर्गत की जाती हैं।',
+      'डॉ. गौरव शर्मा (M.B.B.S., M.S. ऑर्थोपेडिक्स, UPMC पंजी. 48757/05/04/2004) द्वारा टोटल नी रिप्लेसमेंट (TKR), पार्शियल नी रिप्लेसमेंट (UKA), टोटल हिप रिप्लेसमेंट (THR), बाइपोलर हेमीआर्थ्रोप्लास्टी, रिवीजन जॉइंट सर्जरी, घुटने व कंधे की दूरबीन आर्थ्रोस्कोपी (ACL, मेनिस्कस, रोटेटर कफ) और फ्रैक्चर सर्जरी (ORIF व नेलिंग) का परामर्श एवं उपचार किया जाता है।',
     doctorReviewFlag: false,
   },
   {
     id: 'faq-outstation-corridor',
     category: 'General',
-    question: 'Can patients from Mathura, Firozabad, Hathras, Aligarh, Bharatpur, or Dholpur get same-day X-ray review?',
-    hindiQuestion: 'क्या मथुरा, फिरोजाबाद, हाथरस, अलीगढ़, भरतपुर या धौलपुर से आने वाले मरीजों को उसी दिन एक्स-रे जांच मिल जाती है?',
+    question: 'Can outstation patients from Mathura, Firozabad, Hathras, Aligarh, Bharatpur, or Dholpur book a slot before travelling?',
+    hindiQuestion: 'क्या मथुरा, फिरोजाबाद, हाथरस, अलीगढ़, भरतपुर या धौलपुर से आने वाले मरीज पहले से स्लॉट बुक कर सकते हैं?',
     answer:
-      'Yes. Because Satyam Complex sits right off NH-19 near Guru Ka Taal Flyover and ISBT Agra, outstation patients within the 150 km corridor (Mathura, Vrindavan, Firozabad, Shikohabad, Hathras, Aligarh, Etah, Kasganj, Mainpuri, Bharatpur, Dholpur, and Morena) can confirm an OPD slot on WhatsApp (+91 81929 23068) before travelling and receive a same-day physical X-ray/MRI film evaluation.',
+      'Yes. Situated off NH-19 near Sikandra, Agra, patients from surrounding districts (Mathura, Vrindavan, Firozabad, Shikohabad, Hathras, Aligarh, Etah, Kasganj, Mainpuri, Bharatpur, Dholpur, and Morena) can confirm an OPD consultation slot on +91 97602 30687 (call or WhatsApp) before travelling and bring their X-ray or MRI films for in-person evaluation.',
     hindiAnswer:
-      'जी हां। NH-19 गुरु का ताल फ्लाईओवर व ISBT आगरा के पास होने के कारण 150 किमी क्षेत्र (मथुरा, वृंदावन, फिरोजाबाद, शिकोहाबाद, हाथरस, अलीगढ़, एटा, कासगंज, मैनपुरी, भरतपुर, धौलपुर व मुरैना) से आने वाले मरीज यात्रा से पहले व्हाट्सएप (+91 81929 23068) पर स्लॉट कन्फर्म कर उसी दिन एक्स-रे/एमआरआई जांच करा सकते हैं।',
+      'जी हां। NH-19 सिकंदरा, आगरा के निकट होने के कारण आसपास के जिलों (मथुरा, वृंदावन, फिरोजाबाद, शिकोहाबाद, हाथरस, अलीगढ़, एटा, कासगंज, मैनपुरी, भरतपुर, धौलपुर व मुरैना) से आने वाले मरीज यात्रा से पहले +91 97602 30687 (कॉल या व्हाट्सएप) पर स्लॉट कन्फर्म कर अपने एक्स-रे/एमआरआई जांच पत्रों के साथ परामर्श ले सकते हैं।',
     doctorReviewFlag: false,
   },
 ];

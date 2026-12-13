@@ -72,12 +72,12 @@ const PHILOSOPHY_STEPS: PhilosophyStep[] = [
     clinicalActions: [
       'Digital pre-operative templating for knee and hip reconstructive alignment',
       'Medical co-morbidity clearance and pre-anesthetic optimization',
-      'Clear scheduling coordination with cashless Mediclaim assistance desks',
+      'Clear scheduling coordination and pre-admission guidance at consultation',
     ],
     hindiClinicalActions: [
       'घुटने व कूल्हे के सटीक अलाइनमेंट हेतु डिजिटल प्री-ऑपरेटिव प्लानिंग',
       'मधुमेह, बीपी आदि की संपूर्ण मेडिकल जांच व प्री-एनेस्थीसिया क्लीयरेंस',
-      'कैशलेस मेडिक्लेम एवं टीपीए सहायता डेस्क के साथ सुगम समन्वय',
+      'परामर्श के समय स्पष्ट सर्जिकल शेड्यूलिंग एवं प्री-एडमिशन मार्गदर्शन',
     ],
   },
   {
@@ -87,16 +87,16 @@ const PHILOSOPHY_STEPS: PhilosophyStep[] = [
     subtitle: 'Milestone-Based Rehabilitation & Long-Term Joint Health',
     hindiSubtitle: 'चरणबद्ध फिजियोथेरेपी एवं दीर्घकालिक जोड़ों का स्वास्थ्य',
     description:
-      'Recovery is not left to chance. Whether standing on Day 1 after joint replacement or progressing through post-fracture weight-bearing, we monitor every step with objective functional milestones.',
+      'Recovery requires structured medical supervision. From early guided physiotherapy after joint replacement to progressive post-fracture weight-bearing, we monitor every step with objective clinical milestones.',
     hindiDescription:
-      'मरीज की रिकवरी केवल संयोग पर नहीं छोड़ी जाती। सर्जरी के अगले दिन से वॉकर से चलने से लेकर पूर्ण स्वस्थ होने तक, हर चरण की निगरानी विशेषज्ञ मार्गदर्शन में की जाती है।',
+      'मरीज की रिकवरी को व्यवस्थित चिकित्सकीय निगरानी में रखा जाता है। सर्जरी के बाद प्रारंभिक फिजियोथेरेपी से लेकर सुरक्षित गतिशीलता तक, हर चरण की निगरानी विशेषज्ञ मार्गदर्शन में की जाती है।',
     clinicalActions: [
-      'Early Day-1 or Day-2 bedside mobilization with trained physiotherapists',
+      'Guided early bedside mobilization with trained physiotherapists',
       'Stage-specific home exercise protocols with clear dos and don\'ts',
       'Long-term radiographic and functional follow-ups for sustained joint durability',
     ],
     hindiClinicalActions: [
-      'सर्जरी के 24–48 घंटे में प्रशिक्षित फिजियोथेरेपिस्ट के सहयोग से चलना शुरू करना',
+      'प्रशिक्षित फिजियोथेरेपिस्ट के सहयोग से सुरक्षित प्रारंभिक गतिशीलता अभ्यास',
       'घर पर किए जाने वाले सुरक्षित व्यायाम, क्या करें और क्या न करें के स्पष्ट नियम',
       'जोड़ की दीर्घकालिक मजबूती के लिए नियमित फॉलो-अप व एक्स-रे समीक्षा',
     ],

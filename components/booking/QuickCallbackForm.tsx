@@ -97,8 +97,8 @@ export function QuickCallbackForm({
           </h3>
           <p className="text-xs sm:text-sm text-[#566474]">
             {isHi
-              ? 'अपना नाम और मोबाइल नंबर दर्ज करें — सिकंदरा, आगरा क्लिनिक डेस्क (OPD ₹500 | आयुष्मान PM-JAY व कैशलेस TPA) शीघ्र संपर्क करेगा।'
-              : 'Enter your name and mobile number — our Sikandra, Agra desk (OPD ₹500 | Ayushman PM-JAY & Cashless TPA) will call you shortly.'}
+              ? 'अपना नाम और मोबाइल नंबर दर्ज करें — सिकंदरा, आगरा क्लिनिक डेस्क (सोम–रवि, सुबह 9:30 – रात 9:30) शीघ्र संपर्क करेगा।'
+              : 'Enter your name and mobile number — our Sikandra, Agra desk (Mon–Sun, 9:30 AM – 9:30 PM) will call you shortly.'}
           </p>
         </div>
 

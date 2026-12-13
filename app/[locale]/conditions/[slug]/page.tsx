@@ -47,9 +47,9 @@ export async function generateMetadata({
   const desc = buildLocalSnippet(
     rawDesc,
     isHi
-      ? `आगरा में ${title} उपचार — डॉ. गौरव शर्मा (MS Ortho)।`
-      : `${title} in Agra by Dr. Gaurav Sharma (MS Ortho).`,
-    isHi ? 'OPD ₹500।' : 'OPD ₹500 • Ayushman & TPA.'
+      ? `आगरा में ${title} परामर्श — डॉ. गौरव शर्मा (MS Ortho)।`
+      : `${title} evaluation in Agra by Dr. Gaurav Sharma (MS Ortho).`,
+    isHi ? 'सिकंदरा, आगरा।' : 'Sikandra, Agra.'
   );
 
   return buildMetadata({

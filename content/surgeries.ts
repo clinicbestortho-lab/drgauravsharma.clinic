@@ -63,24 +63,24 @@ export const SURGERIES: SurgeryItem[] = [
       'End-stage tricompartmental osteoarthritis (Grade 4), bone-on-bone joint collapse, severe walking pain, and progressive varus or valgus bowing deformity unresponsive to conservative treatments.',
     highlights: [
       'Precision mechanical alignment and soft-tissue ligament balancing for stable, durable kinematics.',
-      'Modern multimodal analgesia and local infiltration blocks enabling safe Day-1 assisted standing.',
+      'Modern multimodal analgesia and local infiltration blocks supporting comfortable post-operative physiotherapy.',
       'Accurate axial alignment correction restoring straight weight-bearing leg geometry.',
     ],
     hindiHighlights: [
       'सूक्ष्म संरेखण और ऊतक-संरक्षण तकनीक द्वारा प्राकृतिक गति और लिगामेंट संतुलन की पुनर्स्थापना।',
       'अत्याधुनिक घिसाव-रोधी अत्यधिक क्रॉस-लिंक्ड पॉलीइथाइलीन आवेषण के साथ बायो-कम्पैटिबल कोबाल्ट-क्रोमियम इम्प्लांट्स।',
-      'सर्जरी के पहले ही दिन से (डे-1) वॉकर की सहायता से चलना और त्वरित सक्रिय घुटना मोड़ना आरंभ।',
+      'सर्जरी के बाद फिजियोथेरेपिस्ट की देखरेख में सुरक्षित वॉकर सहारा व घुटना मोड़ने का अभ्यास।',
     ],
     recoveryTimeline: [
       {
-        timeframe: 'Day 1–2 (24–48 Hours)',
-        hindiTimeframe: 'दिन 1–2 (24–48 घंटे)',
-        headline: 'Early Standing & Bedside Mobilization',
-        hindiHeadline: 'शीघ्र खड़ा होना व वॉकर से चलना',
+        timeframe: 'Early Phase',
+        hindiTimeframe: 'प्रारंभिक चरण',
+        headline: 'Guided Standing & Bedside Mobilization',
+        hindiHeadline: 'वॉकर सहारा व प्रारंभिक मोड़ना',
         description:
-          'Walker-assisted walking begins under physiotherapist guidance; quadriceps isometric contractions and bedside knee flexion initiated.',
+          'Walker-assisted walking begins as clinically advised under physiotherapist guidance; quadriceps isometric contractions and bedside knee flexion initiated.',
         hindiDescription:
-          'फिजियोथेरेपिस्ट की देखरेख में वॉकर के सहारे चलना, पैर की मांसपेशियों का संकुचन और घुटना मोड़ना आरंभ।',
+          'चिकित्सकीय सलाह व फिजियोथेरेपिस्ट की देखरेख में वॉकर के सहारे चलना, पैर की मांसपेशियों का संकुचन और घुटना मोड़ना आरंभ।',
       },
       {
         timeframe: 'Weeks 3–4',
@@ -168,18 +168,18 @@ export const SURGERIES: SurgeryItem[] = [
     hindiHighlights: [
       'स्वस्थ बाहरी कार्टिलेज और एसीएल लिगामेंट को पूरी तरह सुरक्षित रखते हुए केवल घिसे हुए भाग का सटीक बदलाव।',
       'कम चीरा, कम रक्तस्राव और प्राकृतिक जोड़ जैसा स्वाभाविक अहसास।',
-      'पारंपरिक टीकेआर की तुलना में तेजी से रिकवरी और अधिकांश मरीजों को 24-48 घंटों में अस्पताल से छुट्टी।',
+      'केवल प्रभावित भाग के बदलने से पारंपरिक टीकेआर की तुलना में कम ऊतक आघात व व्यवस्थित पुनर्वास।',
     ],
     recoveryTimeline: [
       {
-        timeframe: 'Day 1 (Within Hours)',
-        hindiTimeframe: 'दिन 1 (कुछ घंटों में)',
-        headline: 'Immediate Weight-Bearing',
-        hindiHeadline: 'तत्काल वजन रखकर चलना',
+        timeframe: 'Early Mobilization',
+        hindiTimeframe: 'प्रारंभिक गतिशीलता',
+        headline: 'Physiotherapist-Guided Weight-Bearing',
+        hindiHeadline: 'वॉकर सहारे से वजन रखकर चलना',
         description:
-          'Patients stand and bear weight with a walking frame on the evening of surgery or the following morning.',
+          'Patients stand and bear weight with a walking frame as cleared by the surgical and physiotherapy team.',
         hindiDescription:
-          'सर्जरी की शाम या अगली सुबह वॉकर के सहारे मरीज अपने पैरों पर खड़ा होकर चलता है।',
+          'चिकित्सकीय अनुमति व फिजियोथेरेपी मार्गदर्शन में वॉकर के सहारे खड़ा होना और चलना आरंभ होता है।',
       },
       {
         timeframe: 'Weeks 2–3',
@@ -269,14 +269,14 @@ export const SURGERIES: SurgeryItem[] = [
     ],
     recoveryTimeline: [
       {
-        timeframe: 'Day 1',
-        hindiTimeframe: 'दिन 1 (24 घंटे)',
+        timeframe: 'Early Phase',
+        hindiTimeframe: 'प्रारंभिक चरण',
         headline: 'Early Bedside Mobilization',
-        hindiHeadline: 'बिना दर्द खड़ा होना व चलना',
+        hindiHeadline: 'प्रारंभिक गतिशीलता व बैठना',
         description:
-          'Standing and assisted walking with a walker under physical therapy supervision with full weight-bearing on the operated hip.',
+          'Standing and assisted walking with a walker under physical therapy supervision as clinically cleared.',
         hindiDescription:
-          'सर्जरी के 24 घंटे के भीतर वॉकर के सहारे सुरक्षित चलना और कुर्सी पर बैठना शुरू।',
+          'फिजियोथेरेपी देखरेख व चिकित्सकीय सलाह के अनुसार वॉकर के सहारे सुरक्षित चलना और कुर्सी पर बैठना शुरू।',
       },
       {
         timeframe: 'Weeks 3–4',
@@ -443,31 +443,31 @@ export const SURGERIES: SurgeryItem[] = [
     hospitalStay: '3–4 days',
     hindiHospitalStay: '3–4 दिन',
     summary:
-      'Replaces fractured femoral head with dual-mobility prosthesis so elderly patients can walk the next day, avoiding prolonged bed rest.',
-    hindiSummary: 'उम्रदराज मरीजों में फीमर गर्दन के फ्रैक्चर के बाद बॉल को बदलकर अगले ही दिन खड़ा करने वाली त्वरित तकनीक।',
+      'Replaces fractured femoral head with a dual-mobility prosthesis to restore joint stability and support early supervised mobilization in elderly patients.',
+    hindiSummary: 'उम्रदराज मरीजों में फीमर गर्दन के फ्रैक्चर के बाद बॉल को बदलकर जोड़ की स्थिरता और सुरक्षित पुनर्वास में सहायक तकनीक।',
     hindiIndication: 'बुजुर्ग मरीजों में फीमर नेक फ्रैक्चर, ताकि वे लंबे समय तक बिस्तर पर न रहें और जटिलताओं से बच सकें।',
     indication:
       'Displaced intracapsular femoral neck fractures (subcapital / transcervical) in elderly patients requiring immediate mobilization.',
     highlights: [
-      'Avoids the life-threatening complications of prolonged recumbency: bedsores, hypostatic pneumonia, and thromboembolism.',
-      'Dual-mobility inner and outer bearing articulation substantially lowers post-operative dislocation risk.',
-      'Rapid return to upright, pain-free walking within 24–48 hours of surgical fixation.',
+      'Reduces complications associated with prolonged recumbency such as bedsores and thromboembolism.',
+      'Dual-mobility inner and outer bearing articulation lowers post-operative dislocation risk.',
+      'Structured physiotherapy-led progression to upright walker ambulation once medically stable.',
     ],
     hindiHighlights: [
       'बुजुर्ग मरीजों में फीमर गर्दन के फ्रैक्चर के बाद लंबे समय तक बिस्तर पर रहने के जोखिम से बचाव।',
-      'डुअल-आर्टिकुलेटिंग बाईपोलर हेड द्वारा एसिटाबुलम कप के घिसाव को कम करते हुए त्वरित स्थिरता।',
-      'सर्जरी के 24 से 48 घंटे के भीतर वॉकर के सहारे चलना शुरू, जिससे जटिलताओं से बचाव होता है।',
+      'डुअल-आर्टिकुलेटिंग बाईपोलर हेड द्वारा एसिटाबुलम कप के घिसाव को कम करते हुए स्थिरता।',
+      'मरीज की चिकित्सीय स्थिति स्थिर होने पर फिजियोथेरेपिस्ट के मार्गदर्शन में वॉकर से चलना शुरू।',
     ],
     recoveryTimeline: [
       {
-        timeframe: 'Day 1–2 (24–48 Hours)',
-        hindiTimeframe: 'दिन 1–2',
-        headline: 'Immediate Upright Mobilization',
+        timeframe: 'Early Phase',
+        hindiTimeframe: 'प्रारंभिक चरण',
+        headline: 'Guided Upright Mobilization',
         hindiHeadline: 'बिस्तर से उठना व वॉकर से चलना',
         description:
-          'Patient assisted out of bed into a chair and begins full weight-bearing walker ambulation.',
+          'Patient assisted out of bed into a chair and begins walker ambulation as clinically cleared.',
         hindiDescription:
-          'लंबे समय बिस्तर पर रहने के जोखिम (निमोनिया, बेडसोर) से बचने हेतु तुरंत चलना शुरू।',
+          'लंबे समय बिस्तर पर रहने के जोखिम से बचने हेतु चिकित्सकीय सलाह से सुरक्षित चलना शुरू।',
       },
       {
         timeframe: 'Weeks 2–4',
@@ -521,8 +521,8 @@ export const SURGERIES: SurgeryItem[] = [
       'कार्डियो-पल्मोनरी जटिलताएं (प्री-ऑपरेटिव मेडिकल टीम द्वारा सघन निगरानी)',
       'डीवीटी और खून का थक्का जमना (तत्काल मोबिलाइजेशन और दवाओं द्वारा रोकथाम)',
     ],
-      note: 'Emergency surgical stabilization within 24–48 hours of hip fracture is critical for elderly survival and functional recovery.',
-      hindiNote: 'बुजुर्गों में कूल्हे के फ्रैक्चर के बाद 24 से 48 घंटे के भीतर सर्जरी मरीज के जीवन को बचाने और बिस्तर पर पड़ने से रोकने हेतु आवश्यक है।',
+      note: 'Timely surgical evaluation and stabilization of elderly hip fractures helps avoid prolonged immobilization risks.',
+      hindiNote: 'बुजुर्गों में कूल्हे के फ्रैक्चर के बाद समय पर चिकित्सकीय मूल्यांकन और सर्जिकल स्थिरीकरण बिस्तर पर लंबे समय पड़े रहने के जोखिम से बचने में सहायक है।',
     },
     relatedProcedures: ['total-hip-replacement', 'interlocking-nailing'],
     relatedFaqIds: ['faq-elderly-fractures', 'faq-second-opinion'],
@@ -555,9 +555,9 @@ export const SURGERIES: SurgeryItem[] = [
     ],
     recoveryTimeline: [
       {
-        timeframe: 'Day 1',
+        timeframe: 'Week 1',
         hindiTimeframe: 'सप्ताह 1–2',
-        headline: 'Immediate Quad Firing & Braced Ambulation',
+        headline: 'Quad Firing & Braced Ambulation',
         hindiHeadline: 'ब्रेस व बैसाखी सहारा',
         description:
           'Early active straight-leg raises, cryotherapy, and full weight-bearing walking in a hinged knee brace.',
@@ -984,7 +984,7 @@ export const SURGERIES: SurgeryItem[] = [
       ],
       hindiAlternatives: [
       'बच्चों में कास्टिंग या इलास्टिक नेल्स',
-      'वयस्कों में फीमर और टिबिया की लंबी हड्डियों के लिए इंटरलॉकिंग नेलिंग दुनिया भर में गोल्ड स्टैंडर्ड है',
+      'वयस्कों में फीमर और टिबिया की लंबी हड्डियों के लिए इंटरलॉकिंग नेलिंग एक मानक एवं प्रचलित सर्जिकल विधि है',
     ],
       risks: [
         '// NEEDS DOCTOR REVIEW: Locking bolt irritation or prominence requiring later removal',
@@ -992,9 +992,9 @@ export const SURGERIES: SurgeryItem[] = [
       ],
       hindiRisks: [
       'स्क्रू का ढीला होना (हड्डी जुड़ने के बाद निकाला जा सकता है)',
-      'संक्रमण (<1% जोखिम, न्यूनतम इनवेसिव तकनीक से सुरक्षित)',
+      'संक्रमण (न्यूनतम इनवेसिव तकनीक व स्टेरिल प्रोटोकॉल से जोखिम कम रहता है)',
     ],
-      note: 'Closed intramedullary nailing is the gold-standard biological fixation method worldwide for diaphyseal long bone fractures.',
+      note: 'Closed intramedullary nailing is a widely established biological fixation method for diaphyseal long bone fractures.',
       hindiNote: 'इंटरलॉकिंग नेलिंग में फ्रैक्चर स्थल को बाहर से नहीं खोला जाता, जिससे हड्डी की प्राकृतिक हीलिंग शक्ति सुरक्षित रहती है।',
     },
     relatedProcedures: ['orif-locking-plates', 'bipolar-hemiarthroplasty'],
@@ -1028,8 +1028,8 @@ export const SURGERIES: SurgeryItem[] = [
     ],
     recoveryTimeline: [
       {
-        timeframe: 'Day 1 (Immediate)',
-        hindiTimeframe: 'दिन 1 (उसी दिन)',
+        timeframe: 'Early Post-Op',
+        hindiTimeframe: 'प्रक्रिया के बाद',
         headline: 'Gentle Finger Mobility',
         hindiHeadline: 'तुरंत घर वापसी व उंगलियों की गति',
         description:

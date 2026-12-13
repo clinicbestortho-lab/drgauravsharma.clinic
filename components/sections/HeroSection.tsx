@@ -58,7 +58,7 @@ export function HeroSection() {
                   {isHi ? DOCTOR_PROFILE.hindiName : DOCTOR_PROFILE.name}
                 </p>
                 <p className="text-[11px] text-[#475569] truncate">
-                  {isHi ? 'एम.एस. (ऑर्थोपेडिक्स) • 20+ वर्ष अनुभव' : 'MS (Orthopaedics) • 20+ Yrs Exp • UPMC 48757'}
+                  {isHi ? 'एम.बी.बी.एस. (2003), एम.एस. ऑर्थोपेडिक्स (2008) • यूपीएमसी 48757' : 'MBBS (2003), MS Orthopaedics (2008) • UPMC 48757'}
                 </p>
               </div>
               <span className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-bold shrink-0">
@@ -89,12 +89,12 @@ export function HeroSection() {
                     <strong className="text-[#0F2744] font-semibold">
                       {DOCTOR_PROFILE.hindiName || 'डॉ. गौरव शर्मा'}
                     </strong>{' '}
-                    (एम.बी.बी.एस., एम.एस. ऑर्थोपेडिक्स, यूपीएमसी पंजी. 48757) द्वारा संचालित वरिष्ठ हड्डी एवं जोड़ प्रत्यारोपण सर्जरी केंद्र है। 20+ वर्षों के सर्जिकल अनुभव के साथ यहाँ टोटल नी रिप्लेसमेंट (TKR), हिप रिप्लेसमेंट (THR), आर्थ्रोस्कोपी (ACL/कंधा), रिवीजन जॉइंट सर्जरी और 24/7 फ्रैक्चर ट्रॉमा सर्जरी व गैर-सर्जिकल जोड़ संरक्षण किया जाता है।
+                    (एम.बी.बी.एस., एम.एस. ऑर्थोपेडिक्स, यूपीएमसी पंजी. 48757) द्वारा संचालित हड्डी एवं जोड़ प्रत्यारोपण परामर्श केंद्र है। यहाँ टोटल नी रिप्लेसमेंट (TKR), हिप रिप्लेसमेंट (THR), आर्थ्रोस्कोपी (ACL/कंधा), रिवीजन जॉइंट सर्जरी और फ्रैक्चर ट्रॉमा प्रबंधन व गैर-सर्जिकल जोड़ संरक्षण प्रदान किया जाता है।
                   </>
                 ) : (
                   <>
-                    <strong className="text-[#0F2744] font-semibold">Dr. Gaurav Sharma Orthopaedic Clinic</strong> is a senior orthopaedic and joint replacement surgical centre in Sikandra, Agra led by{' '}
-                    <strong className="text-[#0F2744] font-semibold">Dr. Gaurav Sharma</strong> (M.B.B.S., M.S. Orthopaedics, UPMC Reg. 48757) with 20+ years of surgical experience. Specializing in Total Knee Replacement (TKR), Total Hip Replacement (THR), Arthroscopic ACL &amp; Shoulder Surgery, Revision Arthroplasty, and 24/7 Fracture Trauma Surgery alongside evidence-based joint preservation.
+                    <strong className="text-[#0F2744] font-semibold">Dr. Gaurav Sharma Orthopaedic Clinic</strong> is an orthopaedic and joint replacement clinic in Sikandra, Agra led by{' '}
+                    <strong className="text-[#0F2744] font-semibold">Dr. Gaurav Sharma</strong> (M.B.B.S., M.S. Orthopaedics, UPMC Reg. 48757). Dedicated to Total Knee Replacement (TKR), Total Hip Replacement (THR), Arthroscopic ACL &amp; Shoulder Surgery, Revision Arthroplasty, and Fracture Trauma Management alongside evidence-based joint preservation.
                   </>
                 )}
               </p>
@@ -129,8 +129,8 @@ export function HeroSection() {
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#0D7E8A] shrink-0" />
                   <span>
                     {isHi
-                      ? 'ओपीडी ₹500 · उसी दिन एक्स-रे/MRI जांच · आयुष्मान भारत (PM-JAY) व कैशलेस TPA सुविधा'
-                      : 'OPD ₹500 · Same-Day X-Ray/MRI Review · Ayushman PM-JAY & Cashless TPA'}
+                      ? 'एम.बी.बी.एस. (2003), एम.एस. ऑर्थोपेडिक्स (2008) · सोम–रवि (9:30 AM – 9:30 PM) · सिकंदरा, आगरा'
+                      : 'MBBS (2003), MS Orthopaedics (2008) · Open Mon–Sun (9:30 AM – 9:30 PM) · Sikandra, Agra'}
                   </span>
                 </p>
                 <div className="flex flex-wrap items-center gap-1.5">

@@ -20,13 +20,12 @@ export const SITE_URL =
 export const SITE_NAME =
   'Dr. Gaurav Sharma Orthopaedic Clinic | Sikandra, Agra';
 export const DEFAULT_DESCRIPTION =
-  'Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, UPMC 48757) — Knee & Hip Replacement (TKR, THR, UKA), Arthroscopy & Trauma Surgeon in Sikandra, Agra. OPD ₹500; Ayushman PM-JAY & TPA.';
+  'Dr. Gaurav Sharma (M.B.B.S. 2003, M.S. Orthopaedics 2008; MCI/UPMC Reg. 48757/05/04/2004) — Consultant Orthopaedic Surgeon at Satyam Complex, Sikandra, Agra. Open Mon–Sun, 9:30 AM – 9:30 PM.';
 
 export const SEO_KEYWORDS = [
   'orthopaedic doctor in Agra',
   'knee replacement Agra',
   'total knee replacement surgeon Agra',
-  'Ayushman knee replacement Agra',
   'Sikandra orthopaedic',
   'ACL surgery Agra',
   'shoulder pain doctor Agra',
@@ -43,10 +42,8 @@ export const SEO_KEYWORDS = [
   'orthopaedic clinic Guru Ka Taal Sikandra',
   '100 Feet Road Sikandra orthopaedic doctor',
   'orthopaedic second opinion Agra',
-  'cashless TPA joint replacement Agra',
   'Dr Gaurav Sharma Ortho Agra',
   'haddi ka doctor Agra',
-  'best haddi ka doctor in Agra',
   'ghutne ka operation Agra',
   'kulhe ka operation Agra',
   'knee replacement surgeon near Mathura Firozabad Hathras',
@@ -55,7 +52,6 @@ export const SEO_KEYWORDS = [
   'घुटना प्रत्यारोपण आगरा',
   'कूल्हा प्रत्यारोपण आगरा',
   'एसीएल लिगामेंट सर्जरी आगरा',
-  'आयुष्मान भारत घुटना ऑपरेशन आगरा',
   'हड्डी डॉक्टर सिकंदरा आगरा',
   'जोड़ों के दर्द का इलाज आगरा',
   'फ्रैक्चर व हड्डी टूटने के डॉक्टर आगरा',
@@ -179,9 +175,8 @@ export function getClinicJsonLd() {
     image: `${SITE_URL}/images/clinic/consultation-chamber.jpg`,
     telephone: CLINIC_CONTACT.primaryPhone,
     email: CLINIC_CONTACT.email,
-    priceRange: '₹500 OPD Consultation',
     description:
-      'Consultant Orthopaedic, Joint Replacement, Arthroscopy & Trauma Clinic in Sikandra, Agra led by Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, UPMC 48757). In-person OPD consultations (₹500) and diagnostic X-ray/MRI film reviews at Satyam Complex, Sikandra, with full surgical care—Total Knee Replacement (TKR), Total Hip Replacement (THR), Arthroscopy, and 24/7 Fracture Fixation—performed at empanelled surgical hospitals in Agra under Ayushman Bharat (PM-JAY) and cashless TPA panels.',
+      'Orthopaedic clinic in Sikandra, Agra led by Dr. Gaurav Sharma (M.B.B.S., M.S. Orthopaedics, MCI/UPMC Reg. 48757/05/04/2004). Outpatient joint, bone, spine, sports injury, and fracture evaluations at Satyam Complex, Sector 12, 100 Feet Road, Sikandra, Agra (Mon–Sun, 09:30 AM – 09:30 PM).',
     medicalSpecialty: [
       'Orthopedic',
       'OrthopedicSurgery',
@@ -190,17 +185,15 @@ export function getClinicJsonLd() {
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Orthopaedic Consultations & Surgical Procedures',
+      name: 'Orthopaedic Consultations & Clinical Care',
       itemListElement: [
         {
           '@type': 'Offer',
-          name: 'In-Person Orthopaedic OPD Consultation & X-Ray Film Evaluation',
-          price: '500',
-          priceCurrency: 'INR',
+          name: 'In-Person Orthopaedic OPD Consultation & Film Evaluation',
           availability: 'https://schema.org/InStock',
           itemOffered: {
             '@type': 'MedicalProcedure',
-            name: 'Orthopaedic Outpatient Consultation, Joint Examination & Viewbox X-Ray Review',
+            name: 'Orthopaedic Outpatient Consultation, Joint Examination & Diagnostic Film Review',
           },
         },
         {
@@ -344,11 +337,11 @@ export function getPhysicianJsonLd() {
     alumniOf: [
       {
         '@type': 'CollegeOrUniversity',
-        name: 'Dr. B.R. Ambedkar University / Sarojini Naidu Medical College (SNMC), Agra — M.B.B.S. (2003)',
+        name: 'Dr. B.R. Ambedkar University, Agra — M.B.B.S. (2003)',
       },
       {
         '@type': 'CollegeOrUniversity',
-        name: 'Bundelkhand University / Maharani Laxmi Bai (MLB) Medical College, Jhansi — M.S. Orthopaedics (2008)',
+        name: 'Bundelkhand University, Jhansi — M.S. Orthopaedics (2008)',
       },
     ],
     memberOf: [
