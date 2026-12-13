@@ -247,16 +247,16 @@ export default async function RegionalCorridorPage({
                 <CheckCircle2 className="w-4 h-4 text-[#0D7E8A] mt-0.5 shrink-0" />
                 <span>
                   {isHi
-                    ? 'सोम–शनि: सुबह 09:30 – शाम 04:00 और शाम 06:00 – रात 09:30'
-                    : 'Mon–Sat: 09:30 AM – 04:00 PM & 06:00 PM – 09:30 PM'}
+                    ? 'सोमवार से रविवार: सुबह 09:30 – रात 09:30 (प्रतिदिन खुला)'
+                    : 'Mon–Sun: 09:30 AM – 09:30 PM (Open All 7 Days)'}
                 </span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#0D7E8A] mt-0.5 shrink-0" />
                 <span>
                   {isHi
-                    ? 'रविवार: सुबह 10:00 – दोपहर 02:00 (पूर्व अपॉइंटमेंट द्वारा)'
-                    : 'Sunday: 10:00 AM – 02:00 PM (Prior Appointment)'}
+                    ? 'रविवार को भी पूरे दिन सुबह 09:30 से रात 09:30 तक परामर्श उपलब्ध'
+                    : 'Full-day Sunday consultations available (09:30 AM – 09:30 PM)'}
                 </span>
               </li>
               <li className="flex items-start gap-2">

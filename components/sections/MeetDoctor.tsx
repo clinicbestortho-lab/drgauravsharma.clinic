@@ -131,28 +131,27 @@ export function MeetDoctor() {
                   <span className="text-xs font-bold uppercase tracking-wider text-[#7C8894] block">
                     {t('sessionHeading')}
                   </span>
-                  <div className="grid grid-cols-2 gap-2 text-xs">
-                    <div className="p-2.5 rounded-xl bg-[#FAF8F4] border border-[#EAE4D9]">
-                      <span className="font-bold text-[#0F2744] block">
-                        {isHi ? CLINIC_TIMINGS[0].hindiLabel : CLINIC_TIMINGS[0].label}
-                      </span>
-                      <span className="text-[#566474]">
-                        {isHi && CLINIC_TIMINGS[0].hindiTime ? CLINIC_TIMINGS[0].hindiTime : CLINIC_TIMINGS[0].time}
-                      </span>
-                    </div>
-                    <div className="p-2.5 rounded-xl bg-[#FAF8F4] border border-[#EAE4D9]">
-                      <span className="font-bold text-[#0F2744] block">
-                        {isHi ? CLINIC_TIMINGS[2].hindiLabel : CLINIC_TIMINGS[2].label}
-                      </span>
-                      <span className="text-[#566474]">
-                        {isHi && CLINIC_TIMINGS[2].hindiTime ? CLINIC_TIMINGS[2].hindiTime : CLINIC_TIMINGS[2].time}
-                      </span>
-                    </div>
+                  <div className="space-y-2 text-xs">
+                    {CLINIC_TIMINGS.map((timing, idx) => (
+                      <div key={idx} className="p-3 rounded-xl bg-[#FAF8F4] border border-[#EAE4D9]">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="font-bold text-[#0F2744]">
+                            {isHi ? timing.hindiLabel : timing.label}
+                          </span>
+                          <span className="font-semibold text-[#0D7E8A]">
+                            {isHi && timing.hindiTime ? timing.hindiTime : timing.time}
+                          </span>
+                        </div>
+                        <span className="text-[#566474] block mt-0.5">
+                          {isHi && timing.hindiDays ? timing.hindiDays : timing.days}
+                        </span>
+                      </div>
+                    ))}
                   </div>
                   <p className="text-[11px] text-[#64748B] italic">
                     {isHi
-                      ? '* दोपहर 04:00 से 06:00 बजे डॉक्टर ब्रेक सर्जिकल केस व अस्पताल राउंड हेतु आरक्षित है।'
-                      : '* Doctor break 04:00 PM–06:00 PM reserved for surgical cases & inpatient rounds.'}
+                      ? '* सप्ताह के सभी 7 दिन खुला। आपातकालीन फ्रैक्चर एवं ट्रॉमा भर्ती सहायता 24/7 उपलब्ध।'
+                      : '* Open all 7 days (Mon–Sun). 24/7 emergency fracture & trauma coordination available.'}
                   </p>
                 </div>
               </div>

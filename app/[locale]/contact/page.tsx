@@ -120,13 +120,13 @@ export default async function ContactPage({
             </h2>
             <p className="text-xs text-[#566474]">
               {isHi
-                ? 'सोम–शनि: सुबह 9:30–दोपहर 4:00 एवं शाम 6:00–रात 9:30'
-                : 'Mon–Sat: 9:30 AM–4 PM & 6 PM–9:30 PM'}
+                ? 'सोमवार से रविवार: सुबह 9:30 – रात 9:30'
+                : 'Monday – Sunday: 9:30 AM – 9:30 PM'}
             </p>
             <span className="text-xs font-semibold text-[#0F2744] block">
               {isHi
-                ? 'रविवार: सुबह 10:00–दोपहर 2:00 (पूर्व अपॉइंटमेंट)'
-                : 'Sunday: 10 AM–2 PM (Prior Appointment)'}
+                ? 'सप्ताह के सभी 7 दिन खुला (रविवार सहित)'
+                : 'Open All 7 Days (Including Sunday)'}
             </span>
           </div>
         </div>

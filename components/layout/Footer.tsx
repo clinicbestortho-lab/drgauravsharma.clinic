@@ -153,28 +153,20 @@ export function Footer() {
             </h4>
 
             <div className="space-y-3 text-sm">
-              <div className="p-3 rounded-xl bg-white/5 border border-white/10">
+              <div className="p-3.5 rounded-xl bg-white/5 border border-white/10 space-y-1">
                 <span className="text-xs font-semibold text-[#38BDF8] block">
                   {t('morningSession')}
                 </span>
-                <span className="text-white font-medium">{t('morningTime')}</span>
-                <span className="text-xs text-[#94A3B8] block mt-0.5">{t('monSat')}</span>
+                <span className="text-white font-medium block">{t('morningTime')}</span>
+                <span className="text-xs text-[#94A3B8] block">{t('monSat')}</span>
               </div>
 
-              <div className="p-3 rounded-xl bg-white/5 border border-white/10">
-                <span className="text-xs font-semibold text-[#F59E0B] block">
-                  {t('eveningSession')}
-                </span>
-                <span className="text-white font-medium">{t('eveningTime')}</span>
-                <span className="text-xs text-[#94A3B8] block mt-0.5">{t('monSat')}</span>
-              </div>
-
-              <div className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-xs">
+              <div className="p-3 rounded-xl bg-white/5 border border-white/10 text-xs">
                 <span className="font-semibold text-white">{t('sundaySession')}</span>{' '}
                 <span className="text-[#CBD5E1]">{t('sundayTime')}</span>
               </div>
 
-              <p className="text-[11px] text-[#64748B] italic">
+              <p className="text-[11px] text-[#94A3B8] leading-relaxed">
                 {t('doctorBreak')}
               </p>
             </div>

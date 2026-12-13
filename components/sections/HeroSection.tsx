@@ -285,12 +285,12 @@ export function HeroSection() {
                           {isHi ? 'ओपीडी: सुबह 09:30 – रात 09:30' : 'OPD: 09:30 AM – 09:30 PM'}
                         </span>
                         <span className="text-[#64748B]">
-                          {isHi ? 'विश्राम: शाम 4:00 – 6:00 (सर्जरी व वार्ड)' : 'Break: 4:00 PM – 6:00 PM (Surgeries)'}
+                          {isHi ? 'प्रतिदिन खुला (सोमवार से रविवार)' : 'Open All 7 Days (Mon – Sun)'}
                         </span>
                       </div>
                     </div>
                     <Badge variant="outline" size="sm">
-                      {isHi ? 'सोम–शनि' : 'Mon–Sat'}
+                      {isHi ? 'सोम–रवि' : 'Mon–Sun'}
                     </Badge>
                   </div>
 

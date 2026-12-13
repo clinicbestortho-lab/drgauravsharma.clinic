@@ -159,10 +159,8 @@ export function buildMetadata({
 }
 
 /**
- * Split opening hours to reflect the doctor break:
- * Session 1: Mo-Sa 09:30-16:00
- * Session 2: Mo-Sa 18:00-21:30
- * Sunday: Su 10:00-14:00
+ * Continuous daily outpatient hours aligned with Google Business Profile:
+ * Monday to Sunday: 09:30-21:30
  */
 export function getClinicJsonLd() {
   return {
@@ -295,28 +293,10 @@ export function getClinicJsonLd() {
           'Thursday',
           'Friday',
           'Saturday',
+          'Sunday',
         ],
         opens: '09:30',
-        closes: '16:00',
-      },
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: [
-          'Monday',
-          'Tuesday',
-          'Wednesday',
-          'Thursday',
-          'Friday',
-          'Saturday',
-        ],
-        opens: '18:00',
         closes: '21:30',
-      },
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Sunday'],
-        opens: '10:00',
-        closes: '14:00',
       },
     ],
     areaServed: [

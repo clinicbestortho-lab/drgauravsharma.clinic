@@ -48,9 +48,9 @@ export const FAQS: FaqItem[] = [
     question: 'Are consultations available on Sundays?',
     hindiQuestion: 'क्या रविवार को परामर्श उपलब्ध है?',
     answer:
-      'Yes, Dr. Gaurav Sharma conducts clinical consultations on Sundays between 10:00 AM and 02:00 PM strictly by prior scheduled appointment.',
+      'Yes, Dr. Gaurav Sharma Orthopaedic Clinic is open on Sundays from 09:30 AM to 09:30 PM, matching our full-day Monday-to-Saturday OPD schedule.',
     hindiAnswer:
-      'हां, डॉ. गौरव शर्मा रविवार को सुबह 10:00 बजे से दोपहर 02:00 बजे तक केवल पूर्व निर्धारित अपॉइंटमेंट के आधार पर विशेष परामर्श प्रदान करते हैं।',
+      'हां, डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक रविवार को भी सुबह 09:30 बजे से रात 09:30 बजे तक पूरे दिन नियमित ओपीडी परामर्श के लिए खुला रहता है।',
     doctorReviewFlag: false,
   },
 
@@ -115,12 +115,12 @@ export const FAQS: FaqItem[] = [
   {
     id: 'faq-clinic-break-hours',
     category: 'Clinic',
-    question: 'Why is there a doctor break from 4:00 PM to 6:00 PM?',
-    hindiQuestion: 'शाम 4 से 6 बजे तक ब्रेक क्यों रहता है?',
+    question: 'What are the daily OPD consultation hours at the Sikandra clinic?',
+    hindiQuestion: 'सिकंदरा क्लिनिक में दैनिक ओपीडी परामर्श का समय क्या है?',
     answer:
-      'The 4:00 PM to 6:00 PM window is dedicated to in-patient hospital rounds, emergency consultations, and elective surgical procedures. Outpatient OPD resumes promptly for the evening session at 6:00 PM and runs through 9:30 PM.',
+      'The clinic is open Monday through Sunday (all 7 days) from 09:30 AM to 09:30 PM for outpatient consultations, physical X-ray/MRI film reviews, and plaster care. For acute fractures and trauma admissions, 24/7 emergency coordination is available on +91 97602 30687.',
     hindiAnswer:
-      'दोपहर 04:00 से शाम 06:00 बजे के बीच डॉक्टर अस्पताल में भर्ती मरीजों की देखभाल व सर्जिकल प्रक्रियाओं के लिए उपलब्ध रहते हैं। इस दौरान नियमित ओपीडी परामर्श बंद रहता है। शाम की ओपीडी 06:00 बजे पुनः प्रारंभ होती है।',
+      'क्लिनिक सोमवार से रविवार (सप्ताह के सभी 7 दिन) सुबह 09:30 बजे से रात 09:30 बजे तक ओपीडी परामर्श, एक्स-रे/एमआरआई जांच और प्लास्टर उपचार के लिए खुला रहता है। अचानक फ्रैक्चर व ट्रॉमा भर्ती के लिए +91 97602 30687 पर 24/7 आपातकालीन सहायता भी उपलब्ध है।',
     doctorReviewFlag: false,
   },
   {
@@ -300,9 +300,9 @@ export const FAQS: FaqItem[] = [
     question: 'What is Dr. Gaurav Sharma Ortho’s exact Google Maps location, OPD hours, and consultation fee?',
     hindiQuestion: 'डॉ. गौरव शर्मा ऑर्थो क्लिनिक (Dr Gaurav Sharma Ortho) का सही पता, गूगल मैप्स लोकेशन, ओपीडी समय और फीस क्या है?',
     answer:
-      'Dr. Gaurav Sharma Orthopaedic Clinic (listed on Google Business Profile as Dr Gaurav Sharma Ortho) is located at Satyam Complex, Sector 12, 100 Feet Road, Avas Vikas Colony, Sikandra, Agra 282007 (just south of Guru Ka Taal Flyover / NH-19, opposite Hotel Bhawna Clarks Inn, adjacent to Paras Pearls Mall; Google Maps Plus Code: 6X4C+7P Agra). OPD fee is ₹500 (includes physical X-ray/MRI film review). Hours: Mon–Sat 09:30 AM–04:00 PM & 06:00 PM–09:30 PM; Sun 10:00 AM–02:00 PM (prior appointment). Call +91 97602 30687.',
+      'Dr. Gaurav Sharma Orthopaedic Clinic (listed on Google Business Profile as Dr Gaurav Sharma Ortho) is located at Satyam Complex, Sector 12, 100 Feet Road, Avas Vikas Colony, Sikandra, Agra 282007 (just south of Guru Ka Taal Flyover / NH-19, opposite Hotel Bhawna Clarks Inn, adjacent to Paras Pearls Mall; Google Maps Plus Code: 6X4C+7P Agra). OPD fee is ₹500 (includes physical X-ray/MRI film review). Hours: Monday to Sunday, 09:30 AM – 09:30 PM (Open all 7 days). Call +91 97602 30687.',
     hindiAnswer:
-      'डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक (गूगल बिजनेस प्रोफाइल पर Dr Gaurav Sharma Ortho) सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, आवास विकास कॉलोनी, सिकंदरा, आगरा 282007 में स्थित है (गुरु का ताल फ्लाईओवर / NH-19 के पास, होटल भावना क्लार्क्स इन के सामने, पारस पर्ल्स मॉल के बगल में; Plus Code: 6X4C+7P Agra)। ओपीडी परामर्श शुल्क ₹500 है। समय: सोम–शनि सुबह 09:30–04:00 व शाम 06:00–09:30; रवि सुबह 10:00–02:00 (पूर्व अपॉइंटमेंट)। कॉल: +91 97602 30687।',
+      'डॉ. गौरव शर्मा ऑर्थोपेडिक क्लिनिक (गूगल बिजनेस प्रोफाइल पर Dr Gaurav Sharma Ortho) सत्यम कॉम्प्लेक्स, सेक्टर 12, 100 फीट रोड, आवास विकास कॉलोनी, सिकंदरा, आगरा 282007 में स्थित है (गुरु का ताल फ्लाईओवर / NH-19 के पास, होटल भावना क्लार्क्स इन के सामने, पारस पर्ल्स मॉल के बगल में; Plus Code: 6X4C+7P Agra)। ओपीडी परामर्श शुल्क ₹500 है। समय: सोमवार से रविवार, सुबह 09:30 से रात 09:30 बजे तक (सप्ताह के सभी 7 दिन खुला)। कॉल: +91 97602 30687।',
     doctorReviewFlag: false,
   },
   {

@@ -236,40 +236,14 @@ export const CLINIC_LOCATION: ClinicLocation = {
 
 export const CLINIC_TIMINGS: ClinicTimingSession[] = [
   {
-    label: 'Morning & Afternoon Outpatient Session',
-    hindiLabel: 'सुबह व दोपहर ओपीडी परामर्श',
-    days: 'Monday to Saturday',
-    hindiDays: 'सोमवार से शनिवार',
-    time: '09:30 AM – 04:00 PM',
-    hindiTime: 'सुबह 09:30 – दोपहर 04:00',
-  },
-  {
-    label: 'Doctor Break & Elective Procedures',
-    hindiLabel: 'डॉक्टर ब्रेक एवं प्रक्रियाएं',
-    days: 'Monday to Saturday',
-    hindiDays: 'सोमवार से शनिवार',
-    time: '04:00 PM – 06:00 PM',
-    hindiTime: 'दोपहर 04:00 – शाम 06:00',
-    note: 'In-patient rounds & procedure window. No routine walk-in OPD.',
-    hindiNote: 'अस्पताल राउंड व प्रक्रिया का समय। नियमित वॉक-इन ओपीडी नहीं।',
-  },
-  {
-    label: 'Evening Outpatient Session',
-    hindiLabel: 'शाम ओपीडी परामर्श',
-    days: 'Monday to Saturday',
-    hindiDays: 'सोमवार से शनिवार',
-    time: '06:00 PM – 09:30 PM',
-    hindiTime: 'शाम 06:00 – रात 09:30',
-  },
-  {
-    label: 'Sunday Clinical Evaluation',
-    hindiLabel: 'रविवार विशेष परामर्श',
-    days: 'Sunday',
-    hindiDays: 'रविवार',
-    time: '10:00 AM – 02:00 PM',
-    hindiTime: 'सुबह 10:00 – दोपहर 02:00',
-    note: 'By prior scheduled appointment only.',
-    hindiNote: 'केवल पूर्व निर्धारित अपॉइंटमेंट द्वारा।',
+    label: 'Daily Outpatient Clinic (OPD)',
+    hindiLabel: 'दैनिक ओपीडी परामर्श',
+    days: 'Monday to Sunday (All 7 Days)',
+    hindiDays: 'सोमवार से रविवार (सप्ताह के सभी 7 दिन)',
+    time: '09:30 AM – 09:30 PM',
+    hindiTime: 'सुबह 09:30 – रात 09:30',
+    note: 'Walk-in & scheduled consultations daily; 24/7 trauma & fracture coordination.',
+    hindiNote: 'प्रतिदिन वॉक-इन व पूर्व अपॉइंटमेंट परामर्श उपलब्ध; आपातकालीन फ्रैक्चर सहायता 24/7।',
   },
 ];
 
