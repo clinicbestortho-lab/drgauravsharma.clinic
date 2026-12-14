@@ -269,7 +269,7 @@ export const CLINIC_CONTACT: ClinicContact = {
 export const CLINIC_SOCIALS: ClinicSocials = {
   youtubeChannel: 'https://www.youtube.com/@drgauravsharmaclinic',
   featuredYoutubeVideo: 'https://youtu.be/LXH2a25uaQg',
-  instagramReel: 'https://www.instagram.com/reel/DemOt09vxGa/',
+  instagramReel: 'https://www.instagram.com/drgauravsharmaclinic/',
   facebookPost: 'https://www.facebook.com/profile.php?id=61597713501967',
 };
 
